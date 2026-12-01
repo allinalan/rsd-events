@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-11-30T03:04:09.210Z",
- "feedPulledAt": "2026-11-30T03:03:12.691Z",
+ "generatedAt": "2026-12-01T03:04:20.415Z",
+ "feedPulledAt": "2026-12-01T03:03:29.181Z",
  "window": {
-  "from": "2025-11-29",
-  "to": "2026-11-29"
+  "from": "2025-11-30",
+  "to": "2026-11-30"
  },
  "tierLines": {
   "ELITE": {
@@ -213,7 +213,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-11-28&entry.321892841=Traditional"
     },
     {
@@ -222,7 +222,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-11-29&entry.321892841=Traditional"
     },
     {
@@ -677,15 +677,6 @@
     "trad": 41
    },
    "submitted": [
-    {
-     "date": "2025-11-29",
-     "event": "Arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-01",
      "event": "arrowhead mall",
@@ -1455,7 +1446,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-28&entry.321892841=Traditional"
     },
     {
@@ -1464,7 +1455,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-29&entry.321892841=Traditional"
     }
    ],
@@ -1736,27 +1727,18 @@
    "averages": {
     "withMissing": {
      "key": 2213,
-     "trad": 1084
+     "trad": 1112
     },
     "allIn": {
      "key": 2213,
-     "trad": 1337
+     "trad": 1380
     }
    },
    "shifts": {
     "key": 11,
-    "trad": 37
+    "trad": 36
    },
    "submitted": [
-    {
-     "date": "2025-11-29",
-     "event": "Scottsdale Sparkle Black Friday Weekend",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 101,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-11-30",
      "event": "Scottsdale Sparkle Black Friday Weekend",
@@ -2320,27 +2302,18 @@
    "averages": {
     "withMissing": {
      "key": 1505,
-     "trad": 980
+     "trad": 993
     },
     "allIn": {
      "key": 1505,
-     "trad": 1062
+     "trad": 1077
     }
    },
    "shifts": {
     "key": 17,
-    "trad": 78
+    "trad": 77
    },
    "submitted": [
-    {
-     "date": "2025-11-29",
-     "event": "AZ International Auto Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-11-30",
      "event": "AZ International Auto Show",
@@ -5838,16 +5811,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 147
+     "trad": 170
     },
     "allIn": {
      "key": null,
-     "trad": 147
+     "trad": 170
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 7
+    "trad": 8
    },
    "submitted": [
     {
@@ -5910,6 +5883,15 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 242,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Mesa Marketplace Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 330,
      "counts": true,
      "note": "submitted but not on the shift schedule"
     }
@@ -6905,27 +6887,18 @@
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 655
+     "trad": 662
     },
     "allIn": {
      "key": 1484,
-     "trad": 655
+     "trad": 662
     }
    },
    "shifts": {
     "key": 1,
-    "trad": 50
+    "trad": 48
    },
    "submitted": [
-    {
-     "date": "2025-11-29",
-     "event": "Feztival of Trees Winterfest 2025",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 266,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
     {
      "date": "2025-12-05",
      "event": "Chandler Fashion Square",
@@ -6950,8 +6923,8 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 690,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     },
     {
      "date": "2025-12-10",
@@ -7668,15 +7641,6 @@
    },
    "submitted": [
     {
-     "date": "2025-11-29",
-     "event": "Chandler fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-05",
      "event": "Mesa Market",
      "eventType": "Traditional",
@@ -8001,15 +7965,6 @@
     "trad": 12
    },
    "submitted": [
-    {
-     "date": "2025-11-29",
-     "event": "Chandler Fashion Square",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 346,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-11-30",
      "event": "Chandler Fashion Square",
