@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-02T03:02:29.886Z",
+ "generatedAt": "2026-12-02T15:01:38.650Z",
  "feedPulledAt": "2026-12-02T03:01:09.306Z",
  "window": {
-  "from": "2025-12-01",
-  "to": "2026-12-01"
+  "from": "2025-12-02",
+  "to": "2026-12-02"
  },
  "tierLines": {
   "ELITE": {
@@ -1003,15 +1003,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-01",
-     "event": "arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 11,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-03",
      "event": "Arrowhead mall",
@@ -3888,161 +3879,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jeremy-katen"
   },
   {
-   "id": "luke-mills",
-   "name": "Luke Mills",
-   "aliases": [
-    "Luke"
-   ],
-   "tier": "LEADER",
-   "formName": "Luke Mills",
-   "missingCount": 3,
-   "owed": [
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-09&entry.321892841=Key"
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-10&entry.321892841=Key"
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-11&entry.321892841=Key"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 4825,
-     "trad": null
-    },
-    "allIn": {
-     "key": 6141,
-     "trad": null
-    }
-   },
-   "shifts": {
-    "key": 14,
-    "trad": 0
-   },
-   "submitted": [
-    {
-     "date": "2026-03-06",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5004,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3466,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 9611,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-01",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1959,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-02",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4705,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-03",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4070,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 13557,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8643,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2967,
-     "counts": true,
-     "note": "the stat form had it dated 2026-10-04"
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5096,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8473,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
-  },
-  {
    "id": "kendall-gooch",
    "name": "Kendall Gooch",
    "aliases": [
@@ -4050,15 +3886,33 @@
    ],
    "tier": "JV",
    "formName": "Kendall Gooch",
-   "missingCount": 2,
+   "missingCount": 4,
    "owed": [
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-07&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-08&entry.321892841=Traditional"
+    },
     {
      "date": "2026-11-28",
      "event": "Queen Creek Family Market-November",
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Queen%20Creek%20Family%20Market-November&entry.884907221=2026-11-28&entry.321892841=Traditional"
     },
     {
@@ -4074,7 +3928,7 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 484
+     "trad": 447
     },
     "allIn": {
      "key": null,
@@ -4083,7 +3937,7 @@
    },
    "shifts": {
     "key": 0,
-    "trad": 24
+    "trad": 26
    },
    "submitted": [
     {
@@ -4286,6 +4140,161 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-gooch"
+  },
+  {
+   "id": "luke-mills",
+   "name": "Luke Mills",
+   "aliases": [
+    "Luke"
+   ],
+   "tier": "LEADER",
+   "formName": "Luke Mills",
+   "missingCount": 3,
+   "owed": [
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-09&entry.321892841=Key"
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-10&entry.321892841=Key"
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-11&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 4825,
+     "trad": null
+    },
+    "allIn": {
+     "key": 6141,
+     "trad": null
+    }
+   },
+   "shifts": {
+    "key": 14,
+    "trad": 0
+   },
+   "submitted": [
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5004,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3466,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 9611,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-01",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1959,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-02",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4705,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-03",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4070,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 13557,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8643,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2967,
+     "counts": true,
+     "note": "the stat form had it dated 2026-10-04"
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5096,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8473,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
   },
   {
    "id": "alan-hernandez",
@@ -5147,7 +5156,7 @@
     },
     {
      "date": "2026-11-06",
-     "event": "Mesa Marketplace",
+     "event": "Mesa Market Place Swapmeet A ROW",
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 975,
@@ -5156,7 +5165,7 @@
     },
     {
      "date": "2026-11-07",
-     "event": "Mesa Marketplace",
+     "event": "Mesa Market Place Swapmeet A ROW",
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 1455,
@@ -5165,7 +5174,7 @@
     },
     {
      "date": "2026-11-08",
-     "event": "Mesa Marketplace",
+     "event": "Mesa Market Place Swapmeet A ROW",
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 440,
@@ -8001,15 +8010,6 @@
     "trad": 12
    },
    "submitted": [
-    {
-     "date": "2025-12-01",
-     "event": "Chandler Fashion Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1228,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-05",
      "event": "Mall at Sierra Vista",
