@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-04T03:01:39.963Z",
- "feedPulledAt": "2026-12-04T03:00:38.596Z",
+ "generatedAt": "2026-12-05T03:05:30.913Z",
+ "feedPulledAt": "2026-12-05T03:04:21.903Z",
  "window": {
-  "from": "2025-12-03",
-  "to": "2026-12-03"
+  "from": "2025-12-04",
+  "to": "2026-12-04"
  },
  "tierLines": {
   "ELITE": {
@@ -495,7 +495,7 @@
    ],
    "tier": "ELITE",
    "formName": "Eli Camacho",
-   "missingCount": 13,
+   "missingCount": 14,
    "owed": [
     {
      "date": "2026-08-07",
@@ -615,6 +615,15 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Lake%20Havasu%20Home%20%26%20Garden%20Show&entry.884907221=2026-11-14&entry.321892841=Traditional"
     },
     {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
+    },
+    {
      "date": "2026-10-05",
      "event": "Eastern New Mexico State fair",
      "eventType": "Traditional",
@@ -644,7 +653,7 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 2034,
+     "key": 1914,
      "trad": 238
     },
     "allIn": {
@@ -653,7 +662,7 @@
     }
    },
    "shifts": {
-    "key": 16,
+    "key": 17,
     "trad": 17
    },
    "submitted": [
@@ -1003,15 +1012,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-03",
-     "event": "Arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-05",
      "event": "Arrowhead mall",
@@ -1430,270 +1430,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-cameron-couts"
   },
   {
-   "id": "adam-conroy",
-   "name": "Adam Conroy",
-   "aliases": [
-    "Adam C",
-    "Conroy"
-   ],
-   "tier": "ELITE",
-   "formName": "Adam Conroy",
-   "missingCount": 7,
-   "owed": [
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Maricopa%20County%20Home%20%26%20Garden%20Show&entry.884907221=2026-10-02&entry.321892841=Key"
-    },
-    {
-     "date": "2026-11-06",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=A%20Christmas%20Fair&entry.884907221=2026-11-06&entry.321892841=Key"
-    },
-    {
-     "date": "2026-11-07",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=A%20Christmas%20Fair&entry.884907221=2026-11-07&entry.321892841=Key"
-    },
-    {
-     "date": "2026-11-08",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=A%20Christmas%20Fair&entry.884907221=2026-11-08&entry.321892841=Key"
-    },
-    {
-     "date": "2026-11-27",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-27&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-28&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-29&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 2511,
-     "trad": 1031
-    },
-    "allIn": {
-     "key": 3284,
-     "trad": 1546
-    }
-   },
-   "shifts": {
-    "key": 17,
-    "trad": 9
-   },
-   "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1805,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2597,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-07",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1905,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2287,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1874,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2647,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 12851,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2764,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-20",
-     "event": "Las Cruces Home and Garden Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 563,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Las Cruces Home and Garden Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4319,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Las Cruces Home and Garden Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1044,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Litchfield Park Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 687,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Litchfield Park Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1978,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6697,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Taylor Sweet Corn Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3351,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4563,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 31,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Havasu Christmas Craft & Gift Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-15",
-     "event": "Havasu Christmas Craft & Gift Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-adam-conroy"
-  },
-  {
    "id": "jerry-ramirez",
    "name": "Jerry Ramirez",
    "aliases": [
@@ -1703,7 +1439,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Gerardo Ramirez",
-   "missingCount": 7,
+   "missingCount": 8,
    "owed": [
     {
      "date": "2026-08-09",
@@ -1767,11 +1503,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=FallFest%20In%20the%20Park&entry.884907221=2026-10-03&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 2213,
+     "key": 2029,
      "trad": 1144
     },
     "allIn": {
@@ -1780,7 +1525,7 @@
     }
    },
    "shifts": {
-    "key": 11,
+    "key": 12,
     "trad": 35
    },
    "submitted": [
@@ -4297,6 +4042,1347 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
   },
   {
+   "id": "adam-conroy",
+   "name": "Adam Conroy",
+   "aliases": [
+    "Adam C",
+    "Conroy"
+   ],
+   "tier": "ELITE",
+   "formName": "Adam Conroy",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-04",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-04&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 2807,
+     "trad": 1678
+    },
+    "allIn": {
+     "key": 2972,
+     "trad": 1678
+    }
+   },
+   "shifts": {
+    "key": 18,
+    "trad": 9
+   },
+   "submitted": [
+    {
+     "date": "2025-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1805,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2597,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-07",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1905,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2287,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1874,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2647,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 12851,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2764,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Las Cruces Home and Garden Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 563,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Las Cruces Home and Garden Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4319,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Las Cruces Home and Garden Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1044,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Litchfield Park Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 687,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Litchfield Park Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1978,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6697,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Taylor Sweet Corn Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3351,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 898,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4563,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 31,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2214,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4364,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 367,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Havasu Christmas Craft & Gift Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Havasu Christmas Craft & Gift Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2143,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2081,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1603,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-adam-conroy"
+  },
+  {
+   "id": "craig-coker",
+   "name": "Craig Coker",
+   "aliases": [
+    "Craig"
+   ],
+   "tier": "JV",
+   "formName": "Craig Coker",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-04",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Craig%20Coker&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-04&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 469
+    },
+    "allIn": {
+     "key": null,
+     "trad": 494
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 20
+   },
+   "submitted": [
+    {
+     "date": "2026-01-09",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 45,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 197,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2335,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1980,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 115,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 95,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 975,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 440,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 629,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 595,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
+  },
+  {
+   "id": "matt-foss",
+   "name": "Matt Foss",
+   "aliases": [
+    "Foss",
+    "Matt F",
+    "M. Foss"
+   ],
+   "tier": "COORDINATOR",
+   "formName": "Matt Foss",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-04",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-04&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 4486,
+     "trad": 2833
+    },
+    "allIn": {
+     "key": 4565,
+     "trad": 2833
+    }
+   },
+   "shifts": {
+    "key": 58,
+    "trad": 34
+   },
+   "submitted": [
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3298,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 13815,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6826,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Quartzsite RV Show w 1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4594,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Quartzsite RV Show w 1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2536,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-19",
+     "event": "Barrett- Jackson Car auction w1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 14580,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-20",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1800,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-21",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 827,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 10373,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3346,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6148,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Barrett- Jackson Car auction W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5336,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 11940,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5949,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-04",
+     "event": "Tubac Festival of the arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5403,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-05",
+     "event": "Tubac Festival of the arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2173,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-06",
+     "event": "Tubac Festival of the arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3408,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-07",
+     "event": "Tubac Festival of the arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3710,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-08",
+     "event": "Tubac Festival of the arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4343,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Gold Rush Days",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4825,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Gold Rush Days",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2161,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-15",
+     "event": "Gold Rush Days",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2813,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3215,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4650,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 12074,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Maricopa Home and Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1109,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Maricopa Home and Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5452,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-01",
+     "event": "Maricopa Home and Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1236,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1109,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5902,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1216,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1817,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2564,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2875,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-20",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-21",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3109,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-22",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1468,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3098,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3026,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 12007,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Lake Havasu Boat Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 790,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Lake Havasu Boat Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2458,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Lake Havasu Boat Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3033,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4164,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 15280,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 972,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-01",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6306,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-02",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6779,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-03",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3528,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-09",
+     "event": "Prescott Mother's Day Fine Art Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1512,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-10",
+     "event": "Prescott Mother's Day Fine Art Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 7035,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-15",
+     "event": "Overland Expo West",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4877,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-16",
+     "event": "Overland Expo West",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3211,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-17",
+     "event": "Overland Expo West",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1265,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-23",
+     "event": "Prescott Off Street Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2253,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-24",
+     "event": "Prescott Off Street Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 225,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-06",
+     "event": "Prescott Territorial Days",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2550,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-07",
+     "event": "Prescott Territorial Days",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3978,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-26",
+     "event": "Phoenix Volleyball Festival WK2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3407,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-27",
+     "event": "Phoenix Volleyball Festival WK2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1805,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-28",
+     "event": "Phoenix Volleyball Festival WK2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 752,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Flagstaff Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4374,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Flagstaff Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4354,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Flagstaff Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 9605,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 357,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 357,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 10387,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-24",
+     "event": "Snowflake Pioneer Days",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3469,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-25",
+     "event": "Snowflake Pioneer Days",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3469,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-01",
+     "event": "Prescott Summer Fine Art & Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3898,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-02",
+     "event": "Prescott Summer Fine Art & Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1379,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-26",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 168,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-26",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1084,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-27",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1229,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-27",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1229,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-28",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3147,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-28",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3147,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-29",
+     "event": "Apache County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5550,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-04",
+     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 131,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3787,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1886,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-30",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3249,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2704,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1018,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-05",
+     "event": "Quilt, Craft & Sewing Festival - Tucson",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 7659,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Quilt, Craft & Sewing Festival - Tucson",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3908,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Italian Heritage Festival of Scottsdale",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4457,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Italian Heritage Festival of Scottsdale",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3205,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 266,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3092,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1674,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matt-foss"
+  },
+  {
    "id": "alan-hernandez",
    "name": "Alan Hernandez",
    "aliases": [
@@ -5011,205 +6097,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
-  },
-  {
-   "id": "craig-coker",
-   "name": "Craig Coker",
-   "aliases": [
-    "Craig"
-   ],
-   "tier": "JV",
-   "formName": "Craig Coker",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 494
-    },
-    "allIn": {
-     "key": null,
-     "trad": 494
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 19
-   },
-   "submitted": [
-    {
-     "date": "2026-01-09",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 45,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-16",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 197,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2335,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1980,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 115,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 95,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 975,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 440,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 629,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 595,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-22",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
   },
   {
    "id": "david-roesch",
@@ -6057,855 +6944,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-maddie-dallas"
-  },
-  {
-   "id": "matt-foss",
-   "name": "Matt Foss",
-   "aliases": [
-    "Foss",
-    "Matt F",
-    "M. Foss"
-   ],
-   "tier": "COORDINATOR",
-   "formName": "Matt Foss",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": 4565,
-     "trad": 2833
-    },
-    "allIn": {
-     "key": 4565,
-     "trad": 2833
-    }
-   },
-   "shifts": {
-    "key": 57,
-    "trad": 34
-   },
-   "submitted": [
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3298,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 13815,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6826,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Quartzsite RV Show w 1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4594,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Quartzsite RV Show w 1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2536,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-19",
-     "event": "Barrett- Jackson Car auction w1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 14580,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-20",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1800,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-21",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 827,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-22",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 10373,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3346,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6148,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Barrett- Jackson Car auction W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5336,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 11940,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5949,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-04",
-     "event": "Tubac Festival of the arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5403,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-05",
-     "event": "Tubac Festival of the arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2173,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-06",
-     "event": "Tubac Festival of the arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3408,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-07",
-     "event": "Tubac Festival of the arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3710,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-08",
-     "event": "Tubac Festival of the arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4343,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-13",
-     "event": "Gold Rush Days",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4825,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-14",
-     "event": "Gold Rush Days",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2161,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-15",
-     "event": "Gold Rush Days",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2813,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-20",
-     "event": "Fountain Hills Festival of Fine Arts & Crafts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3215,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Fountain Hills Festival of Fine Arts & Crafts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4650,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Fountain Hills Festival of Fine Arts & Crafts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 12074,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Maricopa Home and Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1109,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Maricopa Home and Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5452,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-01",
-     "event": "Maricopa Home and Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1236,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-06",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1109,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5902,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1216,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-13",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1817,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-14",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2564,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2875,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-20",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-21",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3109,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-22",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1468,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-27",
-     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3098,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-28",
-     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3026,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-29",
-     "event": "Southern Arizona Home Show\n(Formerly SAHBA)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 12007,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-17",
-     "event": "Lake Havasu Boat Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 790,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-18",
-     "event": "Lake Havasu Boat Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2458,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-19",
-     "event": "Lake Havasu Boat Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3033,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-24",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4164,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-25",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 15280,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-26",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 972,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-01",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6306,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-02",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6779,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-03",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3528,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-09",
-     "event": "Prescott Mother's Day Fine Art Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1512,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-10",
-     "event": "Prescott Mother's Day Fine Art Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 7035,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-15",
-     "event": "Overland Expo West",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4877,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-16",
-     "event": "Overland Expo West",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3211,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-17",
-     "event": "Overland Expo West",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1265,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-23",
-     "event": "Prescott Off Street Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2253,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-24",
-     "event": "Prescott Off Street Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 225,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-06",
-     "event": "Prescott Territorial Days",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2550,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-07",
-     "event": "Prescott Territorial Days",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3978,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-26",
-     "event": "Phoenix Volleyball Festival WK2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3407,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-27",
-     "event": "Phoenix Volleyball Festival WK2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1805,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-28",
-     "event": "Phoenix Volleyball Festival WK2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 752,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-03",
-     "event": "Flagstaff Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4374,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Flagstaff Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4354,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Flagstaff Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 9605,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-17",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 357,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 357,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 10387,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-24",
-     "event": "Snowflake Pioneer Days",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3469,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-25",
-     "event": "Snowflake Pioneer Days",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3469,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-01",
-     "event": "Prescott Summer Fine Art & Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3898,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-02",
-     "event": "Prescott Summer Fine Art & Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1379,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-26",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 168,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-26",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1084,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-27",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1229,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-27",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1229,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-28",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3147,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-28",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3147,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-29",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5550,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-04",
-     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 131,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3787,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Charlie Clark's Labor Day Fine Art & Craft Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1886,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-30",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3249,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2704,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1018,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-05",
-     "event": "Quilt, Craft & Sewing Festival - Tucson",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 7659,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Quilt, Craft & Sewing Festival - Tucson",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3908,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Italian Heritage Festival of Scottsdale",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4457,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Italian Heritage Festival of Scottsdale",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3205,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 266,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3092,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-15",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1674,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matt-foss"
   },
   {
    "id": "matthew-aragon",
