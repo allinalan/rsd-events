@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-06T03:02:49.681Z",
- "feedPulledAt": "2026-12-06T03:01:56.594Z",
+ "generatedAt": "2026-12-06T19:08:16.980Z",
+ "feedPulledAt": "2026-12-06T19:07:22.613Z",
  "window": {
-  "from": "2025-12-05",
-  "to": "2026-12-05"
+  "from": "2025-12-06",
+  "to": "2026-12-06"
  },
  "tierLines": {
   "ELITE": {
@@ -273,28 +273,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1632,
+     "key": 1441,
      "trad": 1113
     },
     "allIn": {
-     "key": 3263,
+     "key": 3123,
      "trad": 2226
     }
    },
    "shifts": {
-    "key": 14,
+    "key": 13,
     "trad": 30
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4104,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Dirt Expo",
@@ -495,7 +486,7 @@
    ],
    "tier": "ELITE",
    "formName": "Eli Camacho",
-   "missingCount": 15,
+   "missingCount": 16,
    "owed": [
     {
      "date": "2026-08-07",
@@ -633,6 +624,15 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
     },
     {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-06&entry.321892841=Key"
+    },
+    {
      "date": "2026-10-05",
      "event": "Eastern New Mexico State fair",
      "eventType": "Traditional",
@@ -662,11 +662,11 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1808,
+     "key": 1752,
      "trad": 238
     },
     "allIn": {
-     "key": 2169,
+     "key": 2253,
      "trad": 810
     }
    },
@@ -675,15 +675,6 @@
     "trad": 17
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1000,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -868,7 +859,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Cameron Couts",
-   "missingCount": 12,
+   "missingCount": 13,
    "owed": [
     {
      "date": "2026-09-30",
@@ -979,6 +970,15 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
     },
     {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-06&entry.321892841=Key"
+    },
+    {
      "date": "2026-03-18",
      "event": "Pinal County Fair",
      "eventType": "Traditional",
@@ -1017,7 +1017,7 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 772,
+     "key": 713,
      "trad": 617
     },
     "allIn": {
@@ -1026,19 +1026,10 @@
     }
    },
    "shifts": {
-    "key": 12,
+    "key": 13,
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-06",
      "event": "arrowhead mall",
@@ -1457,7 +1448,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Gerardo Ramirez",
-   "missingCount": 9,
+   "missingCount": 10,
    "owed": [
     {
      "date": "2026-08-09",
@@ -1539,11 +1530,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-06&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 1872,
+     "key": 1739,
      "trad": 1144
     },
     "allIn": {
@@ -1552,7 +1552,7 @@
     }
    },
    "shifts": {
-    "key": 13,
+    "key": 14,
     "trad": 35
    },
    "submitted": [
@@ -1999,7 +1999,7 @@
    ],
    "tier": "ELITE",
    "formName": "Alec Luyendyk",
-   "missingCount": 6,
+   "missingCount": 7,
    "owed": [
     {
      "date": "2026-10-23",
@@ -2054,11 +2054,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-06&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 2881,
+     "key": 2799,
      "trad": 1888
     },
     "allIn": {
@@ -2067,7 +2076,7 @@
     }
    },
    "shifts": {
-    "key": 34,
+    "key": 35,
     "trad": 9
    },
    "submitted": [
@@ -2525,28 +2534,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1505,
+     "key": 1449,
      "trad": 984
     },
     "allIn": {
-     "key": 1505,
+     "key": 1449,
      "trad": 1069
     }
    },
    "shifts": {
-    "key": 17,
+    "key": 16,
     "trad": 76
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2397,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -3923,161 +3923,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-gooch"
   },
   {
-   "id": "luke-mills",
-   "name": "Luke Mills",
-   "aliases": [
-    "Luke"
-   ],
-   "tier": "LEADER",
-   "formName": "Luke Mills",
-   "missingCount": 3,
-   "owed": [
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-09&entry.321892841=Key"
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-10&entry.321892841=Key"
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-11&entry.321892841=Key"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 4825,
-     "trad": null
-    },
-    "allIn": {
-     "key": 6141,
-     "trad": null
-    }
-   },
-   "shifts": {
-    "key": 14,
-    "trad": 0
-   },
-   "submitted": [
-    {
-     "date": "2026-03-06",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5004,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3466,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Maricopa County Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 9611,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-01",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1959,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-02",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4705,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-03",
-     "event": "Maricopa County Home & Flower Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4070,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 13557,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8643,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2967,
-     "counts": true,
-     "note": "the stat form had it dated 2026-10-04"
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5096,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8473,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
-  },
-  {
    "id": "adam-conroy",
    "name": "Adam Conroy",
    "aliases": [
@@ -4086,7 +3931,7 @@
    ],
    "tier": "ELITE",
    "formName": "Adam Conroy",
-   "missingCount": 2,
+   "missingCount": 3,
    "owed": [
     {
      "date": "2026-12-04",
@@ -4105,15 +3950,24 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-06&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 2659,
+     "key": 2564,
      "trad": 1678
     },
     "allIn": {
-     "key": 2972,
+     "key": 3045,
      "trad": 1678
     }
    },
@@ -4122,15 +3976,6 @@
     "trad": 9
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1805,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -4360,6 +4205,161 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-adam-conroy"
   },
   {
+   "id": "luke-mills",
+   "name": "Luke Mills",
+   "aliases": [
+    "Luke"
+   ],
+   "tier": "LEADER",
+   "formName": "Luke Mills",
+   "missingCount": 3,
+   "owed": [
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-09&entry.321892841=Key"
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-10&entry.321892841=Key"
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa Booth #3 (Exhibit Building) (#135/137) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Luke%20Mills&entry.984069513=Maricopa%20Booth%20%233%20(Exhibit%20Building)%20(%23135%2F137)%20(10x20%20Corner)&entry.884907221=2026-01-11&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 4825,
+     "trad": null
+    },
+    "allIn": {
+     "key": 6141,
+     "trad": null
+    }
+   },
+   "shifts": {
+    "key": 14,
+    "trad": 0
+   },
+   "submitted": [
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5004,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3466,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa County Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 9611,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-01",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1959,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-02",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4705,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-03",
+     "event": "Maricopa County Home & Flower Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4070,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 13557,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8643,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2967,
+     "counts": true,
+     "note": "the stat form had it dated 2026-10-04"
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5096,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8473,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
+  },
+  {
    "id": "matt-foss",
    "name": "Matt Foss",
    "aliases": [
@@ -4369,7 +4369,7 @@
    ],
    "tier": "COORDINATOR",
    "formName": "Matt Foss",
-   "missingCount": 2,
+   "missingCount": 3,
    "owed": [
     {
      "date": "2026-12-04",
@@ -4388,11 +4388,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-06&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 4410,
+     "key": 4337,
      "trad": 2833
     },
     "allIn": {
@@ -4401,7 +4410,7 @@
     }
    },
    "shifts": {
-    "key": 59,
+    "key": 60,
     "trad": 34
    },
    "submitted": [
@@ -5228,6 +5237,233 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matt-foss"
   },
   {
+   "id": "craig-coker",
+   "name": "Craig Coker",
+   "aliases": [
+    "Craig"
+   ],
+   "tier": "JV",
+   "formName": "Craig Coker",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-06",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Craig%20Coker&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-06&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 439
+    },
+    "allIn": {
+     "key": null,
+     "trad": 460
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 22
+   },
+   "submitted": [
+    {
+     "date": "2026-01-09",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 45,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 197,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2335,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1980,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 115,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 95,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 975,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 440,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 629,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 595,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 278,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
+  },
+  {
    "id": "alan-hernandez",
    "name": "Alan Hernandez",
    "aliases": [
@@ -5241,28 +5477,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 3496,
+     "key": 3575,
      "trad": 1605
     },
     "allIn": {
-     "key": 3496,
+     "key": 3575,
      "trad": 1605
     }
    },
    "shifts": {
-    "key": 45,
+    "key": 44,
     "trad": 14
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Dirt Expo",
@@ -5942,223 +6169,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
-  },
-  {
-   "id": "craig-coker",
-   "name": "Craig Coker",
-   "aliases": [
-    "Craig"
-   ],
-   "tier": "JV",
-   "formName": "Craig Coker",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 460
-    },
-    "allIn": {
-     "key": null,
-     "trad": 460
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 21
-   },
-   "submitted": [
-    {
-     "date": "2026-01-09",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 45,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-16",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 197,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2335,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1980,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 115,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 95,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 975,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 440,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 629,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 595,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-22",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-04",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-05",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 278,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
   },
   {
    "id": "david-roesch",
@@ -7045,15 +7055,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-05",
-     "event": "Chandler Fashion Square",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 569,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-06",
      "event": "Queen Creen Family Market - December",
      "eventType": "Traditional",
@@ -7773,27 +7774,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 205
+     "trad": 92
     },
     "allIn": {
      "key": null,
-     "trad": 205
+     "trad": 92
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 12
+    "trad": 11
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Mesa Market",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1450,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Chandler Fashion Center",
@@ -8111,15 +8103,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-05",
-     "event": "Mall at Sierra Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 79,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-06",
      "event": "Mall at Sierra Vista",
      "eventType": "Traditional",
@@ -8345,28 +8328,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 871,
+     "key": 872,
      "trad": 396
     },
     "allIn": {
-     "key": 871,
+     "key": 872,
      "trad": 396
     }
    },
    "shifts": {
-    "key": 11,
+    "key": 10,
     "trad": 18
    },
    "submitted": [
-    {
-     "date": "2025-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 861,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-06",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
