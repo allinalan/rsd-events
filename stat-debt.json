@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-06T22:26:19.343Z",
- "feedPulledAt": "2026-12-06T22:25:20.638Z",
+ "generatedAt": "2026-12-06T22:41:13.866Z",
+ "feedPulledAt": "2026-12-06T22:40:20.705Z",
  "window": {
   "from": "2025-12-06",
   "to": "2026-12-06"
@@ -2999,413 +2999,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
   },
   {
-   "id": "alec-luyendyk",
-   "name": "Alec Luyendyk",
-   "aliases": [
-    "Alec"
-   ],
-   "tier": "ELITE",
-   "formName": "Alec Luyendyk",
-   "missingCount": 5,
-   "owed": [
-    {
-     "date": "2026-10-23",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-23&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-10-24",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-24&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-10-25",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-25&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-14",
-     "event": "AZ Fall Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-14&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-15",
-     "event": "AZ Fall Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-15&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 3014,
-     "trad": 1888
-    },
-    "allIn": {
-     "key": 3014,
-     "trad": 4247
-    }
-   },
-   "shifts": {
-    "key": 33,
-    "trad": 9
-   },
-   "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2842,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-07",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 79,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6835,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6268,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Barrett- Jackson Car auction w1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1249,
-     "counts": true,
-     "note": "the stat form had it dated 2026-01-16"
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Barrett- Jackson Car auction w1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3281,
-     "counts": true,
-     "note": "the stat form had it dated 2026-04-18"
-    },
-    {
-     "date": "2026-01-22",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6990,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4751,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 7294,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1872,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1955,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1069,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-13",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1895,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-14",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3123,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1080,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-27",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 454,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-28",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1628,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-29",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3960,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-12",
-     "event": "Mesa Market Place Swapmeet A Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1984,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-24",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1626,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-25",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5033,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-26",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 758,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-03",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5876,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 7275,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1854,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-17",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2009,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 9213,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4273,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Prescott Labor Day Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1500,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Prescott Labor Day Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2937,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 82,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1802,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Southern Arizona Home Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 682,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Fall Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8419,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Fall Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 48,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-alec-luyendyk"
-  },
-  {
    "id": "jeremy-katen",
    "name": "Jeremy Katen",
    "aliases": [
@@ -5217,6 +4810,404 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matt-foss"
+  },
+  {
+   "id": "alec-luyendyk",
+   "name": "Alec Luyendyk",
+   "aliases": [
+    "Alec"
+   ],
+   "tier": "ELITE",
+   "formName": "Alec Luyendyk",
+   "missingCount": 2,
+   "owed": [
+    {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-06&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 2842,
+     "trad": 3123
+    },
+    "allIn": {
+     "key": 3014,
+     "trad": 3123
+    }
+   },
+   "shifts": {
+    "key": 35,
+    "trad": 6
+   },
+   "submitted": [
+    {
+     "date": "2025-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2842,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-07",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 79,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6835,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6268,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Barrett- Jackson Car auction w1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1249,
+     "counts": true,
+     "note": "the stat form had it dated 2026-01-16"
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Barrett- Jackson Car auction w1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3281,
+     "counts": true,
+     "note": "the stat form had it dated 2026-04-18"
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6990,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4751,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 7294,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1872,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1955,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1069,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1895,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3123,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1080,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 454,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1628,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3960,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-12",
+     "event": "Mesa Market Place Swapmeet A Row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1984,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1626,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5033,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 758,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5876,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 7275,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1854,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2009,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 9213,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4273,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Prescott Labor Day Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1500,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Prescott Labor Day Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2937,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 82,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1802,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Southern Arizona Home Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 682,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8419,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 48,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-14",
+     "event": "AZ Fall Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 678,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-15",
+     "event": "AZ Fall Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1069,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-alec-luyendyk"
   },
   {
    "id": "craig-coker",
