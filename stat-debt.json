@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-05T03:05:30.913Z",
- "feedPulledAt": "2026-12-05T03:04:21.903Z",
+ "generatedAt": "2026-12-06T03:02:49.681Z",
+ "feedPulledAt": "2026-12-06T03:01:56.594Z",
  "window": {
-  "from": "2025-12-04",
-  "to": "2026-12-04"
+  "from": "2025-12-05",
+  "to": "2026-12-05"
  },
  "tierLines": {
   "ELITE": {
@@ -34,8 +34,17 @@
    ],
    "tier": "JV",
    "formName": "Adam Jeffrey",
-   "missingCount": 21,
+   "missingCount": 22,
    "owed": [
+    {
+     "date": "2025-12-07",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Dirt%20Expo&entry.884907221=2025-12-07&entry.321892841=Key"
+    },
     {
      "date": "2026-03-22",
      "event": "NHRA Nationals",
@@ -264,11 +273,11 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1654,
+     "key": 1632,
      "trad": 1113
     },
     "allIn": {
-     "key": 2895,
+     "key": 3263,
      "trad": 2226
     }
    },
@@ -294,15 +303,6 @@
      "cpo": 4763,
      "counts": true,
      "note": ""
-    },
-    {
-     "date": "2025-12-07",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 315,
-     "counts": true,
-     "note": "the stat form had it dated 2025-12-04"
     },
     {
      "date": "2026-01-09",
@@ -495,7 +495,7 @@
    ],
    "tier": "ELITE",
    "formName": "Eli Camacho",
-   "missingCount": 14,
+   "missingCount": 15,
    "owed": [
     {
      "date": "2026-08-07",
@@ -624,6 +624,15 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
     },
     {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
      "date": "2026-10-05",
      "event": "Eastern New Mexico State fair",
      "eventType": "Traditional",
@@ -653,7 +662,7 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1914,
+     "key": 1808,
      "trad": 238
     },
     "allIn": {
@@ -662,7 +671,7 @@
     }
    },
    "shifts": {
-    "key": 17,
+    "key": 18,
     "trad": 17
    },
    "submitted": [
@@ -859,7 +868,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Cameron Couts",
-   "missingCount": 11,
+   "missingCount": 12,
    "owed": [
     {
      "date": "2026-09-30",
@@ -961,6 +970,15 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-10-24&entry.321892841=Traditional"
     },
     {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
+    },
+    {
      "date": "2026-03-18",
      "event": "Pinal County Fair",
      "eventType": "Traditional",
@@ -999,7 +1017,7 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 842,
+     "key": 772,
      "trad": 617
     },
     "allIn": {
@@ -1008,7 +1026,7 @@
     }
    },
    "shifts": {
-    "key": 11,
+    "key": 12,
     "trad": 45
    },
    "submitted": [
@@ -1439,7 +1457,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Gerardo Ramirez",
-   "missingCount": 8,
+   "missingCount": 9,
    "owed": [
     {
      "date": "2026-08-09",
@@ -1512,11 +1530,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 2029,
+     "key": 1872,
      "trad": 1144
     },
     "allIn": {
@@ -1525,7 +1552,7 @@
     }
    },
    "shifts": {
-    "key": 12,
+    "key": 13,
     "trad": 35
    },
    "submitted": [
@@ -1963,6 +1990,422 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jerry-ramirez"
+  },
+  {
+   "id": "alec-luyendyk",
+   "name": "Alec Luyendyk",
+   "aliases": [
+    "Alec"
+   ],
+   "tier": "ELITE",
+   "formName": "Alec Luyendyk",
+   "missingCount": 6,
+   "owed": [
+    {
+     "date": "2026-10-23",
+     "event": "Sonoran Fine Art & Wine Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-23&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Sonoran Fine Art & Wine Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-24&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Sonoran Fine Art & Wine Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-25&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-14",
+     "event": "AZ Fall Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-14&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-15",
+     "event": "AZ Fall Art in the Park",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-15&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 2881,
+     "trad": 1888
+    },
+    "allIn": {
+     "key": 2969,
+     "trad": 4247
+    }
+   },
+   "shifts": {
+    "key": 34,
+    "trad": 9
+   },
+   "submitted": [
+    {
+     "date": "2025-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2842,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-07",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 79,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6835,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6268,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Barrett- Jackson Car auction w1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1249,
+     "counts": true,
+     "note": "the stat form had it dated 2026-01-16"
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Barrett- Jackson Car auction w1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3281,
+     "counts": true,
+     "note": "the stat form had it dated 2026-04-18"
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6990,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4751,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 7294,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1872,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1955,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1069,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1895,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3123,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Tempe Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1080,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 454,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1628,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3960,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-12",
+     "event": "Mesa Market Place Swapmeet A Row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1984,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1626,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5033,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 758,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5876,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 7275,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1854,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2009,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 9213,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4273,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Prescott Labor Day Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "$1,500 waiting on Vector (counts once VectorConnect shows it)"
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Prescott Labor Day Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2937,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 82,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1802,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Southern Arizona Home Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 682,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8419,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 48,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-alec-luyendyk"
   },
   {
    "id": "johnathan-parker",
@@ -2981,413 +3424,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
   },
   {
-   "id": "alec-luyendyk",
-   "name": "Alec Luyendyk",
-   "aliases": [
-    "Alec"
-   ],
-   "tier": "ELITE",
-   "formName": "Alec Luyendyk",
-   "missingCount": 5,
-   "owed": [
-    {
-     "date": "2026-10-23",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-23&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-10-24",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-24&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-10-25",
-     "event": "Sonoran Fine Art & Wine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=Sonoran%20Fine%20Art%20%26%20Wine%20Fall%20Festival&entry.884907221=2026-10-25&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-14",
-     "event": "AZ Fall Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-14&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-15",
-     "event": "AZ Fall Art in the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Alec%20Luyendyk&entry.984069513=AZ%20Fall%20Art%20in%20the%20Park&entry.884907221=2026-11-15&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 2969,
-     "trad": 1888
-    },
-    "allIn": {
-     "key": 2969,
-     "trad": 4247
-    }
-   },
-   "shifts": {
-    "key": 33,
-    "trad": 9
-   },
-   "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2842,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-07",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 79,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6835,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6268,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Barrett- Jackson Car auction w1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1249,
-     "counts": true,
-     "note": "the stat form had it dated 2026-01-16"
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Barrett- Jackson Car auction w1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3281,
-     "counts": true,
-     "note": "the stat form had it dated 2026-04-18"
-    },
-    {
-     "date": "2026-01-22",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6990,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4751,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 7294,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1872,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1955,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1069,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-13",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1895,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-14",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3123,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "event": "Tempe Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1080,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-27",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 454,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-28",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1628,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-29",
-     "event": "Spring Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3960,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-12",
-     "event": "Mesa Market Place Swapmeet A Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1984,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-24",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1626,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-25",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5033,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-26",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 758,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-03",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5876,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 7275,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1854,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-17",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2009,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 9213,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4273,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Prescott Labor Day Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "$1,500 waiting on Vector (counts once VectorConnect shows it)"
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Prescott Labor Day Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2937,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 82,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1802,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Southern Arizona Home Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 682,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Fall Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8419,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Fall Carefree Fine Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 48,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-alec-luyendyk"
-  },
-  {
    "id": "jeremy-katen",
    "name": "Jeremy Katen",
    "aliases": [
@@ -4050,7 +4086,7 @@
    ],
    "tier": "ELITE",
    "formName": "Adam Conroy",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2026-12-04",
@@ -4060,11 +4096,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-04&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-05&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 2807,
+     "key": 2659,
      "trad": 1678
     },
     "allIn": {
@@ -4073,7 +4118,7 @@
     }
    },
    "shifts": {
-    "key": 18,
+    "key": 19,
     "trad": 9
    },
    "submitted": [
@@ -4315,215 +4360,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-adam-conroy"
   },
   {
-   "id": "craig-coker",
-   "name": "Craig Coker",
-   "aliases": [
-    "Craig"
-   ],
-   "tier": "JV",
-   "formName": "Craig Coker",
-   "missingCount": 1,
-   "owed": [
-    {
-     "date": "2026-12-04",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Craig%20Coker&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-04&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 469
-    },
-    "allIn": {
-     "key": null,
-     "trad": 494
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 20
-   },
-   "submitted": [
-    {
-     "date": "2026-01-09",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 45,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-16",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 197,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2335,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1980,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 115,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 95,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 975,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 440,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 629,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 595,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-22",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
-  },
-  {
    "id": "matt-foss",
    "name": "Matt Foss",
    "aliases": [
@@ -4533,7 +4369,7 @@
    ],
    "tier": "COORDINATOR",
    "formName": "Matt Foss",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2026-12-04",
@@ -4543,11 +4379,20 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-04&entry.321892841=Key"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Dirt Expo",
+     "eventType": "Key",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Dirt%20Expo&entry.884907221=2026-12-05&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 4486,
+     "key": 4410,
      "trad": 2833
     },
     "allIn": {
@@ -4556,7 +4401,7 @@
     }
    },
    "shifts": {
-    "key": 58,
+    "key": 59,
     "trad": 34
    },
    "submitted": [
@@ -6097,6 +5942,223 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
+  },
+  {
+   "id": "craig-coker",
+   "name": "Craig Coker",
+   "aliases": [
+    "Craig"
+   ],
+   "tier": "JV",
+   "formName": "Craig Coker",
+   "missingCount": 0,
+   "owed": [],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 460
+    },
+    "allIn": {
+     "key": null,
+     "trad": 460
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 21
+   },
+   "submitted": [
+    {
+     "date": "2026-01-09",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 45,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 197,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2335,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1980,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 115,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 95,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 975,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 440,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 629,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 595,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 278,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
   },
   {
    "id": "david-roesch",
