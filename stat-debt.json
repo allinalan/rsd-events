@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-07T03:02:09.806Z",
- "feedPulledAt": "2026-12-07T03:00:51.484Z",
+ "generatedAt": "2026-12-07T19:50:38.732Z",
+ "feedPulledAt": "2026-12-07T19:49:40.476Z",
  "window": {
-  "from": "2025-12-06",
-  "to": "2026-12-06"
+  "from": "2025-12-07",
+  "to": "2026-12-07"
  },
  "tierLines": {
   "ELITE": {
@@ -273,28 +273,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1441,
-     "trad": 1113
+     "key": 1165,
+     "trad": 959
     },
     "allIn": {
-     "key": 3123,
-     "trad": 2226
+     "key": 2795,
+     "trad": 2065
     }
    },
    "shifts": {
-    "key": 13,
-    "trad": 30
+    "key": 12,
+    "trad": 28
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4763,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-09",
      "event": "Ultimate RV Show - Mesa",
@@ -318,15 +309,6 @@
      "event": "Casa Grande Downtown Street Fair",
      "eventType": "Traditional",
      "shiftLabel": null,
-     "cpo": 1881,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Casa Grande Downtown Street fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
      "cpo": 2082,
      "counts": true,
      "note": ""
@@ -337,15 +319,6 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 5156,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Casa Grande Downtown Street Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4670,
      "counts": true,
      "note": ""
     },
@@ -662,28 +635,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1802,
+     "key": 1627,
      "trad": 238
     },
     "allIn": {
-     "key": 2336,
+     "key": 2148,
      "trad": 810
     }
    },
    "shifts": {
-    "key": 17.5,
+    "key": 16.5,
     "trad": 17
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4689,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -1018,27 +982,18 @@
    "averages": {
     "withMissing": {
      "key": 741,
-     "trad": 617
+     "trad": 583
     },
     "allIn": {
      "key": 882,
-     "trad": 817
+     "trad": 777
     }
    },
    "shifts": {
     "key": 12.5,
-    "trad": 45
+    "trad": 44
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2111,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
     {
      "date": "2025-12-07",
      "event": "arrowhead mall",
@@ -1543,28 +1498,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1739,
+     "key": 1697,
      "trad": 1144
     },
     "allIn": {
-     "key": 2213,
+     "key": 2207,
      "trad": 1429
     }
    },
    "shifts": {
-    "key": 14,
+    "key": 13,
     "trad": 35
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2275,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Oro Valley Festival of the Arts",
@@ -2109,28 +2055,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1496,
-     "trad": 984
+     "key": 1584,
+     "trad": 997
     },
     "allIn": {
-     "key": 1496,
-     "trad": 1069
+     "key": 1584,
+     "trad": 1084
     }
    },
    "shifts": {
-    "key": 15.5,
-    "trad": 76
+    "key": 14.5,
+    "trad": 75
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 210,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -2978,15 +2915,6 @@
      "note": ""
     },
     {
-     "date": "2026-11-21",
-     "event": "Scottsdale Home & Health Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
      "date": "2026-11-22",
      "event": "Gilbert Days Rodeo",
      "eventType": "Traditional",
@@ -3056,16 +2984,16 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 4732,
+     "key": 4807,
      "trad": 0
     },
     "allIn": {
-     "key": 5521,
+     "key": 5655,
      "trad": null
     }
    },
    "shifts": {
-    "key": 21,
+    "key": 20,
     "trad": 2
    },
    "submitted": [
@@ -3219,15 +3147,6 @@
      "eventType": "Key",
      "shiftLabel": null,
      "cpo": 9049,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-15",
-     "event": "Fountain Hills Art Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3240,
      "counts": true,
      "note": ""
     }
@@ -3538,28 +3457,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 2564,
+     "key": 2563,
      "trad": 1678
     },
     "allIn": {
-     "key": 3045,
+     "key": 3075,
      "trad": 1678
     }
    },
    "shifts": {
-    "key": 19,
+    "key": 18,
     "trad": 9
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2597,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
@@ -3977,16 +3887,16 @@
    "averages": {
     "withMissing": {
      "key": 4337,
-     "trad": 2874
+     "trad": 2961
     },
     "allIn": {
      "key": 4565,
-     "trad": 2874
+     "trad": 2961
     }
    },
    "shifts": {
     "key": 60,
-    "trad": 32
+    "trad": 31
    },
    "submitted": [
     {
@@ -4633,15 +4543,6 @@
      "event": "Apache County Fair",
      "eventType": "Traditional",
      "shiftLabel": null,
-     "cpo": 168,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-26",
-     "event": "Apache County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
      "cpo": 1084,
      "counts": true,
      "note": ""
@@ -5034,28 +4935,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 3575,
+     "key": 3613,
      "trad": 1605
     },
     "allIn": {
-     "key": 3575,
+     "key": 3613,
      "trad": 1605
     }
    },
    "shifts": {
-    "key": 44,
+    "key": 43,
     "trad": 14
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1929,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Dirt Expo",
@@ -5584,28 +5476,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 2931,
+     "key": 2934,
      "trad": 3123
     },
     "allIn": {
-     "key": 2931,
+     "key": 2934,
      "trad": 3123
     }
    },
    "shifts": {
-    "key": 35,
+    "key": 34,
     "trad": 6
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2842,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Oro Valley Festival of the Arts",
@@ -5983,36 +5866,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 449
+     "trad": 494
     },
     "allIn": {
      "key": null,
-     "trad": 449
+     "trad": 494
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 14
+    "trad": 12
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Mesa Marketplace B Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 83,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-06",
-     "event": "Mesa Marketplace B Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 279,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Mesa Marketplace B Row",
@@ -6226,16 +6091,16 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 4494,
+     "key": 4561,
      "trad": 2991
     },
     "allIn": {
-     "key": 4494,
+     "key": 4561,
      "trad": 2991
     }
    },
    "shifts": {
-    "key": 42,
+    "key": 41,
     "trad": 6
    },
    "submitted": [
@@ -6406,18 +6271,9 @@
      "event": "Maricopa Booth #2 #501/503",
      "eventType": "Key",
      "shiftLabel": null,
-     "cpo": 1777,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Maricopa County Home & Landscape Show (Glendale)",
-     "eventType": "Key",
-     "shiftLabel": null,
      "cpo": 2350,
      "counts": true,
-     "note": "submitted but not on the shift schedule"
+     "note": ""
     },
     {
      "date": "2026-03-14",
@@ -6969,27 +6825,18 @@
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 662
+     "trad": 661
     },
     "allIn": {
      "key": 1484,
-     "trad": 662
+     "trad": 661
     }
    },
    "shifts": {
     "key": 1,
-    "trad": 48
+    "trad": 47
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Queen Creen Family Market - December",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 720,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Chandler Fashion Square",
@@ -7714,15 +7561,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-06",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 156,
-     "counts": false,
-     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-12",
      "event": "Mesa marketplace",
      "eventType": "Traditional",
@@ -8030,15 +7868,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-06",
-     "event": "Mall at Sierra Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1124,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-07",
      "event": "Mall at Sierra Vista",
      "eventType": "Traditional",
@@ -8246,28 +8075,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 918,
+     "key": 909,
      "trad": 396
     },
     "allIn": {
-     "key": 918,
+     "key": 909,
      "trad": 396
     }
    },
    "shifts": {
-    "key": 9.5,
+    "key": 8.5,
     "trad": 18
    },
    "submitted": [
-    {
-     "date": "2025-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 996,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-07",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
