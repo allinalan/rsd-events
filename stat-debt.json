@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-07T22:44:35.273Z",
- "feedPulledAt": "2026-12-07T22:43:32.342Z",
+ "generatedAt": "2026-12-07T23:20:13.476Z",
+ "feedPulledAt": "2026-12-07T23:19:12.888Z",
  "window": {
   "from": "2025-12-07",
   "to": "2026-12-07"
@@ -2051,6 +2051,39 @@
      "counts": false,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-08&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-30",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-30&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -3198,6 +3231,50 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Anthem's%20Market%20In%20the%20Park&entry.884907221=2026-11-29&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-01&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-02&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-03&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-04&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -5990,13 +6067,62 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
   },
   {
+   "id": "chris-boadu",
+   "name": "Chris Boadu",
+   "aliases": [],
+   "tier": "FRESHMAN",
+   "formName": null,
+   "missingCount": 0,
+   "owed": [
+    {
+     "date": "2026-12-03",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-03&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": null
+    },
+    "allIn": {
+     "key": null,
+     "trad": null
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 0
+   },
+   "submitted": [],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-chris-boadu"
+  },
+  {
    "id": "david-roesch",
    "name": "David Roesch",
    "aliases": [],
    "tier": "FRESHMAN",
    "formName": "David Roesch",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-05",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=__other_option__&entry.37139300.other_option_response=David%20Roesch&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-05&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
      "key": null,
@@ -6829,6 +6955,83 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Tyson%20Wells%20Rock%20%26%20Gem%20Show%20WK%202&entry.884907221=2026-01-11&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-27&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-01&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-02&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-05&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-06&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7489,7 +7692,19 @@
    "tier": "FRESHMAN",
    "formName": "Reed Ehmann",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-03",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=__other_option__&entry.37139300.other_option_response=Reed%20Ehmann&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-03&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
      "key": null,
