@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-08T03:03:01.701Z",
+ "generatedAt": "2026-12-08T21:05:57.844Z",
  "feedPulledAt": "2026-12-08T03:01:39.767Z",
  "window": {
-  "from": "2025-12-07",
-  "to": "2026-12-07"
+  "from": "2025-12-08",
+  "to": "2026-12-08"
  },
  "tierLines": {
   "ELITE": {
@@ -34,17 +34,8 @@
    ],
    "tier": "JV",
    "formName": "Adam Jeffrey",
-   "missingCount": 19,
+   "missingCount": 18,
    "owed": [
-    {
-     "date": "2025-12-07",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Dirt%20Expo&entry.884907221=2025-12-07&entry.321892841=Key"
-    },
     {
      "date": "2026-03-22",
      "event": "NHRA Nationals",
@@ -246,7 +237,7 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1165,
+     "key": 1270,
      "trad": 1160
     },
     "allIn": {
@@ -255,7 +246,7 @@
     }
    },
    "shifts": {
-    "key": 12,
+    "key": 11,
     "trad": 28
    },
    "submitted": [
@@ -584,7 +575,7 @@
      "eventType": "Key",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
     },
     {
@@ -593,7 +584,7 @@
      "eventType": "Key",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
     },
     {
@@ -602,7 +593,7 @@
      "eventType": "Key",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Eli%20Camacho&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-06&entry.321892841=Key"
     },
     {
@@ -635,28 +626,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1627,
+     "key": 1661,
      "trad": 238
     },
     "allIn": {
-     "key": 2148,
+     "key": 2238,
      "trad": 810
     }
    },
    "shifts": {
-    "key": 16.5,
+    "key": 15.5,
     "trad": 17
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1115,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-13",
      "event": "4th ave",
@@ -977,32 +959,34 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=UTV%20Rally%20at%20Mormon%20Lake&entry.884907221=2026-05-02&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-07",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-07&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
     "withMissing": {
      "key": 741,
-     "trad": 583
+     "trad": 572
     },
     "allIn": {
      "key": 882,
-     "trad": 777
+     "trad": 769
     }
    },
    "shifts": {
     "key": 12.5,
-    "trad": 44
+    "trad": 43
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "arrowhead mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1052,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
     {
      "date": "2025-12-12",
      "event": "4th ave",
@@ -1474,7 +1458,7 @@
      "eventType": "Key",
      "shiftLabel": "Shift 2",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-04&entry.321892841=Key"
     },
     {
@@ -1483,7 +1467,7 @@
      "eventType": "Key",
      "shiftLabel": "Shift 2",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-05&entry.321892841=Key"
     },
     {
@@ -1492,34 +1476,25 @@
      "eventType": "Key",
      "shiftLabel": "Shift 2",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Tempe%20Festival%20of%20the%20Arts%20-%20Booth%20%231%201126&entry.884907221=2026-12-06&entry.321892841=Key"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 1697,
+     "key": 1748,
      "trad": 1144
     },
     "allIn": {
-     "key": 2207,
+     "key": 2331,
      "trad": 1429
     }
    },
    "shifts": {
-    "key": 13,
+    "key": 12,
     "trad": 35
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1091,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-09",
      "event": "Cielo vista mall",
@@ -2088,28 +2063,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1584,
+     "key": 1692,
      "trad": 997
     },
     "allIn": {
-     "key": 1584,
+     "key": 1692,
      "trad": 1084
     }
    },
    "shifts": {
-    "key": 14.5,
+    "key": 13.5,
     "trad": 75
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 129,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-11",
      "event": "Chandler Fashion Center",
@@ -3534,28 +3500,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 2563,
+     "key": 2601,
      "trad": 1678
     },
     "allIn": {
-     "key": 3075,
+     "key": 3159,
      "trad": 1678
     }
    },
    "shifts": {
-    "key": 18,
+    "key": 17,
     "trad": 9
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1905,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-09",
      "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
@@ -5012,28 +4969,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 3613,
+     "key": 3648,
      "trad": 1605
     },
     "allIn": {
-     "key": 3613,
+     "key": 3648,
      "trad": 1605
     }
    },
    "shifts": {
-    "key": 43,
+    "key": 42,
     "trad": 14
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2163,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-09",
      "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
@@ -5553,28 +5501,19 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 2934,
+     "key": 3020,
      "trad": 3123
     },
     "allIn": {
-     "key": 2934,
+     "key": 3020,
      "trad": 3123
     }
    },
    "shifts": {
-    "key": 34,
+    "key": 33,
     "trad": 6
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 79,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-09",
      "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
@@ -5943,27 +5882,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 494
+     "trad": 518
     },
     "allIn": {
      "key": null,
-     "trad": 494
+     "trad": 518
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 12
+    "trad": 11
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Mesa Marketplace B Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 223,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-19",
      "event": "Mesa Market Place Swapmeet B ROW",
@@ -7050,15 +6980,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-07",
-     "event": "Chandler Fashion Square",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 690,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-10",
      "event": "Chandler Fashion Square",
      "eventType": "Traditional",
@@ -8101,15 +8022,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-07",
-     "event": "Mall at Sierra Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1325,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-11",
      "event": "Arrowhead Mall",
      "eventType": "Traditional",
@@ -8305,31 +8217,34 @@
    "tier": "VARSITY",
    "formName": "Zach Duran",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-07",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Zach%20Duran&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-07&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
-     "key": 909,
+     "key": 1024,
      "trad": 396
     },
     "allIn": {
-     "key": 909,
+     "key": 1024,
      "trad": 396
     }
    },
    "shifts": {
-    "key": 8.5,
+    "key": 7.5,
     "trad": 18
    },
    "submitted": [
-    {
-     "date": "2025-12-07",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 46,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-10",
      "event": "Sahaurita Art on the Lake Festival",
