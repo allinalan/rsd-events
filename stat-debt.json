@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-09T16:05:05.942Z",
- "feedPulledAt": "2026-12-09T16:00:02.569Z",
+ "generatedAt": "2026-12-09T16:14:15.787Z",
+ "feedPulledAt": "2026-12-09T16:13:03.824Z",
  "window": {
   "from": "2025-12-09",
   "to": "2026-12-09"
@@ -6006,43 +6006,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
-  },
-  {
-   "id": "chris-boadu",
-   "name": "Chris Boadu",
-   "aliases": [],
-   "tier": "FRESHMAN",
-   "formName": null,
-   "missingCount": 0,
-   "owed": [
-    {
-     "date": "2026-12-03",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-03&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": null
-    },
-    "allIn": {
-     "key": null,
-     "trad": null
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 0
-   },
-   "submitted": [],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-chris-boadu"
   },
   {
    "id": "david-roesch",
