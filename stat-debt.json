@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-09T03:04:39.495Z",
- "feedPulledAt": "2026-12-09T03:03:44.687Z",
+ "generatedAt": "2026-12-09T16:05:05.942Z",
+ "feedPulledAt": "2026-12-09T16:00:02.569Z",
  "window": {
-  "from": "2025-12-08",
-  "to": "2026-12-08"
+  "from": "2025-12-09",
+  "to": "2026-12-09"
  },
  "tierLines": {
   "ELITE": {
@@ -3239,6 +3239,17 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-04&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-08",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-08&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
     }
@@ -6615,16 +6626,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 137
+     "trad": 69
     },
     "allIn": {
      "key": null,
-     "trad": 137
+     "trad": 69
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 1
+    "trad": 2
    },
    "submitted": [
     {
@@ -6635,6 +6646,15 @@
      "cpo": 137,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-joaquin-bybee"
@@ -8217,7 +8237,19 @@
    "tier": "VARSITY",
    "formName": "Zach Duran",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-08",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Zach%20Duran&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-08&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
      "key": 1024,
