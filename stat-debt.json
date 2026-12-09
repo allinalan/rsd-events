@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-08T21:06:46.953Z",
- "feedPulledAt": "2026-12-08T03:01:39.767Z",
+ "generatedAt": "2026-12-09T03:04:39.495Z",
+ "feedPulledAt": "2026-12-09T03:03:44.687Z",
  "window": {
   "from": "2025-12-08",
   "to": "2026-12-08"
@@ -8217,19 +8217,7 @@
    "tier": "VARSITY",
    "formName": "Zach Duran",
    "missingCount": 0,
-   "owed": [
-    {
-     "date": "2026-12-07",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Zach%20Duran&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-07&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
+   "owed": [],
    "averages": {
     "withMissing": {
      "key": 1024,
@@ -8505,6 +8493,15 @@
      "cpo": 2410,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-07",
+     "event": "Chandler Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 493,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-zach-duran"
