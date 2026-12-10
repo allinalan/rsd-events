@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-10T04:14:00.030Z",
- "feedPulledAt": "2026-12-10T04:12:55.506Z",
+ "generatedAt": "2026-12-10T17:38:58.128Z",
+ "feedPulledAt": "2026-12-10T17:37:50.462Z",
  "window": {
-  "from": "2025-12-09",
-  "to": "2026-12-09"
+  "from": "2025-12-10",
+  "to": "2026-12-10"
  },
  "tierLines": {
   "ELITE": {
@@ -1495,15 +1495,6 @@
     "trad": 35
    },
    "submitted": [
-    {
-     "date": "2025-12-09",
-     "event": "Cielo vista mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 293,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-12",
      "event": "Cielo Vista Mall",
@@ -3250,6 +3241,17 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-08&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-09",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-09&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
     }
@@ -6012,16 +6014,16 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 4316,
+     "key": 4381,
      "trad": 2961
     },
     "allIn": {
-     "key": 4316,
+     "key": 4381,
      "trad": 2961
     }
    },
    "shifts": {
-    "key": 61,
+    "key": 60,
     "trad": 31
    },
    "submitted": [
@@ -6843,15 +6845,6 @@
      "cpo": 372,
      "counts": true,
      "note": ""
-    },
-    {
-     "date": "2026-12-06",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 372,
-     "counts": true,
-     "note": ""
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matt-foss"
@@ -6951,6 +6944,17 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-06&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-09",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-09&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
     }
@@ -7834,16 +7838,16 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 0,
+     "key": null,
      "trad": 1144
     },
     "allIn": {
-     "key": 0,
+     "key": null,
      "trad": 1144
     }
    },
    "shifts": {
-    "key": 1,
+    "key": 0,
     "trad": 6
    },
    "submitted": [
@@ -7900,15 +7904,6 @@
      "cpo": 3236,
      "counts": true,
      "note": ""
-    },
-    {
-     "date": "2026-12-05",
-     "event": "Dirt Expo",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-roman-earhart"
