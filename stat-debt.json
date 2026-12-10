@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-10T03:02:26.272Z",
- "feedPulledAt": "2026-12-10T03:00:51.326Z",
+ "generatedAt": "2026-12-10T04:14:00.030Z",
+ "feedPulledAt": "2026-12-10T04:12:55.506Z",
  "window": {
   "from": "2025-12-09",
   "to": "2026-12-09"
@@ -8223,19 +8223,7 @@
    "tier": "VARSITY",
    "formName": "Zach Duran",
    "missingCount": 0,
-   "owed": [
-    {
-     "date": "2026-12-08",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Zach%20Duran&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-08&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
+   "owed": [],
    "averages": {
     "withMissing": {
      "key": 1024,
@@ -8518,6 +8506,15 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 493,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-08",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 284,
      "counts": false,
      "note": "mall shift, not counted (only counts when it helps the average)"
     }
