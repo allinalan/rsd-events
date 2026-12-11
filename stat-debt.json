@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-11T19:43:59.652Z",
- "feedPulledAt": "2026-12-11T19:42:39.450Z",
+ "generatedAt": "2026-12-11T21:08:28.822Z",
+ "feedPulledAt": "2026-12-11T21:06:58.583Z",
  "window": {
   "from": "2025-12-11",
   "to": "2026-12-11"
@@ -6209,19 +6209,7 @@
    "tier": "FRESHMAN",
    "formName": "David Roesch",
    "missingCount": 0,
-   "owed": [
-    {
-     "date": "2026-12-05",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=__other_option__&entry.37139300.other_option_response=David%20Roesch&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-05&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
+   "owed": [],
    "averages": {
     "withMissing": {
      "key": null,
@@ -6299,6 +6287,15 @@
      "cpo": 0,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 112,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-david-roesch"

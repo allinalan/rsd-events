@@ -1,0 +1,6423 @@
+{
+ "v": 1,
+ "generatedAt": "2026-12-11T21:08:26.927Z",
+ "feedPulledAt": "2026-12-11T21:06:58.583Z",
+ "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
+ "meeting": {
+  "label": "Spring 2027",
+  "date": "2027-01-13"
+ },
+ "window": {
+  "from": "2025-12-11",
+  "to": "2026-12-11"
+ },
+ "target": {
+  "from": "2026-01-13",
+  "to": "2027-01-13",
+  "date": "2027-01-13"
+ },
+ "status": {
+  "shiftAverage": {
+   "tag": "LIVE",
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-11. Every stat turned in changes it."
+  },
+  "campaign": {
+   "tag": "PARTIAL",
+   "note": "From VectorConnect Team Sales pulled 2026-12-08: each rep's sales at Rising Sun events, 2026-09-01 to 2026-12-08. The campaign closes 2026-12-31, so expect this leg to move."
+  },
+  "sales": {
+   "tag": "CARRIED OVER",
+   "note": "These are the figures from the last meeting. Fresh 12-month and career totals come from Wes Frank's report two days before the meeting, so they will change."
+  },
+  "ror": "ROR LEDGER: not on the team page yet (ror-ledger-public is not there; Alan turns it on when he tells the team: touch data/ror-ledger-public). Figures are Vector's; the meeting board applies ROR."
+ },
+ "rules": {
+  "categories": {
+   "ELITE": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4
+    }
+   ],
+   "VARSITY": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4
+    }
+   ],
+   "JV": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4
+    }
+   ]
+  },
+  "levels": {
+   "ELITE": {
+    "label": "Elite",
+    "key": 3250,
+    "traditional": 2200,
+    "minShifts": 10,
+    "careerSales": 500000,
+    "last12Sales": 200000,
+    "manual": [
+     "Own complete booth display (blue or white CUTCO canopy, 2× 5ft + 1× 6ft blue CUTCO cloths, full event display kit, blue or white backdrop, biz samples)",
+     "Attended SC1 or SC2 the prior summer + PUSH countdown",
+     "Yearly Business Plan submitted to DM and Coordinator by the January meeting",
+     "7 service event days per year, or 1 Team Service Event Blitz Week (min 5 days); El Paso reps: 5 in El Paso/NM + 2 in PHX",
+     "Attended 1/3 meetings in person, no early departures",
+     "Marketing: monthly CRM email + market 2 of 4 ways before every Elite event (30-mile radius)"
+    ]
+   },
+   "VARSITY": {
+    "label": "Varsity",
+    "key": 2500,
+    "traditional": 1200,
+    "minShifts": 10,
+    "careerSales": 150000,
+    "last12Sales": 120000,
+    "manual": [
+     "Own booth (Ultimate, Signature, Homemaker, Santoku, accessory + flatware packages, 2× 5ft + 1× 6ft tables, blue CUTCO cloths, white or blue/white CUTCO canopy)",
+     "Attended SC1 or SC2 + PUSH countdown",
+     "6 service event days per year, or 1 Team Service Event Blitz Week (min 4 days); El Paso reps: 4 in El Paso/NM + 2 outside",
+     "New customer, think-about-it, and past customer approaches 100% down (verified by an Elite member)",
+     "Attended 1/3 meetings in person, no early departures",
+     "Marketing: monthly CRM email (coordinators in the CRM) + market to 3+ events per year, 1 of 4 ways, incl. Alan's work phone + coordinator email (10-mile radius)"
+    ]
+   },
+   "JV": {
+    "label": "JV",
+    "key": null,
+    "traditional": null,
+    "minShifts": 0,
+    "careerSales": 50000,
+    "last12Sales": null,
+    "manual": [
+     "Has a CRM",
+     "Owns the Booth in the Box program (Classic Homemaker +8, flatware chest, 1 blue cloth, can opener, pizza cutter, ice cream scoop, banner)",
+     "Owns 1× 6ft table with PVC + white canopy tent",
+     "New customer and think-about-it approaches 100% down (verified by an Elite member)",
+     "Attended the Freshmen/JV meeting + 1/3 core event meetings in person"
+    ]
+   }
+  },
+  "blend": {
+   "traditionalFactor": 2.4,
+   "credibilityK": 5,
+   "teamAverage": 2758
+  },
+  "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
+  "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
+  "weighted": "Weighted shift average = (Key sales + Traditional sales x traditionalFactor + credibilityK x team average) / (shifts + credibilityK), after drops.",
+  "ranking": "In each category the reps in a level are ranked 1 (best) down; rank x weight = points; the three are added. Lowest total picks first. Equal numbers share a rank (1, 2, 2, 4). No number ranks one after the last rep who has one. Equal points: higher career sales picks first, then by name.",
+  "order": "Elite picks first, then Varsity, then JV. Pick 1 also gets one extra show pick."
+ },
+ "reps": [
+  {
+   "id": "jason-jeffrey",
+   "name": "Jason Jeffrey",
+   "aliases": [
+    "Jason",
+    "Jason J"
+   ],
+   "officialTier": "ELITE",
+   "tier": "ELITE",
+   "averageTier": "ELITE",
+   "vectorTier": "ELITE",
+   "pick": 1,
+   "place": 1,
+   "of": 3,
+   "totalPoints": 1,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 570788,
+     "rank": 1,
+     "points": 0.2
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 5007,
+     "rank": 1,
+     "points": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 87313,
+     "rank": 1,
+     "points": 0.4
+    }
+   ],
+   "averages": {
+    "key": 4958,
+    "traditional": 2991,
+    "keyBefore": 4561,
+    "traditionalBefore": 2991,
+    "keyShifts": 37,
+    "traditionalShifts": 6,
+    "shiftsForMinimum": 43,
+    "dropsKey": 4,
+    "dropsTraditional": 0,
+    "weighted": 5007
+   },
+   "sales": {
+    "last12": 570788,
+    "career": 8724885,
+    "ytd": 409018,
+    "campaign": 87313
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 44,
+   "shifts": [
+    {
+     "date": "2026-11-15",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "type": "Key",
+     "cpo": 2865,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "type": "Key",
+     "cpo": 2428,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Litchfield Park Festival of Arts",
+     "type": "Key",
+     "cpo": 2535,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Litchfield Park Festival of Arts",
+     "type": "Key",
+     "cpo": 4398,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Southern Arizona Home Show",
+     "type": "Key",
+     "cpo": 5123,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Southern Arizona Home Show",
+     "type": "Key",
+     "cpo": 714,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Southern Arizona Home Show",
+     "type": "Key",
+     "cpo": 3084,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 7259,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 8697,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 4157,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Coconino County Fair",
+     "type": "Key",
+     "cpo": 948,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Coconino County Fair",
+     "type": "Key",
+     "cpo": 3676,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Coconino County Fair",
+     "type": "Key",
+     "cpo": 6973,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-04",
+     "event": "Coconino County Fair",
+     "type": "Key",
+     "cpo": 5935,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 10665,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 9559,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 781,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Prescott Bluegrass Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 1495,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 7830,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 5304,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "type": "Traditional",
+     "cpo": 2968,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "type": "Traditional",
+     "cpo": 7550,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "type": "Traditional",
+     "cpo": 1104,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-23",
+     "event": "NHRA Arizona Nationals (Chandler)",
+     "type": "Key",
+     "cpo": 4960,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 6419,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 1085,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 2503,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Havasu Spring Craft & Vendor Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Havasu Spring Craft & Vendor Show",
+     "type": "Traditional",
+     "cpo": 6322,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 2350,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 5493,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 4766,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 8990,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 2888,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Lake Havasu Service & Sales Event (Lake Havasu City)",
+     "type": "Key",
+     "cpo": 8729,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 6383,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 3756,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 2391,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-21",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 3857,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-20",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 3451,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-19",
+     "event": "Quartzsite RV Show w 1",
+     "type": "Key",
+     "cpo": 5107,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Quartzsite RV Show w 1",
+     "type": "Key",
+     "cpo": 1135,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Quartzsite RV Show w 1",
+     "type": "Key",
+     "cpo": 5257,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "type": "Key",
+     "cpo": 2570,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "type": "Key",
+     "cpo": 5650,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "type": "Key",
+     "cpo": 4819,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "jeremy-katen",
+   "name": "Jeremy Katen",
+   "aliases": [
+    "Jeremy"
+   ],
+   "officialTier": "ELITE",
+   "tier": "ELITE",
+   "averageTier": "ELITE",
+   "vectorTier": "ELITE",
+   "pick": 2,
+   "place": 2,
+   "of": 3,
+   "totalPoints": 2.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 434925,
+     "rank": 2,
+     "points": 0.4
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 4334,
+     "rank": 2,
+     "points": 0.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 25335,
+     "rank": 3,
+     "points": 1.2
+    }
+   ],
+   "averages": {
+    "key": 5253,
+    "traditional": 0,
+    "keyBefore": 4807,
+    "traditionalBefore": 0,
+    "keyShifts": 18,
+    "traditionalShifts": 2,
+    "shiftsForMinimum": 20,
+    "dropsKey": 2,
+    "dropsTraditional": 0,
+    "weighted": 4334
+   },
+   "sales": {
+    "last12": 434925,
+    "career": null,
+    "ytd": null,
+    "campaign": 25335
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 22,
+   "shifts": [
+    {
+     "date": "2026-11-15",
+     "event": "Fountain Hills Art Fest",
+     "type": "Key",
+     "cpo": 9049,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Fountain Hills",
+     "type": "Key",
+     "cpo": 1679,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 330,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-08-09",
+     "event": "Crossroads of the West Prescott Valley",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-08",
+     "event": "Crossroads of the West Prescott Valley",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 4969,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 5312,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 6119,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-03",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 1405,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-02",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 8142,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-01",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 5577,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 2636,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 1604,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 4990,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa Booth #3 #312",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa Booth #3 #312",
+     "type": "Key",
+     "cpo": 15985,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa Booth #3 #312",
+     "type": "Key",
+     "cpo": 15480,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-21",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 1968,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-20",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 9646,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-19",
+     "event": "Quartzsite RV Show w 1",
+     "type": "Key",
+     "cpo": 1243,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "alec-luyendyk",
+   "name": "Alec Luyendyk",
+   "aliases": [
+    "Alec"
+   ],
+   "officialTier": "ELITE",
+   "tier": "ELITE",
+   "averageTier": "ELITE",
+   "vectorTier": "ELITE",
+   "pick": 3,
+   "place": 3,
+   "of": 3,
+   "totalPoints": 2.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 360074,
+     "rank": 3,
+     "points": 0.6
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 3861,
+     "rank": 3,
+     "points": 1.2
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 49289,
+     "rank": 2,
+     "points": 0.8
+    }
+   ],
+   "averages": {
+    "key": 3318,
+    "traditional": 3123,
+    "keyBefore": 3020,
+    "traditionalBefore": 3123,
+    "keyShifts": 30,
+    "traditionalShifts": 6,
+    "shiftsForMinimum": 36,
+    "dropsKey": 3,
+    "dropsTraditional": 0,
+    "weighted": 3861
+   },
+   "sales": {
+    "last12": 360074,
+    "career": 2685096,
+    "ytd": 219513,
+    "campaign": 49289
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 36,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 842,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 2277,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-15",
+     "event": "AZ Fall Art in the Park",
+     "type": "Traditional",
+     "cpo": 1069,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "AZ Fall Art in the Park",
+     "type": "Traditional",
+     "cpo": 678,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "type": "Key",
+     "cpo": 48,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Fall Carefree Fine Art & Wine Festival",
+     "type": "Key",
+     "cpo": 8419,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Southern Arizona Home Show",
+     "type": "Key",
+     "cpo": 682,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 1802,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 82,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Prescott Labor Day Show",
+     "type": "Key",
+     "cpo": 2937,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Prescott Labor Day Show",
+     "type": "Key",
+     "cpo": 1500,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 4273,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 9213,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 2009,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "type": "Traditional",
+     "cpo": 1854,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "type": "Traditional",
+     "cpo": 7275,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Charlie Clark's 4th of July Fine Arts & Crafts",
+     "type": "Traditional",
+     "cpo": 5876,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 758,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 5033,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "type": "Key",
+     "cpo": 1626,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-12",
+     "event": "Mesa Market Place Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 1984,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "type": "Key",
+     "cpo": 3960,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "type": "Key",
+     "cpo": 1628,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Spring Carefree Fine Art & Wine Festival",
+     "type": "Key",
+     "cpo": 454,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Tempe Festival of the Arts",
+     "type": "Key",
+     "cpo": 1080,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Tempe Festival of the Arts",
+     "type": "Key",
+     "cpo": 3123,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Tempe Festival of the Arts",
+     "type": "Key",
+     "cpo": 1895,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 1069,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 1955,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 1872,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 7294,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 4751,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Havasu Island Balloon festival",
+     "type": "Key",
+     "cpo": 6990,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Barrett- Jackson Car auction w1",
+     "type": "Key",
+     "cpo": 3281,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Barrett- Jackson Car auction w1",
+     "type": "Key",
+     "cpo": 1249,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 6268,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 4455,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 6835,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "adam-conroy",
+   "name": "Adam Conroy",
+   "aliases": [
+    "Adam C",
+    "Conroy"
+   ],
+   "officialTier": "ELITE",
+   "tier": "VARSITY",
+   "averageTier": "VARSITY",
+   "vectorTier": "VARSITY",
+   "pick": 4,
+   "place": 1,
+   "of": 3,
+   "totalPoints": 1.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 557625,
+     "rank": 1,
+     "points": 0.2
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 3141,
+     "rank": 2,
+     "points": 0.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 38386,
+     "rank": 1,
+     "points": 0.4
+    }
+   ],
+   "averages": {
+    "key": 2762,
+    "traditional": 1678,
+    "keyBefore": 2601,
+    "traditionalBefore": 1678,
+    "keyShifts": 16,
+    "traditionalShifts": 9,
+    "shiftsForMinimum": 25,
+    "dropsKey": 1,
+    "dropsTraditional": 0,
+    "weighted": 3141
+   },
+   "sales": {
+    "last12": 557625,
+    "career": 5493380,
+    "ytd": 283796,
+    "campaign": 38386
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 23,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Dirt Expo",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Dirt Expo",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Dirt Expo",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 1603,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 2081,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 2143,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Havasu Christmas Craft & Gift Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Havasu Christmas Craft & Gift Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 367,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 4364,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 2214,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 31,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 4563,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "type": "Key",
+     "cpo": 898,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Taylor Sweet Corn Festival",
+     "type": "Traditional",
+     "cpo": 3351,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 6697,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Litchfield Park Art & Wine Festival",
+     "type": "Key",
+     "cpo": 1978,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Litchfield Park Art & Wine Festival",
+     "type": "Key",
+     "cpo": 687,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Las Cruces Home and Garden Show",
+     "type": "Traditional",
+     "cpo": 1044,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Las Cruces Home and Garden Show",
+     "type": "Traditional",
+     "cpo": 4319,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Las Cruces Home and Garden Show",
+     "type": "Traditional",
+     "cpo": 563,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 2764,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 12851,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 2647,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 1874,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa County Home & Garden Show \n(South Entrance Tent) (3134/3136) (10x20 Corner)",
+     "type": "Key",
+     "cpo": 2287,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "sarah-krick",
+   "name": "Sarah Krick",
+   "aliases": [
+    "Sarah"
+   ],
+   "officialTier": "JV",
+   "tier": "VARSITY",
+   "averageTier": "ELITE",
+   "vectorTier": "VARSITY",
+   "pick": 5,
+   "place": 2,
+   "of": 3,
+   "totalPoints": 2,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 198606,
+     "rank": 2,
+     "points": 0.4
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 4571,
+     "rank": 1,
+     "points": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 822,
+     "rank": 3,
+     "points": 1.2
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 2324,
+    "keyBefore": null,
+    "traditionalBefore": 2324,
+    "keyShifts": 0,
+    "traditionalShifts": 9,
+    "shiftsForMinimum": 13,
+    "dropsKey": 0,
+    "dropsTraditional": 0,
+    "weighted": 4571
+   },
+   "sales": {
+    "last12": 198606,
+    "career": 498958,
+    "ytd": 63420,
+    "campaign": 822
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 3,
+   "shifts": [
+    {
+     "date": "2026-12-11",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Heritage Square Wine Festival",
+     "type": "Traditional",
+     "cpo": 910,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Heritage Square Wine Festival",
+     "type": "Traditional",
+     "cpo": 768,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 518,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 406,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-01-08",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-28",
+     "event": "Mesa Marketplace B row",
+     "type": "Traditional",
+     "cpo": 3281,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-23",
+     "event": "Arrowhead Mall",
+     "type": "Traditional",
+     "cpo": 4618,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Arrowhead Mall",
+     "type": "Traditional",
+     "cpo": 1574,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 1525,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 1378,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-19",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 5940,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    }
+   ]
+  },
+  {
+   "id": "jerry-ramirez",
+   "name": "Jerry Ramirez",
+   "aliases": [
+    "Jerry",
+    "Gerardo Ramirez",
+    "Gerardo"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "VARSITY",
+   "averageTier": "VARSITY",
+   "vectorTier": "VARSITY",
+   "pick": 6,
+   "place": 3,
+   "of": 3,
+   "totalPoints": 2.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.2,
+     "value": 133297,
+     "rank": 3,
+     "points": 0.6
+    },
+    {
+     "key": "shiftAverage",
+     "label": "Weighted Shift Average",
+     "weight": 0.4,
+     "value": 2714,
+     "rank": 3,
+     "points": 1.2
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 23341,
+     "rank": 2,
+     "points": 0.8
+    }
+   ],
+   "averages": {
+    "key": 1857,
+    "traditional": 1251,
+    "keyBefore": 1748,
+    "traditionalBefore": 1144,
+    "keyShifts": 11,
+    "traditionalShifts": 32,
+    "shiftsForMinimum": 43,
+    "dropsKey": 1,
+    "dropsTraditional": 3,
+    "weighted": 2714
+   },
+   "sales": {
+    "last12": 133297,
+    "career": 756411,
+    "ytd": 65803,
+    "campaign": 23341
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 42,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "type": "Traditional",
+     "cpo": 105,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "type": "Traditional",
+     "cpo": 1077,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 1061,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 1913,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 2102,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 5539,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 970,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 2288,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Eastern New Mexico State Fair",
+     "type": "Traditional",
+     "cpo": 1756,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "FallFest In the Park",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-13",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-12",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-11",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 795,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 2289,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 2404,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Great American Duck Race",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-21",
+     "event": "Great American Duck Race",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-09",
+     "event": "Art and Wine in the Cool Pines",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Heber Overgaard July 4th Event",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Heber Overgaard July 4th Event",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-01",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-30",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-29",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-21",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 2090,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 2984,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-19",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 740,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 2366,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 3279,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 6325,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 544,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 2477,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 2477,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 3062,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 2049,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 641,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1102,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1723,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1929,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1554,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-12",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 3358,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "johnathan-parker",
+   "name": "Johnathan Parker",
+   "aliases": [
+    "J. Parker",
+    "J Parker",
+    "JParker",
+    "J.Parker",
+    "JP",
+    "Jonathan Parker",
+    "Johnathon Parker"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 7,
+   "place": 1,
+   "of": 12,
+   "totalPoints": 2.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 1474752,
+     "rank": 4,
+     "points": 0.8
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 308135,
+     "rank": 1,
+     "points": 0.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 23454,
+     "rank": 3,
+     "points": 1.2
+    }
+   ],
+   "averages": {
+    "key": 1828,
+    "traditional": 1100,
+    "keyBefore": 1692,
+    "traditionalBefore": 997,
+    "keyShifts": 12.5,
+    "traditionalShifts": 68,
+    "shiftsForMinimum": 81,
+    "dropsKey": 1,
+    "dropsTraditional": 7,
+    "weighted": 2528
+   },
+   "sales": {
+    "last12": 308135,
+    "career": 1474752,
+    "ytd": 149357,
+    "campaign": 23454
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 84,
+   "shifts": [
+    {
+     "date": "2026-11-29",
+     "event": "Arizona International Auto Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Arizona International Auto Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Arizona International Auto Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-26",
+     "event": "Arizona International Auto Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Gilbert Days Rodeo",
+     "type": "Traditional",
+     "cpo": 116,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Gilbert Days Rodeo",
+     "type": "Traditional",
+     "cpo": 116,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Gilbert Days Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Hondo Rodeo Fest",
+     "type": "Key",
+     "cpo": 139,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Hondo Rodeo Fest",
+     "type": "Key",
+     "cpo": 2100,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Hondo Rodeo Fest",
+     "type": "Key",
+     "cpo": 1976,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Page-Lake Powell Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Page-Lake Powell Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Bullhead City Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Bullhead City Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-30",
+     "event": "Bullhead City Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Tucson Meet Yourself",
+     "type": "Traditional",
+     "cpo": 811,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Tucson Meet Yourself",
+     "type": "Traditional",
+     "cpo": 978,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Tucson Meet Yourself",
+     "type": "Traditional",
+     "cpo": 483,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Patagonia Fall Festival",
+     "type": "Traditional",
+     "cpo": 953,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Patagonia Fall Festival",
+     "type": "Traditional",
+     "cpo": 1742,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-20",
+     "event": "Mohave County Fair",
+     "type": "Traditional",
+     "cpo": 880,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-19",
+     "event": "Mohave County Fair",
+     "type": "Traditional",
+     "cpo": 1429,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-18",
+     "event": "Mohave County Fair",
+     "type": "Traditional",
+     "cpo": 978,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-17",
+     "event": "Mohave County Fair",
+     "type": "Traditional",
+     "cpo": 513,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-24",
+     "event": "Arizona Cattle Grower's Summer Convention",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-23",
+     "event": "Arizona Cattle Grower's Summer Convention",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "type": "Key",
+     "cpo": 810,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 2689,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 3014,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-02",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-08",
+     "event": "NRCHA Kimes Ranch Derby",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-06",
+     "event": "NRCHA Kimes Ranch Derby",
+     "type": "Traditional",
+     "cpo": 358,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-05",
+     "event": "NRCHA Kimes Ranch Derby",
+     "type": "Traditional",
+     "cpo": 185,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-31",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-30",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-29",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-28",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-10",
+     "event": "Mohave County Home & Garden Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-05-09",
+     "event": "Mohave County Home & Garden Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-05-08",
+     "event": "Mohave County Home & Garden Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-05-07",
+     "event": "NRCHA Kimes Ranch Derby",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "Guns and Roses - PBR and Vendor Marketplace",
+     "type": "Traditional",
+     "cpo": 1008,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-24",
+     "event": "Guns and Roses - PBR and Vendor Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 6034,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 1051,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 2681,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-16",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 270,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-05",
+     "event": "Maricopa County Fair",
+     "type": "Traditional",
+     "cpo": 3311,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-04",
+     "event": "Maricopa County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-04-03",
+     "event": "Maricopa County Fair",
+     "type": "Traditional",
+     "cpo": 172,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Cave Creek Rodeo",
+     "type": "Traditional",
+     "cpo": 346,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Cave Creek Rodeo",
+     "type": "Traditional",
+     "cpo": 1182,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Cave Creek Rodeo",
+     "type": "Traditional",
+     "cpo": 5869,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-26",
+     "event": "Cave Creek Rodeo",
+     "type": "Traditional",
+     "cpo": 137,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "Mecum Auto Auction",
+     "type": "Traditional",
+     "cpo": 881,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "Mecum Auto Auction",
+     "type": "Traditional",
+     "cpo": 3010,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-19",
+     "event": "Mecum Auto Auction",
+     "type": "Traditional",
+     "cpo": 377,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-18",
+     "event": "Mecum Auto Auction",
+     "type": "Traditional",
+     "cpo": 48,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-17",
+     "event": "Mecum Auto Auction",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-03-16",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 830,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 1142,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
+     "type": "Traditional",
+     "cpo": 2672,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
+     "type": "Traditional",
+     "cpo": 72,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Litchfield Park Art & Wine Festival",
+     "type": "Key",
+     "cpo": 48,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Litchfield Park Art & Wine Festival",
+     "type": "Key",
+     "cpo": 6192,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 1450,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-05",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 1810,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-01",
+     "event": "Lost Dutchman Days Rodeo",
+     "type": "Traditional",
+     "cpo": 1636,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Lost Dutchman Days Rodeo",
+     "type": "Traditional",
+     "cpo": 2000,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Lost Dutchman Days Rodeo",
+     "type": "Traditional",
+     "cpo": 870,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 426,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Cactus League Spring Training - Goodyear",
+     "type": "Traditional",
+     "cpo": 597,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-15",
+     "event": "Mesa Marketplace Feb",
+     "type": "Traditional",
+     "cpo": 638,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Mesa Marketplace Feb",
+     "type": "Traditional",
+     "cpo": 277,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Mesa Marketplace Feb",
+     "type": "Traditional",
+     "cpo": 1234,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Waterfront Fine art & wine festival",
+     "type": "Key",
+     "cpo": 1728,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Waterfront Fine art & wine festival",
+     "type": "Key",
+     "cpo": 4327,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Waterfront Fine art & wine festival",
+     "type": "Key",
+     "cpo": 390,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 1165,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 1144,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 225,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Quartzsite RV Show W 2",
+     "type": "Key",
+     "cpo": 2601,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Winter Care free Fine art & wine festival",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 4324,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 3373,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 1505,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-19",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 2044,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 6276,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "cameron-couts",
+   "name": "Cameron Couts",
+   "aliases": [
+    "Cameron",
+    "Cameron Cous",
+    "Cam"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 8,
+   "place": 2,
+   "of": 12,
+   "totalPoints": 3.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 1173835,
+     "rank": 5,
+     "points": 1
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 185130,
+     "rank": 4,
+     "points": 1.6
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 31016,
+     "rank": 2,
+     "points": 0.8
+    }
+   ],
+   "averages": {
+    "key": 1136,
+    "traditional": 758,
+    "keyBefore": 1049,
+    "traditionalBefore": 686,
+    "keyShifts": 11.5,
+    "traditionalShifts": 38,
+    "shiftsForMinimum": 50,
+    "dropsKey": 1,
+    "dropsTraditional": 4,
+    "weighted": 1762
+   },
+   "sales": {
+    "last12": 185130,
+    "career": 1173835,
+    "ytd": 107138,
+    "campaign": 31016
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 52,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 374,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 3476,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-30",
+     "event": "Arrowhead mall",
+     "type": "Traditional",
+     "cpo": 2613,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Arrowhead mall",
+     "type": "Traditional",
+     "cpo": 2246,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Arrowhead mall",
+     "type": "Traditional",
+     "cpo": 780,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Fountain hills",
+     "type": "Key",
+     "cpo": 524,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Fountain hills festival of the arts",
+     "type": "Key",
+     "cpo": 1323,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Quilt, Craft & Sewing Festival - Tucson",
+     "type": "Key",
+     "cpo": 198,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Quilt, Craft & Sewing Festival - Tucson",
+     "type": "Key",
+     "cpo": 146,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-05",
+     "event": "Quilt, Craft & Sewing Festival - Tucson",
+     "type": "Key",
+     "cpo": 327,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 315,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 143,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Safford Harvest Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Graham County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Graham County Fair",
+     "type": "Traditional",
+     "cpo": 1821,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Graham County Fair",
+     "type": "Traditional",
+     "cpo": 1601,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-08",
+     "event": "Graham County Fair",
+     "type": "Traditional",
+     "cpo": 95,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Southern New Mexico State Fair & Rodeo",
+     "type": "Traditional",
+     "cpo": 198,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Southern New Mexico State Fair & Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Southern New Mexico State Fair & Rodeo",
+     "type": "Traditional",
+     "cpo": 1027,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-01",
+     "event": "Southern New Mexico State Fair & Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-30",
+     "event": "Southern New Mexico State Fair & Rodeo",
+     "type": "Traditional",
+     "cpo": 105,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Otero County Fair",
+     "type": "Traditional",
+     "cpo": 450,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-25",
+     "event": "Otero County Fair",
+     "type": "Traditional",
+     "cpo": 246,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-24",
+     "event": "Otero County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Quilt, Craft & Sewing Festival Scottsdale",
+     "type": "Key",
+     "cpo": 891,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-04",
+     "event": "Quilt, Craft & Sewing Festival Scottsdale",
+     "type": "Key",
+     "cpo": 745,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-03",
+     "event": "Quilt, Craft & Sewing Festival Scottsdale",
+     "type": "Key",
+     "cpo": 48,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "4th of July grey hawk lodge",
+     "type": "Traditional",
+     "cpo": 1281,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-26",
+     "event": "NRCHA Kimes Ranch Derby - WK 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-26",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 2876,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 1300,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-24",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-23",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 735,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-22",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 301,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-21",
+     "event": "pima county fair",
+     "type": "Traditional",
+     "cpo": 1718,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-20",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 1359,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Willcox Wine Country Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Willcox Wine Country Festival",
+     "type": "Traditional",
+     "cpo": 2910,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Anthem Days",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Anthem Days",
+     "type": "Traditional",
+     "cpo": 322,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 1787,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 778,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-01",
+     "event": "Mesa market place",
+     "type": "Traditional",
+     "cpo": 276,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-15",
+     "event": "Lake Havasu rockabilly union",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Lake Havasu rockabilly union",
+     "type": "Traditional",
+     "cpo": 2462,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Lake Havasu rockabilly union",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-07",
+     "event": "mesa market place",
+     "type": "Traditional",
+     "cpo": 74,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "mesa market place",
+     "type": "Traditional",
+     "cpo": 80,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Mesa Market Place",
+     "type": "Traditional",
+     "cpo": 181,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Mesa Market place",
+     "type": "Traditional",
+     "cpo": 57,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-08",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2025-12-27",
+     "event": "arrowhead mall",
+     "type": "Traditional",
+     "cpo": 1240,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-12",
+     "event": "4th ave",
+     "type": "Key",
+     "cpo": 2499,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "eli-camacho",
+   "name": "Eli Camacho",
+   "aliases": [
+    "Eli"
+   ],
+   "officialTier": "ELITE",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 9,
+   "place": 3,
+   "of": 12,
+   "totalPoints": 3.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 1706536,
+     "rank": 2,
+     "points": 0.4
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 205222,
+     "rank": 3,
+     "points": 1.2
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 14282,
+     "rank": 5,
+     "points": 2
+    }
+   ],
+   "averages": {
+    "key": 1716,
+    "traditional": 253,
+    "keyBefore": 1661,
+    "traditionalBefore": 238,
+    "keyShifts": 15,
+    "traditionalShifts": 16,
+    "shiftsForMinimum": 31,
+    "dropsKey": 1,
+    "dropsTraditional": 1,
+    "weighted": 1368
+   },
+   "sales": {
+    "last12": 205222,
+    "career": 1706536,
+    "ytd": 101456,
+    "campaign": 14282
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 31,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Lake Havasu Home & Garden Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Lake Havasu Home & Garden Show",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "FallFest In the Park",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-19",
+     "event": "Navajo County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-18",
+     "event": "Navajo County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-17",
+     "event": "Navajo County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-16",
+     "event": "Navajo County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Hatch Chili Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Hatch Chili Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-03",
+     "event": "Quilt, Craft & Sewing Festival Scottsdale",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-22",
+     "event": "Great American Duck Race",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-08",
+     "event": "Art and Wine in the Cool Pines",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-07",
+     "event": "Art and Wine in the Cool Pines",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-03",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 496,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-02",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 2000,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-01",
+     "event": "Maricopa County Home & Flower Show",
+     "type": "Key",
+     "cpo": 2500,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-26",
+     "event": "Pima county fair",
+     "type": "Traditional",
+     "cpo": 1090,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "Pima county fair",
+     "type": "Traditional",
+     "cpo": 441,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-24",
+     "event": "Pima county fair",
+     "type": "Traditional",
+     "cpo": 1318,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 5399,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 2964,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": true
+    },
+    {
+     "date": "2026-02-15",
+     "event": "Vines In The Pines Art and Wine Festival",
+     "type": "Traditional",
+     "cpo": 1200,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Vines In The Pines Art and Wine Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-01-29",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 924,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Winter Care free Fine art & wine festival",
+     "type": "Key",
+     "cpo": 3509,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Winter Care free Fine art & wine festival",
+     "type": "Key",
+     "cpo": 1358,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Winter Care free Fine art & wine festival",
+     "type": "Key",
+     "cpo": 1164,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-14",
+     "event": "4th ave street fair",
+     "type": "Key",
+     "cpo": 1808,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "4th ave",
+     "type": "Key",
+     "cpo": 3616,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "zach-duran",
+   "name": "Zach Duran",
+   "aliases": [
+    "Zach",
+    "Zach D.",
+    "Zach D",
+    "Zachary Duran"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 10,
+   "place": 4,
+   "of": 12,
+   "totalPoints": 5.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 2570741,
+     "rank": 1,
+     "points": 0.2
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 146401,
+     "rank": 6,
+     "points": 2.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 6938,
+     "rank": 7,
+     "points": 2.8
+    }
+   ],
+   "averages": {
+    "key": 1024,
+    "traditional": 419,
+    "keyBefore": 1024,
+    "traditionalBefore": 396,
+    "keyShifts": 7.5,
+    "traditionalShifts": 17,
+    "shiftsForMinimum": 25,
+    "dropsKey": 0,
+    "dropsTraditional": 1,
+    "weighted": 1307
+   },
+   "sales": {
+    "last12": 146401,
+    "career": 2570741,
+    "ytd": 70841,
+    "campaign": 6938
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 25,
+   "shifts": [
+    {
+     "date": "2026-07-25",
+     "event": "Eddy County Fair",
+     "type": "Traditional",
+     "cpo": 2410,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-24",
+     "event": "Eddy County Fair",
+     "type": "Traditional",
+     "cpo": 551,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-23",
+     "event": "Eddy County Fair",
+     "type": "Traditional",
+     "cpo": 409,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-22",
+     "event": "Eddy County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-21",
+     "event": "Eddy County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Iron Chef Culinary Experience",
+     "type": "Traditional",
+     "cpo": 110,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-27",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "4th Ave Street Fair Spring",
+     "type": "Key",
+     "cpo": 565,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "4th Ave Street Fair Spring",
+     "type": "Key",
+     "cpo": 1823,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "4th Ave Street Fair Spring",
+     "type": "Key",
+     "cpo": 1966,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 409,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Oro Valley Festival of the Arts",
+     "type": "Key",
+     "cpo": 504,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-01",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 922,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-26",
+     "event": "Tucson Rodeo",
+     "type": "Traditional",
+     "cpo": 223,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-18",
+     "event": "Scottsdale Arabian Horse Show",
+     "type": "Traditional",
+     "cpo": 117,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-17",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "type": "Traditional",
+     "cpo": 475,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-16",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "type": "Traditional",
+     "cpo": 47,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 948,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 217,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-29",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 1247,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Market January",
+     "type": "Traditional",
+     "cpo": 1741,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa market January",
+     "type": "Traditional",
+     "cpo": 117,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Sahaurita Art on the Lake Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "adam-jeffrey",
+   "name": "Adam Jeffrey",
+   "aliases": [
+    "Adam J"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 11,
+   "place": 5,
+   "of": 12,
+   "totalPoints": 5.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 480367,
+     "rank": 9,
+     "points": 1.8
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 107364,
+     "rank": 8,
+     "points": 3.2
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 33780,
+     "rank": 1,
+     "points": 0.4
+    }
+   ],
+   "averages": {
+    "key": 1243,
+    "traditional": 1188,
+    "keyBefore": 1270,
+    "traditionalBefore": 1120,
+    "keyShifts": 10,
+    "traditionalShifts": 27,
+    "shiftsForMinimum": 37,
+    "dropsKey": 1,
+    "dropsTraditional": 2,
+    "weighted": 2457
+   },
+   "sales": {
+    "last12": 107364,
+    "career": 480367,
+    "ytd": 68845,
+    "campaign": 33780
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 38,
+   "shifts": [
+    {
+     "date": "2026-12-11",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 3907,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 1723,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Goodguys Southwest Nationals",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Goodguys Southwest Nationals",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Goodguys Southwest Nationals",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Pinners Conference & Expo - AZ",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Pinners Conference & Expo - AZ",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Run to the Sun",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Run to the Sun",
+     "type": "Traditional",
+     "cpo": 3867,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Run to the Sun",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Heber-Overgaard Oktoberfest",
+     "type": "Traditional",
+     "cpo": 3115,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Heber-Overgaard Oktoberfest",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Heber-Overgaard Oktoberfest",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Mesa Fall Fest",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-19",
+     "event": "Creek Bash Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-18",
+     "event": "Creek Bash Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Flagstaff Art in the Park",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Flagstaff Art in the Park",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Flagstaff Art in the Park",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Taylor Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Taylor Rodeo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-05-17",
+     "event": "AZRHA Mother's Day Slide",
+     "type": "Traditional",
+     "cpo": 3619,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-11",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 1361,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-10",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 1170,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 1541,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "NHRA Nationals",
+     "type": "Key",
+     "cpo": 4152,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 1862,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 4879,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa Booth #2 #501/503",
+     "type": "Key",
+     "cpo": 1541,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 1435,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-16",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 1414,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 396,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-06",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 1524,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Casa Grande Downtown Street Fair",
+     "type": "Traditional",
+     "cpo": 5156,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Casa Grande Downtown Street Fair",
+     "type": "Traditional",
+     "cpo": 2082,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 890,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Ultimate RV Show - Mesa",
+     "type": "Traditional",
+     "cpo": 810,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "sean-potter",
+   "name": "Sean Potter",
+   "aliases": [
+    "Sean"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 12,
+   "place": 6,
+   "of": 12,
+   "totalPoints": 5.8,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 1533752,
+     "rank": 3,
+     "points": 0.6
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 165443,
+     "rank": 5,
+     "points": 2
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 3357,
+     "rank": 8,
+     "points": 3.2
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 157,
+    "keyBefore": null,
+    "traditionalBefore": 157,
+    "keyShifts": 0,
+    "traditionalShifts": 3,
+    "shiftsForMinimum": 3,
+    "dropsKey": 0,
+    "dropsTraditional": 0,
+    "weighted": 1865
+   },
+   "sales": {
+    "last12": 165443,
+    "career": 1533752,
+    "ytd": 77118,
+    "campaign": 3357
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 3,
+   "shifts": [
+    {
+     "date": "2026-11-15",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Mesa market place",
+     "type": "Traditional",
+     "cpo": 470,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "roman-earhart",
+   "name": "Roman Earhart",
+   "aliases": [
+    "Roman"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 13,
+   "place": 7,
+   "of": 12,
+   "totalPoints": 6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 1100000,
+     "rank": 6,
+     "points": 1.2
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 242740,
+     "rank": 2,
+     "points": 0.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 304,
+     "rank": 10,
+     "points": 4
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 1144,
+    "keyBefore": null,
+    "traditionalBefore": 1144,
+    "keyShifts": 0,
+    "traditionalShifts": 6,
+    "shiftsForMinimum": 6,
+    "dropsKey": 0,
+    "dropsTraditional": 0,
+    "weighted": 2751
+   },
+   "sales": {
+    "last12": 242740,
+    "career": 1100000,
+    "ytd": 100000,
+    "campaign": 304
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 0,
+   "shifts": [
+    {
+     "date": "2026-01-03",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 3236,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Arrowhead Mall",
+     "type": "Traditional",
+     "cpo": 1323,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-15",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 1406,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-14",
+     "event": "mesa marketplace",
+     "type": "Traditional",
+     "cpo": 245,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 449,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-12",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 205,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "matthew-aragon",
+   "name": "Matthew Aragon",
+   "aliases": [
+    "Matt A",
+    "Matthew A",
+    "Matt Aragon"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 14,
+   "place": 8,
+   "of": 12,
+   "totalPoints": 6.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 162822,
+     "rank": 10,
+     "points": 2
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 107862,
+     "rank": 7,
+     "points": 2.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 19640,
+     "rank": 4,
+     "points": 1.6
+    }
+   ],
+   "averages": {
+    "key": 1484,
+    "traditional": 864,
+    "keyBefore": 1484,
+    "traditionalBefore": 789,
+    "keyShifts": 1,
+    "traditionalShifts": 42,
+    "shiftsForMinimum": 43,
+    "dropsKey": 0,
+    "dropsTraditional": 4,
+    "weighted": 2133
+   },
+   "sales": {
+    "last12": 107862,
+    "career": 162822,
+    "ytd": 65358,
+    "campaign": 19640
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 43,
+   "shifts": [
+    {
+     "date": "2026-11-27",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 6840,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Dayspring Holiday Boutique",
+     "type": "Traditional",
+     "cpo": 512,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Dayspring Holiday Boutique",
+     "type": "Traditional",
+     "cpo": 575,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Anthem Autumnfest",
+     "type": "Traditional",
+     "cpo": 1788,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Anthem Autumnfest",
+     "type": "Traditional",
+     "cpo": 959,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Anthem's Market In the Park",
+     "type": "Traditional",
+     "cpo": 191,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Taco Fest at Salt River Fields",
+     "type": "Traditional",
+     "cpo": 2909,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Taco Fest at Salt River Fields",
+     "type": "Traditional",
+     "cpo": 1324,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Queen Creek Family Market-October",
+     "type": "Traditional",
+     "cpo": 217,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 345,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 1409,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-01",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-27",
+     "event": "Fort Huachuca Fun Fest",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Fort Huachuca Fun Fest",
+     "type": "Traditional",
+     "cpo": 93,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-25",
+     "event": "Fort Huachuca Fun Fest",
+     "type": "Traditional",
+     "cpo": 344,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-19",
+     "event": "Founder's Day",
+     "type": "Traditional",
+     "cpo": 159,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-13",
+     "event": "Yavapai County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-12",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-11",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-10",
+     "event": "Northern Gila County Fair",
+     "type": "Traditional",
+     "cpo": 208,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-04",
+     "event": "Quilt, Craft & Sewing Festival Scottsdale",
+     "type": "Key",
+     "cpo": 1484,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-27",
+     "event": "Canta Mia Vendor Fair",
+     "type": "Traditional",
+     "cpo": 2981,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-14",
+     "event": "Pine-Strawberry Arts and Crafts Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-13",
+     "event": "Pine-Strawberry Arts and Crafts Festival",
+     "type": "Traditional",
+     "cpo": 2707,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-26",
+     "event": "Great Food Expo",
+     "type": "Traditional",
+     "cpo": 1313,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-25",
+     "event": "Great Food Expo",
+     "type": "Traditional",
+     "cpo": 80,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Mesa Marketplace Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 1140,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-12",
+     "event": "Maricopa County Fair - WK 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-11",
+     "event": "Queen Creek Family Market 4/11",
+     "type": "Traditional",
+     "cpo": 185,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-10",
+     "event": "Maricopa County Fair - WK 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Mesa Market Place Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 159,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Mesa Market Place Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 598,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Mesa Market place Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 1618,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "Camp Verde Pecan & Wine Festival",
+     "type": "Traditional",
+     "cpo": 249,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "Camp Verde Pecan & Wine Festival",
+     "type": "Traditional",
+     "cpo": 931,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-20",
+     "event": "Mesa Marketplace B Row",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Mesa Marketplace Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 3889,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Mesa Marketplace Swapmeet A Row",
+     "type": "Traditional",
+     "cpo": 117,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Downtown Chandler Fine Art & Wine Festival",
+     "type": "Traditional",
+     "cpo": 179,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-07",
+     "event": "Queen creek Family market",
+     "type": "Traditional",
+     "cpo": 1387,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-04",
+     "event": "Crossroads of the West Gun Show - Mesa",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-01-03",
+     "event": "Cross Roads of the West Gun Show - Mesa",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2025-12-26",
+     "event": "Mesa Marketplace A Row",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Litchfield Christmas in the Park",
+     "type": "Traditional",
+     "cpo": 891,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "kendall-gooch",
+   "name": "Kendall Gooch",
+   "aliases": [
+    "Kendall"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 15,
+   "place": 9,
+   "of": 12,
+   "totalPoints": 8.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 119501,
+     "rank": 11,
+     "points": 2.2
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 68100,
+     "rank": 10,
+     "points": 4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 9254,
+     "rank": 6,
+     "points": 2.4
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 484,
+    "keyBefore": null,
+    "traditionalBefore": 447,
+    "keyShifts": 0,
+    "traditionalShifts": 24,
+    "shiftsForMinimum": 24,
+    "dropsKey": 0,
+    "dropsTraditional": 2,
+    "weighted": 1438
+   },
+   "sales": {
+    "last12": 68100,
+    "career": 119501,
+    "ytd": 40541,
+    "campaign": 9254
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 26,
+   "shifts": [
+    {
+     "date": "2026-11-29",
+     "event": "Anthem's Market In the Park",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Queen Creek Family Market-November",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-30",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "type": "Traditional",
+     "cpo": 155,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 941,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 185,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Lake Havasu City Octoberfest",
+     "type": "Traditional",
+     "cpo": 309,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Lake Havasu City Octoberfest",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Pine Fall Festival",
+     "type": "Traditional",
+     "cpo": 191,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Pine Fall Festival",
+     "type": "Traditional",
+     "cpo": 105,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Mesa Market Place Swapmeet (A Row)",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-09-27",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "type": "Traditional",
+     "cpo": 159,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "type": "Traditional",
+     "cpo": 1390,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-25",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "type": "Traditional",
+     "cpo": 747,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-30",
+     "event": "El Zaribah Cornfest & Arts & Crafts Show",
+     "type": "Traditional",
+     "cpo": 350,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-29",
+     "event": "El Zaribah Cornfest & Arts & Crafts Show",
+     "type": "Traditional",
+     "cpo": 143,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-22",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 137,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-21",
+     "event": "Queen creek Family market",
+     "type": "Traditional",
+     "cpo": 289,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Queen Creek Family market",
+     "type": "Traditional",
+     "cpo": 1922,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Glendale Chocolate Affaire",
+     "type": "Traditional",
+     "cpo": 396,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 4208,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "craig-coker",
+   "name": "Craig Coker",
+   "aliases": [
+    "Craig"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 16,
+   "place": 10,
+   "of": 12,
+   "totalPoints": 9.4,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 974785,
+     "rank": 7,
+     "points": 1.4
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 10544,
+     "rank": 11,
+     "points": 4.4
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 2750,
+     "rank": 9,
+     "points": 3.6
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 483,
+    "keyBefore": null,
+    "traditionalBefore": 439,
+    "keyShifts": 0,
+    "traditionalShifts": 20,
+    "shiftsForMinimum": 20,
+    "dropsKey": 0,
+    "dropsTraditional": 2,
+    "weighted": 1479
+   },
+   "sales": {
+    "last12": 10544,
+    "career": 974785,
+    "ytd": 2538,
+    "campaign": 2750
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 19,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 278,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 518,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 595,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 629,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 440,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 1455,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 975,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 95,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 115,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 1980,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 2335,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 197,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 45,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "charity-campbell",
+   "name": "Charity Campbell",
+   "aliases": [
+    "Charity",
+    "Charity J"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 17,
+   "place": 11,
+   "of": 12,
+   "totalPoints": 9.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 658800,
+     "rank": 8,
+     "points": 1.6
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 100254,
+     "rank": 9,
+     "points": 3.6
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 0,
+     "rank": 11,
+     "points": 4.4
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 570,
+    "keyBefore": null,
+    "traditionalBefore": 518,
+    "keyShifts": 0,
+    "traditionalShifts": 10,
+    "shiftsForMinimum": 10,
+    "dropsKey": 0,
+    "dropsTraditional": 1,
+    "weighted": 1832
+   },
+   "sales": {
+    "last12": 100254,
+    "career": 658800,
+    "ytd": 50690,
+    "campaign": 0
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 8,
+   "shifts": [
+    {
+     "date": "2026-02-22",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "type": "Traditional",
+     "cpo": 128,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "type": "Traditional",
+     "cpo": 375,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Scottsdale Arabian Horse Show",
+     "type": "Traditional",
+     "cpo": 1465,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-19",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "type": "Traditional",
+     "cpo": 280,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "type": "Traditional",
+     "cpo": 724,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-12",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace A Row",
+     "type": "Traditional",
+     "cpo": 1105,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace A Row",
+     "type": "Traditional",
+     "cpo": 1603,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 23,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-19",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    }
+   ]
+  },
+  {
+   "id": "rob-lord",
+   "name": "Rob Lord",
+   "aliases": [
+    "Rob"
+   ],
+   "officialTier": "JV",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 18,
+   "place": 12,
+   "of": 12,
+   "totalPoints": 11.6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": null,
+     "rank": 12,
+     "points": 2.4
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": null,
+     "rank": 12,
+     "points": 4.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 0,
+     "rank": 11,
+     "points": 4.4
+    }
+   ],
+   "averages": {
+    "key": null,
+    "traditional": 145,
+    "keyBefore": null,
+    "traditionalBefore": 145,
+    "keyShifts": 0,
+    "traditionalShifts": 7,
+    "shiftsForMinimum": 11,
+    "dropsKey": 0,
+    "dropsTraditional": 0,
+    "weighted": 1352
+   },
+   "sales": {
+    "last12": null,
+    "career": null,
+    "ytd": 25000,
+    "campaign": 0
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 7,
+   "shifts": [
+    {
+     "date": "2026-03-22",
+     "event": "Mesa Market Place Swapmeet",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "mesa marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "mesa marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Mesa Marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Mesa marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Mesa marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Mesa market B row",
+     "type": "Traditional",
+     "cpo": 483,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-01-02",
+     "event": "Mesa’s marketplace",
+     "type": "Traditional",
+     "cpo": 166,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-14",
+     "event": "Mesa  marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Mesa marketplace",
+     "type": "Traditional",
+     "cpo": 365,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2025-12-12",
+     "event": "Mesa marketplace",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    }
+   ]
+  }
+ ]
+}
