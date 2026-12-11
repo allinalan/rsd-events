@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-11T17:16:28.315Z",
- "feedPulledAt": "2026-12-11T17:15:29.463Z",
+ "generatedAt": "2026-12-11T19:28:44.846Z",
+ "feedPulledAt": "2026-12-11T19:27:39.264Z",
  "window": {
   "from": "2025-12-11",
   "to": "2026-12-11"
@@ -7065,39 +7065,6 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Tyson%20Wells%20Rock%20%26%20Gem%20Show%20WK%202&entry.884907221=2026-01-11&entry.321892841=Traditional"
     },
     {
-     "date": "2026-11-27",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-27&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
      "date": "2026-12-01",
      "event": "Chandler Fashion Center",
      "eventType": "Traditional",
@@ -7167,16 +7134,16 @@
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 661
+     "trad": 789
     },
     "allIn": {
      "key": 1484,
-     "trad": 661
+     "trad": 789
     }
    },
    "shifts": {
     "key": 1,
-    "trad": 47
+    "trad": 46
    },
    "submitted": [
     {
@@ -7248,8 +7215,8 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 805,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     },
     {
      "date": "2025-12-26",
@@ -7302,8 +7269,8 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 805,
-     "counts": true,
-     "note": ""
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
     },
     {
      "date": "2026-01-08",
@@ -7727,6 +7694,33 @@
      "cpo": 512,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 6840,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-matthew-aragon"
