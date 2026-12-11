@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-11T21:08:28.822Z",
- "feedPulledAt": "2026-12-11T21:06:58.583Z",
+ "generatedAt": "2026-12-11T23:17:46.951Z",
+ "feedPulledAt": "2026-12-11T23:16:40.026Z",
  "window": {
   "from": "2025-12-11",
   "to": "2026-12-11"
@@ -3897,7 +3897,7 @@
      "shiftLabel": null,
      "cpo": 3476,
      "counts": true,
-     "note": "the stat form had it dated 2026-11-05"
+     "note": ""
     },
     {
      "date": "2026-12-06",
@@ -3906,7 +3906,7 @@
      "shiftLabel": null,
      "cpo": 374,
      "counts": true,
-     "note": "the stat form had it dated 2026-11-06"
+     "note": ""
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-cameron-couts"
