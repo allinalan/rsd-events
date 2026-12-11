@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-10T18:24:38.027Z",
- "feedPulledAt": "2026-12-10T18:23:41.984Z",
+ "generatedAt": "2026-12-11T02:57:51.951Z",
+ "feedPulledAt": "2026-12-11T02:56:54.031Z",
  "window": {
   "from": "2025-12-10",
   "to": "2026-12-10"
@@ -805,7 +805,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Cameron Couts",
-   "missingCount": 13,
+   "missingCount": 11,
    "owed": [
     {
      "date": "2026-09-30",
@@ -907,24 +907,6 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-10-24&entry.321892841=Traditional"
     },
     {
-     "date": "2026-12-05",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-05&entry.321892841=Key"
-    },
-    {
-     "date": "2026-12-06",
-     "event": "Oro Valley Festival of the Arts",
-     "eventType": "Key",
-     "shiftLabel": "Shift 2",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Oro%20Valley%20Festival%20of%20the%20Arts&entry.884907221=2026-12-06&entry.321892841=Key"
-    },
-    {
      "date": "2026-03-18",
      "event": "Pinal County Fair",
      "eventType": "Traditional",
@@ -959,26 +941,15 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=UTV%20Rally%20at%20Mormon%20Lake&entry.884907221=2026-05-02&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-07",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-07&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
     "withMissing": {
-     "key": 741,
+     "key": 1049,
      "trad": 572
     },
     "allIn": {
-     "key": 882,
+     "key": 1049,
      "trad": 769
     }
    },
@@ -1373,6 +1344,24 @@
      "cpo": 2613,
      "counts": true,
      "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3476,
+     "counts": true,
+     "note": "the stat form had it dated 2026-11-05"
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Oro Valley Festival of the Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 374,
+     "counts": true,
+     "note": "the stat form had it dated 2026-11-06"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-cameron-couts"
