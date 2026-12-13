@@ -111,11 +111,12 @@ section{display:flex;flex-direction:column}
   padding:.6rem clamp(1rem,4vw,2rem);background:var(--ground);border-bottom:1px solid var(--line)}
 .sitenav a{flex:1;max-width:230px;text-align:center;font-family:var(--data);font-size:.72rem;
   letter-spacing:.09em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);
-  padding:.6rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--raised)}
+  padding:.6rem .8rem;border:1px solid var(--line);border-radius:999px;background:var(--raised);white-space:nowrap}
+@media (max-width:480px){.sitenav{gap:.3rem;padding-inline:.6rem}.sitenav a{flex:1 1 auto;padding:.6rem .35rem;font-size:.66rem;letter-spacing:.04em}}   /* four tabs (Maricopa on) stay on one line at 360-390px */
 .sitenav a[aria-current="page"]{color:var(--amber);border-color:var(--amber);background:var(--amber-soft);font-weight:700}
-[id]{scroll-margin-top:5.6rem}   /* #rep-… deep links must clear the sticky bar (three tabs wrap to two lines on a phone: 76px) */
+[id]{scroll-margin-top:5.6rem}   /* #rep-… deep links must clear the sticky bar (the bar is one line on a phone, 55px, with four tabs too; 5.6rem leaves room if it ever wraps) */
 </style>
-<nav class="sitenav"><a href="./" aria-current="page">My Stat Audit</a><a href="./picking.html">Picking Order</a><a href="./maricopa.html">Maricopa Team</a></nav>
+<nav class="sitenav" aria-label="Rep pages"><a href="https://allinalan.github.io/rsd-show-shift-board/">Shifts</a><a href="./" aria-current="page">My Stats</a><a href="./picking.html">Picking</a><a href="./maricopa.html">Maricopa Team</a></nav>
 
 
 <div class="wrap">
@@ -124,8 +125,8 @@ section{display:flex;flex-direction:column}
     <h1>Your Stats — Audit Before Rankings</h1>
     <p class="sub">Below is <strong>every shift we have on record for you</strong> this window, with your current Key and Traditional averages. Unsubmitted shifts count as <strong>$0</strong> in your average and your tier. Check your numbers — then fix anything wrong before the meeting.</p>
     <div class="meta">
-      <span>Window 2025-12-11 → 2026-12-11</span>
-      <span>70 shifts outstanding</span>
+      <span>Window 2025-12-12 → 2026-12-12</span>
+      <span>74 shifts outstanding</span>
       <span>29 reps</span>
     </div>
   </header>
@@ -138,8 +139,8 @@ section{display:flex;flex-direction:column}
     <summary>
       <span class="debt__name">Adam Jeffrey</span>
       <span class="avgchip">Key $1,270 <em>(11)</em></span>
-      <span class="avgchip">Trad $1,120 <em>(29)</em></span>
-      <span class="debt__count">19 missing</span>
+      <span class="avgchip">Trad $1,082 <em>(30)</em></span>
+      <span class="debt__count">20 missing</span>
     </summary>
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key $2,795 · Trad $2,029</strong>.</p>
@@ -316,7 +317,7 @@ section{display:flex;flex-direction:column}
   </li></ul>
       </details>
       <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">23</span></summary>
+        <summary>Stats You're Missing <span class="split__count">24</span></summary>
         <ul class="shifts">
   <li class="row--miss row--omit">
     <span class="meta">
@@ -501,6 +502,14 @@ section{display:flex;flex-direction:column}
     </span>
     <span class="cpo cpo--zero">$0</span>
     <span class="e">Mesa Market Place Swapmeet A ROW<span class="nostat">no stats turned in</span></span>
+  </li>
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-12</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW<span class="t t--unverified" title="No record anywhere that this event ran — tell Alan if it did not">unverified</span><span class="nostat">no stats turned in</span></span>
   </li></ul>
       </details>
     </div>
@@ -1281,16 +1290,8 @@ section{display:flex;flex-direction:column}
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key $1,692 · Trad $1,084</strong>.</p>
       <details class="split split--good">
-        <summary>Submitted Stats <span class="split__count">94</span></summary>
+        <summary>Submitted Stats <span class="split__count">93</span></summary>
         <ul class="shifts">
-  <li class=" row--omit">
-    <span class="meta">
-      <span class="d">2025-12-11</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$158</span>
-    <span class="e">Chandler Fashion Center<span class="t t--new" title="These shifts only count when they help your average">mall · not counted</span></span>
-  </li>
   <li class=" row--omit">
     <span class="meta">
       <span class="d">2025-12-12</span>
@@ -2037,7 +2038,7 @@ section{display:flex;flex-direction:column}
   </li></ul>
       </details>
       <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">15</span></summary>
+        <summary>Stats You're Missing <span class="split__count">16</span></summary>
         <ul class="shifts">
   <li class="row--miss row--omit">
     <span class="meta">
@@ -2158,6 +2159,14 @@ section{display:flex;flex-direction:column}
     </span>
     <span class="cpo cpo--zero">$0</span>
     <span class="e">Chandler Fashion Center<span class="t t--note" title="Two reps worked this shift together, so it counts as half a shift in your average">split shift · half a shift</span><span class="t t--note" title="A kiosk day at the mall. It never counts against your average, but it still needs its stats.">kiosk · not counted against you</span><span class="nostat">no stats turned in</span></span>
+  </li>
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-11</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">Chandler Fashion Center<span class="t t--note" title="A kiosk day at the mall. It never counts against your average, but it still needs its stats.">kiosk · not counted against you</span><span class="nostat">no stats turned in</span></span>
   </li></ul>
       </details>
     </div>
@@ -2989,8 +2998,8 @@ section{display:flex;flex-direction:column}
     <summary>
       <span class="debt__name">Cameron Couts</span>
       <span class="avgchip">Key $1,049 <em>(12.5)</em></span>
-      <span class="avgchip">Trad $686 <em>(42)</em></span>
-      <span class="debt__count">1 missing</span>
+      <span class="avgchip">Trad $670 <em>(43)</em></span>
+      <span class="debt__count">2 missing</span>
     </summary>
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key $1,049 · Trad $703</strong>.</p>
@@ -3439,7 +3448,7 @@ section{display:flex;flex-direction:column}
   </li></ul>
       </details>
       <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">7</span></summary>
+        <summary>Stats You're Missing <span class="split__count">9</span></summary>
         <ul class="shifts">
   <li class="row--miss row--omit">
     <span class="meta">
@@ -3496,201 +3505,22 @@ section{display:flex;flex-direction:column}
     </span>
     <span class="cpo cpo--zero">$0</span>
     <span class="e">Arrowhead<span class="t t--note" title="A kiosk day at the mall. It never counts against your average, but it still needs its stats.">kiosk · not counted against you</span><span class="nostat">no stats turned in</span></span>
-  </li></ul>
-      </details>
-    </div>
-  </details>
-  <details class="debt" id="rep-craig-coker">
-    <summary>
-      <span class="debt__name">Craig Coker</span>
-      <span class="avgchip">Key — <em>(0)</em></span>
-      <span class="avgchip">Trad $439 <em>(22)</em></span>
-      <span class="debt__count">1 missing</span>
-    </summary>
-    <div class="audit">
-      <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key — · Trad $460</strong>.</p>
-      <details class="split split--good">
-        <summary>Submitted Stats <span class="split__count">21</span></summary>
-        <ul class="shifts">
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-09</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
   </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-10</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-11</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$45</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-16</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-17</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$197</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-18</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$2,335</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-23</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-24</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-01-25</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-02-27</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$1,980</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-02-28</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$115</span>
-    <span class="e">Mesa Marketplace</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-10-31</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$95</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-01</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-06</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$975</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-07</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$1,455</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-08</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$440</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-20</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$629</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-21</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$595</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-11-22</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$518</span>
-    <span class="e">Mesa Market Place Swapmeet A ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-12-04</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Mesa Market Place Swapmeet B ROW</span>
-  </li>
-  <li class="">
-    <span class="meta">
-      <span class="d">2026-12-05</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$278</span>
-    <span class="e">Mesa Market Place Swapmeet B ROW</span>
-  </li></ul>
-      </details>
-      <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">1</span></summary>
-        <ul class="shifts">
   <li class="row--miss">
     <span class="meta">
-      <span class="d">2026-12-06</span>
+      <span class="d">2026-12-11</span>
       <span class="t t--traditional">Traditional</span>
     </span>
     <span class="cpo cpo--zero">$0</span>
-    <span class="e">Mesa Market Place Swapmeet B ROW<span class="nostat">no stats turned in</span></span>
+    <span class="e">Arrowhead<span class="t t--note" title="Two reps worked this shift together, so it counts as half a shift in your average">split shift · half a shift</span><span class="t t--note" title="A kiosk day at the mall. It never counts against your average, but it still needs its stats.">kiosk · not counted against you</span><span class="nostat">no stats turned in</span></span>
+  </li>
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-12</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">Litchfield Christmas in the Park<span class="t t--unverified" title="No record anywhere that this event ran — tell Alan if it did not">unverified</span><span class="nostat">no stats turned in</span></span>
   </li></ul>
       </details>
     </div>
@@ -3698,9 +3528,9 @@ section{display:flex;flex-direction:column}
   <details class="debt" id="rep-matt-foss">
     <summary>
       <span class="debt__name">Matt Foss</span>
-      <span class="avgchip">Key $4,310 <em>(61)</em></span>
+      <span class="avgchip">Key $4,240 <em>(62)</em></span>
       <span class="avgchip">Trad $2,961 <em>(31)</em></span>
-      <span class="debt__count">1 missing</span>
+      <span class="debt__count">2 missing</span>
     </summary>
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key $4,381 · Trad $2,961</strong>.</p>
@@ -4440,11 +4270,19 @@ section{display:flex;flex-direction:column}
   </li></ul>
       </details>
       <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">1</span></summary>
+        <summary>Stats You're Missing <span class="split__count">2</span></summary>
         <ul class="shifts">
   <li class="row--miss">
     <span class="meta">
       <span class="d">2026-12-11</span>
+      <span class="t t--key">Key</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">4th Avenue Winter Street Fair<span class="t t--unverified" title="No record anywhere that this event ran — tell Alan if it did not">unverified</span><span class="nostat">no stats turned in</span></span>
+  </li>
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-12</span>
       <span class="t t--key">Key</span>
     </span>
     <span class="cpo cpo--zero">$0</span>
@@ -4457,22 +4295,14 @@ section{display:flex;flex-direction:column}
     <summary>
       <span class="debt__name">Sarah Krick</span>
       <span class="avgchip">Key — <em>(0)</em></span>
-      <span class="avgchip">Trad $2,324 <em>(9)</em></span>
-      <span class="debt__count">1 missing</span>
+      <span class="avgchip">Trad $2,092 <em>(10)</em></span>
+      <span class="debt__count">2 missing</span>
     </summary>
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key — · Trad $2,615</strong>.</p>
       <details class="split split--good">
-        <summary>Submitted Stats <span class="split__count">14</span></summary>
+        <summary>Submitted Stats <span class="split__count">13</span></summary>
         <ul class="shifts">
-  <li class=" row--omit">
-    <span class="meta">
-      <span class="d">2025-12-11</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$0</span>
-    <span class="e">Arrowhead Mall<span class="t t--note" title="Two reps worked this shift together, so it counts as half a shift in your average">split shift · half a shift</span><span class="t t--new" title="These shifts only count when they help your average">mall · not counted</span></span>
-  </li>
   <li class="">
     <span class="meta">
       <span class="d">2025-12-19</span>
@@ -4579,11 +4409,214 @@ section{display:flex;flex-direction:column}
   </li></ul>
       </details>
       <details class="split split--bad">
-        <summary>Stats You're Missing <span class="split__count">1</span></summary>
+        <summary>Stats You're Missing <span class="split__count">2</span></summary>
         <ul class="shifts">
   <li class="row--miss">
     <span class="meta">
       <span class="d">2026-12-11</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">Mesa Market Place Swapmeet B ROW<span class="nostat">no stats turned in</span></span>
+  </li>
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-12</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo cpo--zero">$0</span>
+    <span class="e">Mesa Market Place Swapmeet B ROW<span class="t t--unverified" title="No record anywhere that this event ran — tell Alan if it did not">unverified</span><span class="nostat">no stats turned in</span></span>
+  </li></ul>
+      </details>
+    </div>
+  </details>
+  <details class="debt" id="rep-craig-coker">
+    <summary>
+      <span class="debt__name">Craig Coker</span>
+      <span class="avgchip">Key — <em>(0)</em></span>
+      <span class="avgchip">Trad $439 <em>(22)</em></span>
+      <span class="debt__count">1 missing</span>
+    </summary>
+    <div class="audit">
+      <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average. With all stats in, your averages become <strong>Key — · Trad $460</strong>.</p>
+      <details class="split split--good">
+        <summary>Submitted Stats <span class="split__count">21</span></summary>
+        <ul class="shifts">
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-09</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-10</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-11</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$45</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-16</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-17</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$197</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-18</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$2,335</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-23</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-24</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-01-25</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-02-27</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$1,980</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-02-28</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$115</span>
+    <span class="e">Mesa Marketplace</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-10-31</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$95</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-01</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-06</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$975</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-07</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$1,455</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-08</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$440</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-20</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$629</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-21</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$595</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-11-22</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$518</span>
+    <span class="e">Mesa Market Place Swapmeet A ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-12-04</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$0</span>
+    <span class="e">Mesa Market Place Swapmeet B ROW</span>
+  </li>
+  <li class="">
+    <span class="meta">
+      <span class="d">2026-12-05</span>
+      <span class="t t--traditional">Traditional</span>
+    </span>
+    <span class="cpo">$278</span>
+    <span class="e">Mesa Market Place Swapmeet B ROW</span>
+  </li></ul>
+      </details>
+      <details class="split split--bad">
+        <summary>Stats You're Missing <span class="split__count">1</span></summary>
+        <ul class="shifts">
+  <li class="row--miss">
+    <span class="meta">
+      <span class="d">2026-12-06</span>
       <span class="t t--traditional">Traditional</span>
     </span>
     <span class="cpo cpo--zero">$0</span>
@@ -6227,16 +6260,8 @@ section{display:flex;flex-direction:column}
     <div class="audit">
       <p class="audit__ask">Check the dollar amounts against what you actually sold, flag any shift you didn't work, and get stats in for every <strong>$0</strong> — each one is dragging your average.</p>
       <details class="split split--good">
-        <summary>Submitted Stats <span class="split__count">70</span></summary>
+        <summary>Submitted Stats <span class="split__count">69</span></summary>
         <ul class="shifts">
-  <li class=" row--omit">
-    <span class="meta">
-      <span class="d">2025-12-11</span>
-      <span class="t t--traditional">Traditional</span>
-    </span>
-    <span class="cpo">$204</span>
-    <span class="e">Arrowhead Towne Center<span class="t t--new" title="These shifts only count when they help your average">mall · not counted</span></span>
-  </li>
   <li class=" row--omit">
     <span class="meta">
       <span class="d">2025-12-12</span>
