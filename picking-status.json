@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2026-12-13T04:52:20.428Z",
- "feedPulledAt": "2026-12-13T04:51:27.946Z",
+ "generatedAt": "2026-12-14T03:03:20.983Z",
+ "feedPulledAt": "2026-12-14T03:02:18.734Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-12",
-  "to": "2026-12-12"
+  "from": "2025-12-13",
+  "to": "2026-12-13"
  },
  "target": {
   "from": "2026-01-13",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-13. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-14. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2744
+   "teamAverage": 2727
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -175,7 +175,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 5005,
+     "value": 5003,
      "rank": 1,
      "points": 0.4
     },
@@ -198,7 +198,7 @@
     "shiftsForMinimum": 43,
     "dropsKey": 4,
     "dropsTraditional": 0,
-    "weighted": 5005
+    "weighted": 5003
    },
    "sales": {
     "last12": 570788,
@@ -664,7 +664,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4331,
+     "value": 4328,
      "rank": 2,
      "points": 0.8
     },
@@ -687,7 +687,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4331
+    "weighted": 4328
    },
    "sales": {
     "last12": 434925,
@@ -928,7 +928,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3859,
+     "value": 3857,
      "rank": 3,
      "points": 1.2
     },
@@ -951,7 +951,7 @@
     "shiftsForMinimum": 36,
     "dropsKey": 3,
     "dropsTraditional": 0,
-    "weighted": 3859
+    "weighted": 3857
    },
    "sales": {
     "last12": 360074,
@@ -1330,7 +1330,7 @@
    "vectorTier": "VARSITY",
    "pick": 4,
    "place": 1,
-   "of": 3,
+   "of": 2,
    "totalPoints": 1.4,
    "tiedWithPrevious": false,
    "breakdown": [
@@ -1346,7 +1346,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3139,
+     "value": 3136,
      "rank": 2,
      "points": 0.8
     },
@@ -1369,7 +1369,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3139
+    "weighted": 3136
    },
    "sales": {
     "last12": 557625,
@@ -1626,12 +1626,12 @@
    ],
    "officialTier": "JV",
    "tier": "VARSITY",
-   "averageTier": "ELITE",
+   "averageTier": "VARSITY",
    "vectorTier": "VARSITY",
    "pick": 5,
    "place": 2,
-   "of": 3,
-   "totalPoints": 2,
+   "of": 2,
+   "totalPoints": 1.6,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -1646,7 +1646,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4408,
+     "value": 4119,
      "rank": 1,
      "points": 0.4
     },
@@ -1655,21 +1655,21 @@
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 822,
-     "rank": 3,
-     "points": 1.2
+     "rank": 2,
+     "points": 0.8
     }
    ],
    "averages": {
     "key": null,
-    "traditional": 2202,
+    "traditional": 1992,
     "keyBefore": null,
-    "traditionalBefore": 2092,
+    "traditionalBefore": 1902,
     "keyShifts": 0,
-    "traditionalShifts": 9.5,
-    "shiftsForMinimum": 13,
+    "traditionalShifts": 10.5,
+    "shiftsForMinimum": 14,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 4408
+    "weighted": 4119
    },
    "sales": {
     "last12": 198606,
@@ -1680,8 +1680,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 4,
+   "targetShifts": 5,
    "shifts": [
+    {
+     "date": "2026-12-13",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-12",
      "event": "Mesa Market Place Swapmeet B ROW",
@@ -1811,497 +1820,6 @@
    ]
   },
   {
-   "id": "jerry-ramirez",
-   "name": "Jerry Ramirez",
-   "aliases": [
-    "Jerry",
-    "Gerardo Ramirez",
-    "Gerardo"
-   ],
-   "officialTier": "VARSITY",
-   "tier": "VARSITY",
-   "averageTier": "VARSITY",
-   "vectorTier": "VARSITY",
-   "pick": 6,
-   "place": 3,
-   "of": 3,
-   "totalPoints": 2.6,
-   "tiedWithPrevious": false,
-   "breakdown": [
-    {
-     "key": "last12Sales",
-     "label": "Last 12 Months Sales",
-     "weight": 0.2,
-     "value": 133297,
-     "rank": 3,
-     "points": 0.6
-    },
-    {
-     "key": "shiftAverage",
-     "label": "Weighted Shift Average",
-     "weight": 0.4,
-     "value": 2713,
-     "rank": 3,
-     "points": 1.2
-    },
-    {
-     "key": "campaignSales",
-     "label": "Campaign Event Sales",
-     "weight": 0.4,
-     "value": 23341,
-     "rank": 2,
-     "points": 0.8
-    }
-   ],
-   "averages": {
-    "key": 1857,
-    "traditional": 1251,
-    "keyBefore": 1748,
-    "traditionalBefore": 1144,
-    "keyShifts": 11,
-    "traditionalShifts": 32,
-    "shiftsForMinimum": 43,
-    "dropsKey": 1,
-    "dropsTraditional": 3,
-    "weighted": 2713
-   },
-   "sales": {
-    "last12": 133297,
-    "career": 756411,
-    "ytd": 65803,
-    "campaign": 23341
-   },
-   "ror": [],
-   "salesCarried": false,
-   "levelNote": null,
-   "targetShifts": 42,
-   "shifts": [
-    {
-     "date": "2026-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "type": "Key",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "type": "Key",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-12-04",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "type": "Key",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Lake Havasu Sand & Water & RV Show",
-     "type": "Traditional",
-     "cpo": 105,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Lake Havasu Sand & Water & RV Show",
-     "type": "Traditional",
-     "cpo": 1077,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-08",
-     "event": "A Christmas Fair",
-     "type": "Key",
-     "cpo": 1061,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-07",
-     "event": "A Christmas Fair",
-     "type": "Key",
-     "cpo": 1913,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-06",
-     "event": "A Christmas Fair",
-     "type": "Key",
-     "cpo": 2102,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 5539,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 970,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 2288,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-10-09",
-     "event": "Eastern New Mexico State Fair",
-     "type": "Traditional",
-     "cpo": 1756,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-10-03",
-     "event": "FallFest In the Park",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-13",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-12",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-11",
-     "event": "Las Cruces Home Expo",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-07",
-     "event": "Las Cruces Harvest Wine Fest",
-     "type": "Traditional",
-     "cpo": 795,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Las Cruces Harvest Wine Fest",
-     "type": "Traditional",
-     "cpo": 2289,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Las Cruces Harvest Wine Fest",
-     "type": "Traditional",
-     "cpo": 2404,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-08-23",
-     "event": "Great American Duck Race",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-08-21",
-     "event": "Great American Duck Race",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-08-09",
-     "event": "Art and Wine in the Cool Pines",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Heber Overgaard July 4th Event",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Heber Overgaard July 4th Event",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-07-01",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-06-30",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-06-29",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 1",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-06-21",
-     "event": "Cherry Festival",
-     "type": "Traditional",
-     "cpo": 2090,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-06-20",
-     "event": "Cherry Festival",
-     "type": "Traditional",
-     "cpo": 2984,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-06-19",
-     "event": "Cherry Festival",
-     "type": "Traditional",
-     "cpo": 740,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-04-19",
-     "event": "Pima County Fair - WK 1",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": true,
-     "split": false
-    },
-    {
-     "date": "2026-04-18",
-     "event": "Pima County Fair - WK 1",
-     "type": "Traditional",
-     "cpo": 2366,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-04-17",
-     "event": "Pima County Fair - WK 1",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": true,
-     "split": false
-    },
-    {
-     "date": "2026-03-08",
-     "event": "El Paso Home & Garden Show",
-     "type": "Key",
-     "cpo": 3279,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-03-07",
-     "event": "El Paso Home & Garden Show",
-     "type": "Key",
-     "cpo": 6325,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-03-06",
-     "event": "El Paso Home & Garden Show",
-     "type": "Key",
-     "cpo": 544,
-     "submitted": true,
-     "dropped": true,
-     "split": false
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Tucson Rodeo W 2",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": true,
-     "split": false
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Tucson Rodeo W 2",
-     "type": "Traditional",
-     "cpo": 2477,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-02-20",
-     "event": "Tucson Rodeo W 2",
-     "type": "Traditional",
-     "cpo": 2477,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "type": "Key",
-     "cpo": 3062,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "type": "Key",
-     "cpo": 2049,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-01-30",
-     "event": "Quilt, Craft & Sewing Festival- phx",
-     "type": "Key",
-     "cpo": 641,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-22",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 1102,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 1723,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-20",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 1929,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-13",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 1554,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-12",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 3358,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    }
-   ]
-  },
-  {
    "id": "johnathan-parker",
    "name": "Johnathan Parker",
    "aliases": [
@@ -2317,9 +1835,9 @@
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
-   "pick": 7,
+   "pick": 6,
    "place": 1,
-   "of": 12,
+   "of": 13,
    "totalPoints": 2.4,
    "tiedWithPrevious": false,
    "breakdown": [
@@ -2358,7 +1876,7 @@
     "shiftsForMinimum": 81,
     "dropsKey": 1,
     "dropsTraditional": 7,
-    "weighted": 2527
+    "weighted": 2526
    },
    "sales": {
     "last12": 308135,
@@ -3186,9 +2704,9 @@
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
-   "pick": 8,
+   "pick": 7,
    "place": 2,
-   "of": 12,
+   "of": 13,
    "totalPoints": 3.4,
    "tiedWithPrevious": false,
    "breakdown": [
@@ -3218,16 +2736,16 @@
     }
    ],
    "averages": {
-    "key": 1136,
+    "key": 1007,
     "traditional": 739,
-    "keyBefore": 1049,
+    "keyBefore": 923,
     "traditionalBefore": 670,
-    "keyShifts": 11.5,
+    "keyShifts": 10.5,
     "traditionalShifts": 39,
-    "shiftsForMinimum": 51,
+    "shiftsForMinimum": 50,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 1729
+    "weighted": 1713
    },
    "sales": {
     "last12": 185130,
@@ -3734,15 +3252,6 @@
      "submitted": true,
      "dropped": false,
      "split": false
-    },
-    {
-     "date": "2025-12-12",
-     "event": "4th ave",
-     "type": "Key",
-     "cpo": 2499,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -3756,10 +3265,10 @@
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
-   "pick": 9,
+   "pick": 8,
    "place": 3,
-   "of": 12,
-   "totalPoints": 3.6,
+   "of": 13,
+   "totalPoints": 4,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -3783,8 +3292,8 @@
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 14282,
-     "rank": 5,
-     "points": 2
+     "rank": 6,
+     "points": 2.4
     }
    ],
    "averages": {
@@ -3797,7 +3306,7 @@
     "shiftsForMinimum": 31,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1366
+    "weighted": 1364
    },
    "sales": {
     "last12": 205222,
@@ -4122,10 +3631,10 @@
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
-   "pick": 10,
+   "pick": 9,
    "place": 4,
-   "of": 12,
-   "totalPoints": 5.4,
+   "of": 13,
+   "totalPoints": 5.8,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -4149,8 +3658,8 @@
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 6938,
-     "rank": 7,
-     "points": 2.8
+     "rank": 8,
+     "points": 3.2
     }
    ],
    "averages": {
@@ -4163,7 +3672,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1305
+    "weighted": 1302
    },
    "sales": {
     "last12": 146401,
@@ -4413,6 +3922,488 @@
    ]
   },
   {
+   "id": "jerry-ramirez",
+   "name": "Jerry Ramirez",
+   "aliases": [
+    "Jerry",
+    "Gerardo Ramirez",
+    "Gerardo"
+   ],
+   "officialTier": "VARSITY",
+   "tier": "JV",
+   "averageTier": "JV",
+   "vectorTier": "JV",
+   "pick": 10,
+   "place": 5,
+   "of": 13,
+   "totalPoints": 6,
+   "tiedWithPrevious": false,
+   "breakdown": [
+    {
+     "key": "careerSales",
+     "label": "Career Sales",
+     "weight": 0.2,
+     "value": 756411,
+     "rank": 8,
+     "points": 1.6
+    },
+    {
+     "key": "last12Sales",
+     "label": "Last 12 Months Sales",
+     "weight": 0.4,
+     "value": 133297,
+     "rank": 7,
+     "points": 2.8
+    },
+    {
+     "key": "campaignSales",
+     "label": "Campaign Event Sales",
+     "weight": 0.4,
+     "value": 23341,
+     "rank": 4,
+     "points": 1.6
+    }
+   ],
+   "averages": {
+    "key": 1857,
+    "traditional": 1183,
+    "keyBefore": 1748,
+    "traditionalBefore": 1078,
+    "keyShifts": 11,
+    "traditionalShifts": 31,
+    "shiftsForMinimum": 42,
+    "dropsKey": 1,
+    "dropsTraditional": 3,
+    "weighted": 2597
+   },
+   "sales": {
+    "last12": 133297,
+    "career": 756411,
+    "ytd": 65803,
+    "campaign": 23341
+   },
+   "ror": [],
+   "salesCarried": false,
+   "levelNote": null,
+   "targetShifts": 42,
+   "shifts": [
+    {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "type": "Key",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "type": "Traditional",
+     "cpo": 105,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "type": "Traditional",
+     "cpo": 1077,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-08",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 1061,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-07",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 1913,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-11-06",
+     "event": "A Christmas Fair",
+     "type": "Key",
+     "cpo": 2102,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 5539,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 970,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 2288,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Eastern New Mexico State Fair",
+     "type": "Traditional",
+     "cpo": 1756,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-10-03",
+     "event": "FallFest In the Park",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-13",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-12",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-11",
+     "event": "Las Cruces Home Expo",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 795,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 2289,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Las Cruces Harvest Wine Fest",
+     "type": "Traditional",
+     "cpo": 2404,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Great American Duck Race",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-21",
+     "event": "Great American Duck Race",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-08-09",
+     "event": "Art and Wine in the Cool Pines",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Heber Overgaard July 4th Event",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Heber Overgaard July 4th Event",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-07-01",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-30",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-29",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-21",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 2090,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 2984,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-06-19",
+     "event": "Cherry Festival",
+     "type": "Traditional",
+     "cpo": 740,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 2366,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Pima County Fair - WK 1",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-03-08",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 3279,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-07",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 6325,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-03-06",
+     "event": "El Paso Home & Garden Show",
+     "type": "Key",
+     "cpo": 544,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": true,
+     "dropped": true,
+     "split": false
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 2477,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Tucson Rodeo W 2",
+     "type": "Traditional",
+     "cpo": 2477,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 3062,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "type": "Key",
+     "cpo": 2049,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "type": "Key",
+     "cpo": 641,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1102,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1723,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1929,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2025-12-13",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1554,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    }
+   ]
+  },
+  {
    "id": "adam-jeffrey",
    "name": "Adam Jeffrey",
    "aliases": [
@@ -4423,9 +4414,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 11,
-   "place": 5,
-   "of": 12,
-   "totalPoints": 5.4,
+   "place": 6,
+   "of": 13,
+   "totalPoints": 6,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -4433,16 +4424,16 @@
      "label": "Career Sales",
      "weight": 0.2,
      "value": 480367,
-     "rank": 9,
-     "points": 1.8
+     "rank": 10,
+     "points": 2
     },
     {
      "key": "last12Sales",
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": 107364,
-     "rank": 8,
-     "points": 3.2
+     "rank": 9,
+     "points": 3.6
     },
     {
      "key": "campaignSales",
@@ -4455,15 +4446,15 @@
    ],
    "averages": {
     "key": 1243,
-    "traditional": 1158,
+    "traditional": 1117,
     "keyBefore": 1270,
-    "traditionalBefore": 1082,
+    "traditionalBefore": 1047,
     "keyShifts": 10,
-    "traditionalShifts": 27,
-    "shiftsForMinimum": 37,
+    "traditionalShifts": 28,
+    "shiftsForMinimum": 38,
     "dropsKey": 1,
     "dropsTraditional": 3,
-    "weighted": 2409
+    "weighted": 2351
    },
    "sales": {
     "last12": 107364,
@@ -4474,8 +4465,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 39,
+   "targetShifts": 40,
    "shifts": [
+    {
+     "date": "2026-12-13",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-12",
      "event": "Mesa Market Place Swapmeet A ROW",
@@ -4858,9 +4858,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 12,
-   "place": 6,
-   "of": 12,
-   "totalPoints": 5.8,
+   "place": 7,
+   "of": 13,
+   "totalPoints": 6.2,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -4884,8 +4884,8 @@
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 3357,
-     "rank": 8,
-     "points": 3.2
+     "rank": 9,
+     "points": 3.6
     }
    ],
    "averages": {
@@ -4898,7 +4898,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1856
+    "weighted": 1846
    },
    "sales": {
     "last12": 165443,
@@ -4951,9 +4951,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 13,
-   "place": 7,
-   "of": 12,
-   "totalPoints": 6,
+   "place": 8,
+   "of": 13,
+   "totalPoints": 6.4,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -4977,21 +4977,21 @@
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 304,
-     "rank": 10,
-     "points": 4
+     "rank": 11,
+     "points": 4.4
     }
    ],
    "averages": {
     "key": null,
-    "traditional": 1144,
+    "traditional": 1332,
     "keyBefore": null,
-    "traditionalBefore": 1144,
+    "traditionalBefore": 1332,
     "keyShifts": 0,
-    "traditionalShifts": 6,
-    "shiftsForMinimum": 6,
+    "traditionalShifts": 5,
+    "shiftsForMinimum": 5,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2745
+    "weighted": 2962
    },
    "sales": {
     "last12": 242740,
@@ -5048,15 +5048,6 @@
      "submitted": true,
      "dropped": false,
      "split": false
-    },
-    {
-     "date": "2025-12-12",
-     "event": "Mesa Marketplace",
-     "type": "Traditional",
-     "cpo": 205,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -5073,9 +5064,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 14,
-   "place": 8,
-   "of": 12,
-   "totalPoints": 6.4,
+   "place": 9,
+   "of": 13,
+   "totalPoints": 7.4,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -5083,24 +5074,24 @@
      "label": "Career Sales",
      "weight": 0.2,
      "value": 162822,
-     "rank": 10,
-     "points": 2
+     "rank": 11,
+     "points": 2.2
     },
     {
      "key": "last12Sales",
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": 107862,
-     "rank": 7,
-     "points": 2.8
+     "rank": 8,
+     "points": 3.2
     },
     {
      "key": "campaignSales",
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 19640,
-     "rank": 4,
-     "points": 1.6
+     "rank": 5,
+     "points": 2
     }
    ],
    "averages": {
@@ -5113,7 +5104,7 @@
     "shiftsForMinimum": 43,
     "dropsKey": 0,
     "dropsTraditional": 4,
-    "weighted": 2132
+    "weighted": 2130
    },
    "sales": {
     "last12": 107862,
@@ -5562,9 +5553,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 15,
-   "place": 9,
-   "of": 12,
-   "totalPoints": 8.6,
+   "place": 10,
+   "of": 13,
+   "totalPoints": 9.6,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -5572,37 +5563,37 @@
      "label": "Career Sales",
      "weight": 0.2,
      "value": 119501,
-     "rank": 11,
-     "points": 2.2
+     "rank": 12,
+     "points": 2.4
     },
     {
      "key": "last12Sales",
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": 68100,
-     "rank": 10,
-     "points": 4
+     "rank": 11,
+     "points": 4.4
     },
     {
      "key": "campaignSales",
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 9254,
-     "rank": 6,
-     "points": 2.4
+     "rank": 7,
+     "points": 2.8
     }
    ],
    "averages": {
     "key": null,
-    "traditional": 484,
+    "traditional": 465,
     "keyBefore": null,
-    "traditionalBefore": 447,
+    "traditionalBefore": 431,
     "keyShifts": 0,
-    "traditionalShifts": 24,
-    "shiftsForMinimum": 24,
+    "traditionalShifts": 25,
+    "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1435
+    "weighted": 1385
    },
    "sales": {
     "last12": 68100,
@@ -5613,8 +5604,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 26,
+   "targetShifts": 27,
    "shifts": [
+    {
+     "date": "2026-12-13",
+     "event": "Anthem's Market In the Park",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-11-29",
      "event": "Anthem's Market In the Park",
@@ -5862,9 +5862,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 16,
-   "place": 10,
-   "of": 12,
-   "totalPoints": 9.4,
+   "place": 11,
+   "of": 13,
+   "totalPoints": 10.2,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -5880,16 +5880,16 @@
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": 10544,
-     "rank": 11,
-     "points": 4.4
+     "rank": 12,
+     "points": 4.8
     },
     {
      "key": "campaignSales",
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 2750,
-     "rank": 9,
-     "points": 3.6
+     "rank": 10,
+     "points": 4
     }
    ],
    "averages": {
@@ -5902,7 +5902,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1476
+    "weighted": 1473
    },
    "sales": {
     "last12": 10544,
@@ -6127,9 +6127,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 17,
-   "place": 11,
-   "of": 12,
-   "totalPoints": 9.6,
+   "place": 12,
+   "of": 13,
+   "totalPoints": 10.6,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -6137,24 +6137,24 @@
      "label": "Career Sales",
      "weight": 0.2,
      "value": 658800,
-     "rank": 8,
-     "points": 1.6
+     "rank": 9,
+     "points": 1.8
     },
     {
      "key": "last12Sales",
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": 100254,
-     "rank": 9,
-     "points": 3.6
+     "rank": 10,
+     "points": 4
     },
     {
      "key": "campaignSales",
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 0,
-     "rank": 11,
-     "points": 4.4
+     "rank": 12,
+     "points": 4.8
     }
    ],
    "averages": {
@@ -6167,7 +6167,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1827
+    "weighted": 1822
    },
    "sales": {
     "last12": 100254,
@@ -6292,9 +6292,9 @@
    "averageTier": "JV",
    "vectorTier": "JV",
    "pick": 18,
-   "place": 12,
-   "of": 12,
-   "totalPoints": 11.6,
+   "place": 13,
+   "of": 13,
+   "totalPoints": 12.6,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -6302,37 +6302,37 @@
      "label": "Career Sales",
      "weight": 0.2,
      "value": null,
-     "rank": 12,
-     "points": 2.4
+     "rank": 13,
+     "points": 2.6
     },
     {
      "key": "last12Sales",
      "label": "Last 12 Months Sales",
      "weight": 0.4,
      "value": null,
-     "rank": 12,
-     "points": 4.8
+     "rank": 13,
+     "points": 5.2
     },
     {
      "key": "campaignSales",
      "label": "Campaign Event Sales",
      "weight": 0.4,
      "value": 0,
-     "rank": 11,
-     "points": 4.4
+     "rank": 12,
+     "points": 4.8
     }
    ],
    "averages": {
     "key": null,
-    "traditional": 145,
+    "traditional": 156,
     "keyBefore": null,
-    "traditionalBefore": 145,
+    "traditionalBefore": 156,
     "keyShifts": 0,
-    "traditionalShifts": 7,
-    "shiftsForMinimum": 11,
+    "traditionalShifts": 6.5,
+    "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1346
+    "weighted": 1397
    },
    "sales": {
     "last12": null,
@@ -6431,15 +6431,6 @@
      "event": "Mesa marketplace",
      "type": "Traditional",
      "cpo": 365,
-     "submitted": true,
-     "dropped": false,
-     "split": true
-    },
-    {
-     "date": "2025-12-12",
-     "event": "Mesa marketplace",
-     "type": "Traditional",
-     "cpo": 0,
      "submitted": true,
      "dropped": false,
      "split": true
