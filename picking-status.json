@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2026-12-15T03:03:26.700Z",
- "feedPulledAt": "2026-12-15T03:02:19.997Z",
+ "generatedAt": "2026-12-16T04:46:48.090Z",
+ "feedPulledAt": "2026-12-16T04:45:36.354Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-14",
-  "to": "2026-12-14"
+  "from": "2025-12-15",
+  "to": "2026-12-15"
  },
  "target": {
   "from": "2026-01-13",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-15. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-16. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2722
+   "teamAverage": 2728
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -175,7 +175,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 5003,
+     "value": 4979,
      "rank": 1,
      "points": 0.4
     },
@@ -189,16 +189,16 @@
     }
    ],
    "averages": {
-    "key": 4958,
+    "key": 4929,
     "traditional": 2991,
-    "keyBefore": 4561,
+    "keyBefore": 4543,
     "traditionalBefore": 2991,
-    "keyShifts": 37,
+    "keyShifts": 38,
     "traditionalShifts": 6,
-    "shiftsForMinimum": 43,
+    "shiftsForMinimum": 44,
     "dropsKey": 4,
     "dropsTraditional": 0,
-    "weighted": 5003
+    "weighted": 4979
    },
    "sales": {
     "last12": 570788,
@@ -209,8 +209,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 44,
+   "targetShifts": 45,
    "shifts": [
+    {
+     "date": "2026-12-12",
+     "event": "12/12 Queen Creek Family Market (Queen Creek)",
+     "type": "Key",
+     "cpo": 3826,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-11-15",
      "event": "Fountain Hills Festival of Fine Arts & Crafts",
@@ -664,7 +673,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4327,
+     "value": 4328,
      "rank": 2,
      "points": 0.8
     },
@@ -687,7 +696,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4327
+    "weighted": 4328
    },
    "sales": {
     "last12": 434925,
@@ -928,7 +937,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3856,
+     "value": 3857,
      "rank": 3,
      "points": 1.2
     },
@@ -951,7 +960,7 @@
     "shiftsForMinimum": 36,
     "dropsKey": 3,
     "dropsTraditional": 0,
-    "weighted": 3856
+    "weighted": 3857
    },
    "sales": {
     "last12": 360074,
@@ -1346,7 +1355,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3135,
+     "value": 3136,
      "rank": 2,
      "points": 0.8
     },
@@ -1369,7 +1378,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3135
+    "weighted": 3136
    },
    "sales": {
     "last12": 557625,
@@ -1646,7 +1655,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4117,
+     "value": 4119,
      "rank": 1,
      "points": 0.4
     },
@@ -1669,7 +1678,7 @@
     "shiftsForMinimum": 14,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 4117
+    "weighted": 4119
    },
    "sales": {
     "last12": 198606,
@@ -2736,7 +2745,7 @@
     "shiftsForMinimum": 50,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 1712
+    "weighted": 1713
    },
    "sales": {
     "last12": 185130,
@@ -3288,16 +3297,16 @@
     }
    ],
    "averages": {
-    "key": 1580,
+    "key": 1563,
     "traditional": 253,
-    "keyBefore": 1526,
+    "keyBefore": 1505,
     "traditionalBefore": 238,
-    "keyShifts": 14,
+    "keyShifts": 13,
     "traditionalShifts": 16,
-    "shiftsForMinimum": 30,
+    "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1299
+    "weighted": 1284
    },
    "sales": {
     "last12": 205222,
@@ -3588,15 +3597,6 @@
      "submitted": true,
      "dropped": false,
      "split": false
-    },
-    {
-     "date": "2025-12-14",
-     "event": "4th ave street fair",
-     "type": "Key",
-     "cpo": 1808,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -3654,7 +3654,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1301
+    "weighted": 1302
    },
    "sales": {
     "last12": 146401,
@@ -3956,7 +3956,7 @@
     "shiftsForMinimum": 41,
     "dropsKey": 1,
     "dropsTraditional": 3,
-    "weighted": 2572
+    "weighted": 2573
    },
    "sales": {
     "last12": 133297,
@@ -4871,7 +4871,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1842
+    "weighted": 1846
    },
    "sales": {
     "last12": 165443,
@@ -4956,15 +4956,15 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 1553,
+    "traditional": 3236,
     "keyBefore": null,
-    "traditionalBefore": 1553,
+    "traditionalBefore": 3236,
     "keyShifts": 0,
-    "traditionalShifts": 4,
-    "shiftsForMinimum": 4,
+    "traditionalShifts": 1,
+    "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3168
+    "weighted": 3568
    },
    "sales": {
     "last12": 242740,
@@ -4982,33 +4982,6 @@
      "event": "Mesa Market Place Swapmeet A ROW",
      "type": "Traditional",
      "cpo": 3236,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-20",
-     "event": "Arrowhead Mall",
-     "type": "Traditional",
-     "cpo": 1323,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-15",
-     "event": "Chandler Fashion Center",
-     "type": "Traditional",
-     "cpo": 1406,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-14",
-     "event": "mesa marketplace",
-     "type": "Traditional",
-     "cpo": 245,
      "submitted": true,
      "dropped": false,
      "split": false
@@ -5068,7 +5041,7 @@
     "shiftsForMinimum": 42,
     "dropsKey": 0,
     "dropsTraditional": 4,
-    "weighted": 2129
+    "weighted": 2130
    },
    "sales": {
     "last12": 107862,
@@ -5548,7 +5521,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1384
+    "weighted": 1385
    },
    "sales": {
     "last12": 68100,
@@ -5857,7 +5830,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1471
+    "weighted": 1473
    },
    "sales": {
     "last12": 10544,
@@ -6122,7 +6095,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1820
+    "weighted": 1822
    },
    "sales": {
     "last12": 100254,
@@ -6279,15 +6252,15 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 108,
+    "traditional": 118,
     "keyBefore": null,
-    "traditionalBefore": 108,
+    "traditionalBefore": 118,
     "keyShifts": 0,
-    "traditionalShifts": 6,
-    "shiftsForMinimum": 9,
+    "traditionalShifts": 5.5,
+    "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1379
+    "weighted": 1447
    },
    "sales": {
     "last12": null,
@@ -6371,15 +6344,6 @@
      "submitted": true,
      "dropped": false,
      "split": false
-    },
-    {
-     "date": "2025-12-14",
-     "event": "Mesa  marketplace",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": false,
-     "split": true
     }
    ]
   }

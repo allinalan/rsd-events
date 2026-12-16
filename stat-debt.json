@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-15T03:03:28.561Z",
- "feedPulledAt": "2026-12-15T03:02:19.997Z",
+ "generatedAt": "2026-12-16T04:46:50.046Z",
+ "feedPulledAt": "2026-12-16T04:45:36.354Z",
  "window": {
-  "from": "2025-12-14",
-  "to": "2026-12-14"
+  "from": "2025-12-15",
+  "to": "2026-12-15"
  },
  "tierLines": {
   "ELITE": {
@@ -653,28 +653,19 @@
    ],
    "averages": {
     "withMissing": {
-     "key": 1526,
+     "key": 1505,
      "trad": 238
     },
     "allIn": {
-     "key": 2107,
+     "key": 2138,
      "trad": 810
     }
    },
    "shifts": {
-    "key": 14.5,
+    "key": 13.5,
     "trad": 17
    },
    "submitted": [
-    {
-     "date": "2025-12-14",
-     "event": "4th ave street fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1808,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-16",
      "event": "Winter Care free Fine art & wine festival",
@@ -1512,6 +1503,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-13&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-14&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -1529,15 +1531,6 @@
     "trad": 74
    },
    "submitted": [
-    {
-     "date": "2025-12-14",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 454,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-17",
      "event": "Chandler Fashion Center",
@@ -5502,16 +5495,16 @@
    "owed": [],
    "averages": {
     "withMissing": {
-     "key": 4561,
+     "key": 4543,
      "trad": 2991
     },
     "allIn": {
-     "key": 4561,
+     "key": 4543,
      "trad": 2991
     }
    },
    "shifts": {
-    "key": 41,
+    "key": 42,
     "trad": 6
    },
    "submitted": [
@@ -5953,6 +5946,15 @@
      "eventType": "Key",
      "shiftLabel": null,
      "cpo": 2865,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-12",
+     "event": "12/12 Queen Creek Family Market (Queen Creek)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3826,
      "counts": true,
      "note": ""
     }
@@ -7125,6 +7127,17 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Tyson%20Wells%20Rock%20%26%20Gem%20Show%20WK%202&entry.884907221=2026-01-11&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-14&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7142,15 +7155,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-14",
-     "event": "Arrowhead Towne Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 315,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-15",
      "event": "Arrowhead Towne Center",
@@ -7916,27 +7920,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 108
+     "trad": 118
     },
     "allIn": {
      "key": null,
-     "trad": 108
+     "trad": 118
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 6
+    "trad": 5.5
    },
    "submitted": [
-    {
-     "date": "2025-12-14",
-     "event": "Mesa  marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
     {
      "date": "2025-12-15",
      "event": "Chandler fashion Center mall",
@@ -8034,35 +8029,26 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 1553
+     "trad": 3236
     },
     "allIn": {
      "key": null,
-     "trad": 1553
+     "trad": 3236
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 4
+    "trad": 1
    },
    "submitted": [
-    {
-     "date": "2025-12-14",
-     "event": "mesa marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 245,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-15",
      "event": "Chandler Fashion Center",
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 1406,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     },
     {
      "date": "2025-12-20",
@@ -8070,8 +8056,8 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 1323,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     },
     {
      "date": "2026-01-03",
