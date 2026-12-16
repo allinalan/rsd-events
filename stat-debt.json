@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-16T04:46:50.046Z",
- "feedPulledAt": "2026-12-16T04:45:36.354Z",
+ "generatedAt": "2026-12-16T16:01:56.398Z",
+ "feedPulledAt": "2026-12-16T16:00:03.910Z",
  "window": {
-  "from": "2025-12-15",
-  "to": "2026-12-15"
+  "from": "2025-12-16",
+  "to": "2026-12-16"
  },
  "tierLines": {
   "ELITE": {
@@ -3610,6 +3610,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-13&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-15&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7138,6 +7149,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-14&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-15&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7155,15 +7177,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-15",
-     "event": "Arrowhead Towne Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-16",
      "event": "Arrowhead Towne Center",
@@ -7933,15 +7946,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-15",
-     "event": "Chandler fashion Center mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2026-01-02",
      "event": "Mesa’s marketplace",
      "eventType": "Traditional",
@@ -8041,15 +8045,6 @@
     "trad": 1
    },
    "submitted": [
-    {
-     "date": "2025-12-15",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1406,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-20",
      "event": "Arrowhead Mall",
