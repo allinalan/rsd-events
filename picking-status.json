@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-17T01:38:31.392Z",
- "feedPulledAt": "2026-12-16T20:00:06.778Z",
+ "generatedAt": "2026-12-17T03:04:07.866Z",
+ "feedPulledAt": "2026-12-17T03:03:08.395Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-16. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-17. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
