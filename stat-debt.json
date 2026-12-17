@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generatedAt": "2026-12-16T20:01:26.084Z",
+ "generatedAt": "2026-12-17T01:38:33.407Z",
  "feedPulledAt": "2026-12-16T20:00:06.778Z",
  "window": {
   "from": "2025-12-16",
@@ -3528,7 +3528,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Litchfield%20Christmas%20in%20the%20Park&entry.884907221=2026-12-12&entry.321892841=Traditional"
     },
     {
