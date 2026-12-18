@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-18T03:01:44.657Z",
- "feedPulledAt": "2026-12-18T03:00:11.893Z",
+ "generatedAt": "2026-12-18T03:49:25.954Z",
+ "feedPulledAt": "2026-12-18T03:48:23.958Z",
  "window": {
   "from": "2025-12-17",
   "to": "2026-12-17"
@@ -2181,17 +2181,6 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-13&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-16&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
     }
@@ -5476,7 +5465,19 @@
    "tier": "FRESHMAN",
    "formName": "David Roesch",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-16",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=__other_option__&entry.37139300.other_option_response=David%20Roesch&entry.984069513=Arrowhead&entry.884907221=2026-12-16&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
      "key": null,
