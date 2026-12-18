@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-18T01:52:56.896Z",
- "feedPulledAt": "2026-12-18T01:52:03.047Z",
+ "generatedAt": "2026-12-18T02:12:54.369Z",
+ "feedPulledAt": "2026-12-18T02:11:35.153Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2761
+   "teamAverage": 2763
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -1340,7 +1340,7 @@
    "pick": 4,
    "place": 1,
    "of": 3,
-   "totalPoints": 1.4,
+   "totalPoints": 1.8,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -1355,9 +1355,9 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3141,
-     "rank": 2,
-     "points": 0.8
+     "value": 3142,
+     "rank": 3,
+     "points": 1.2
     },
     {
      "key": "campaignSales",
@@ -1378,7 +1378,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3141
+    "weighted": 3142
    },
    "sales": {
     "last12": 557625,
@@ -1655,7 +1655,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4129,
+     "value": 4130,
      "rank": 1,
      "points": 0.4
     },
@@ -1678,7 +1678,7 @@
     "shiftsForMinimum": 14,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 4129
+    "weighted": 4130
    },
    "sales": {
     "last12": 198606,
@@ -1843,7 +1843,7 @@
    "pick": 6,
    "place": 3,
    "of": 3,
-   "totalPoints": 2.6,
+   "totalPoints": 2.2,
    "tiedWithPrevious": false,
    "breakdown": [
     {
@@ -1858,9 +1858,9 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3122,
-     "rank": 3,
-     "points": 1.2
+     "value": 3167,
+     "rank": 2,
+     "points": 0.8
     },
     {
      "key": "campaignSales",
@@ -1872,16 +1872,16 @@
     }
    ],
    "averages": {
-    "key": 1857,
+    "key": 2041,
     "traditional": 1527,
-    "keyBefore": 1748,
+    "keyBefore": 1894,
     "traditionalBefore": 1384,
     "keyShifts": 11,
     "traditionalShifts": 29,
     "shiftsForMinimum": 40,
     "dropsKey": 1,
     "dropsTraditional": 3,
-    "weighted": 3122
+    "weighted": 3167
    },
    "sales": {
     "last12": 133297,
@@ -1898,17 +1898,17 @@
      "date": "2026-12-06",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
+     "cpo": 283,
+     "submitted": true,
+     "dropped": true,
      "split": false
     },
     {
      "date": "2026-12-05",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 957,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -1916,8 +1916,8 @@
      "date": "2026-12-04",
      "event": "Tempe Festival of the Arts - Booth #1 1126",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 514,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -2215,7 +2215,7 @@
      "type": "Key",
      "cpo": 544,
      "submitted": true,
-     "dropped": true,
+     "dropped": false,
      "split": false
     },
     {
@@ -3770,7 +3770,7 @@
     "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1289
+    "weighted": 1290
    },
    "sales": {
     "last12": 205222,
@@ -4862,7 +4862,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1866
+    "weighted": 1868
    },
    "sales": {
     "last12": 165443,
@@ -4955,7 +4955,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3595
+    "weighted": 3597
    },
    "sales": {
     "last12": 242740,
@@ -5512,7 +5512,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1390
+    "weighted": 1391
    },
    "sales": {
     "last12": 68100,
@@ -5821,7 +5821,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1479
+    "weighted": 1480
    },
    "sales": {
     "last12": 10544,
@@ -6251,7 +6251,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1463
+    "weighted": 1464
    },
    "sales": {
     "last12": null,
