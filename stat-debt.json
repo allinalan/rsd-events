@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-18T04:07:36.993Z",
- "feedPulledAt": "2026-12-18T04:06:22.277Z",
+ "generatedAt": "2026-12-18T04:22:44.904Z",
+ "feedPulledAt": "2026-12-18T04:21:22.459Z",
  "window": {
   "from": "2025-12-17",
   "to": "2026-12-17"
@@ -2062,344 +2062,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jeremy-katen"
-  },
-  {
-   "id": "kendall-gooch",
-   "name": "Kendall Gooch",
-   "aliases": [
-    "Kendall"
-   ],
-   "tier": "JV",
-   "formName": "Kendall Gooch",
-   "missingCount": 5,
-   "owed": [
-    {
-     "date": "2026-11-07",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-07&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-11-08&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Queen Creek Family Market-November",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Queen%20Creek%20Family%20Market-November&entry.884907221=2026-11-28&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Anthem's Market In the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Anthem's%20Market%20In%20the%20Park&entry.884907221=2026-11-29&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Anthem's Market In the Park",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Anthem's%20Market%20In%20the%20Park&entry.884907221=2026-12-13&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-01",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-01&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-02",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-02&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-03",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-03&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-04",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-04&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-08",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-08&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-13&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 431
-    },
-    "allIn": {
-     "key": null,
-     "trad": 529
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 27
-   },
-   "submitted": [
-    {
-     "date": "2026-01-23",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4208,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-14",
-     "event": "Glendale Chocolate Affaire",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 396,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Queen Creek Family market",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1922,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-21",
-     "event": "Queen creek Family market",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 289,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-22",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 137,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-29",
-     "event": "El Zaribah Cornfest & Arts & Crafts Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 143,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-30",
-     "event": "El Zaribah Cornfest & Arts & Crafts Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 350,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-25",
-     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 747,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-26",
-     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1390,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-27",
-     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 159,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Mesa Market Place Swapmeet (A Row)",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Pine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 105,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Pine Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 191,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-10-09",
-     "event": "Lake Havasu City Octoberfest",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-10",
-     "event": "Lake Havasu City Octoberfest",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 309,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 185,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 941,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-23",
-     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-24",
-     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-25",
-     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 155,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-30",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-gooch"
   },
   {
    "id": "adam-conroy",
@@ -6090,6 +5752,367 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-joaquin-bybee"
+  },
+  {
+   "id": "kendall-gooch",
+   "name": "Kendall Gooch",
+   "aliases": [
+    "Kendall"
+   ],
+   "tier": "JV",
+   "formName": "Kendall Gooch",
+   "missingCount": 0,
+   "owed": [],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 585
+    },
+    "allIn": {
+     "key": null,
+     "trad": 585
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 32
+   },
+   "submitted": [
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4208,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Glendale Chocolate Affaire",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 396,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Queen Creek Family market",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1922,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-21",
+     "event": "Queen creek Family market",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 289,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-22",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 137,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-29",
+     "event": "El Zaribah Cornfest & Arts & Crafts Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 143,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-30",
+     "event": "El Zaribah Cornfest & Arts & Crafts Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 350,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-25",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 747,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-26",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1390,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-27",
+     "event": "Oak Creek Arts & Crafts Show - Sedona Vista",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 159,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Mesa Market Place Swapmeet (A Row)",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Pine Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 105,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Pine Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 191,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Lake Havasu City Octoberfest",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Lake Havasu City Octoberfest",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 309,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 185,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 185,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 941,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 941,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-23",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-24",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-25",
+     "event": "Salt River Fields Spooktacular Hot Air Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 155,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-30",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2538,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Queen Creek Family Market-November",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1522,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Anthem's Market In the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 48,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 118,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1908,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-08",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 95,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Anthem's Market In the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 241,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-gooch"
   },
   {
    "id": "kendall-harrison",
