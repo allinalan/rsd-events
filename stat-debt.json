@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-18T02:12:56.332Z",
- "feedPulledAt": "2026-12-18T02:11:35.153Z",
+ "generatedAt": "2026-12-18T02:27:21.279Z",
+ "feedPulledAt": "2026-12-18T02:26:34.653Z",
  "window": {
   "from": "2025-12-17",
   "to": "2026-12-17"
@@ -3882,16 +3882,16 @@
    "averages": {
     "withMissing": {
      "key": 1894,
-     "trad": 1384
+     "trad": 1395
     },
     "allIn": {
      "key": 1894,
-     "trad": 1428
+     "trad": 1439
     }
    },
    "shifts": {
     "key": 12,
-    "trad": 32
+    "trad": 33
    },
    "submitted": [
     {
@@ -4361,6 +4361,42 @@
      "cpo": 283,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 500,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1753,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 157,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 367,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jerry-ramirez"
