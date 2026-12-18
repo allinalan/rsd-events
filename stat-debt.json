@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-17T03:04:09.833Z",
- "feedPulledAt": "2026-12-17T03:03:08.395Z",
+ "generatedAt": "2026-12-18T01:27:58.058Z",
+ "feedPulledAt": "2026-12-18T01:25:57.982Z",
  "window": {
-  "from": "2025-12-16",
-  "to": "2026-12-16"
+  "from": "2025-12-17",
+  "to": "2026-12-17"
  },
  "tierLines": {
   "ELITE": {
@@ -814,35 +814,8 @@
    ],
    "tier": "VARSITY",
    "formName": "Gerardo Ramirez",
-   "missingCount": 10,
+   "missingCount": 7,
    "owed": [
-    {
-     "date": "2026-08-09",
-     "event": "Art and Wine in the Cool Pines",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Art%20and%20Wine%20in%20the%20Cool%20Pines&entry.884907221=2026-08-09&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-08-21",
-     "event": "Great American Duck Race",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Great%20American%20Duck%20Race&entry.884907221=2026-08-21&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-08-23",
-     "event": "Great American Duck Race",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Great%20American%20Duck%20Race&entry.884907221=2026-08-23&entry.321892841=Traditional"
-    },
     {
      "date": "2026-09-11",
      "event": "Las Cruces Home Expo",
@@ -910,11 +883,11 @@
    "averages": {
     "withMissing": {
      "key": 1748,
-     "trad": 1064
+     "trad": 1109
     },
     "allIn": {
      "key": 2331,
-     "trad": 1350
+     "trad": 1262
     }
    },
    "shifts": {
@@ -1126,6 +1099,33 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-09",
+     "event": "Art and Wine in the Cool Pines",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 688,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-21",
+     "event": "Great American Duck Race",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Great American Duck Race",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 787,
      "counts": true,
      "note": ""
     },
@@ -2689,6 +2689,17 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-13&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Kendall%20Gooch&entry.984069513=Arrowhead&entry.884907221=2026-12-16&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
     }
@@ -7160,6 +7171,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-15&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-16&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7177,15 +7199,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-16",
-     "event": "Arrowhead Towne Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 245,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-17",
      "event": "Arrowhead Towne Center",
