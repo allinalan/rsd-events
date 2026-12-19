@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-18T04:22:44.904Z",
- "feedPulledAt": "2026-12-18T04:21:22.459Z",
+ "generatedAt": "2026-12-19T03:05:27.260Z",
+ "feedPulledAt": "2026-12-19T03:04:25.519Z",
  "window": {
-  "from": "2025-12-17",
-  "to": "2026-12-17"
+  "from": "2025-12-18",
+  "to": "2026-12-18"
  },
  "tierLines": {
   "ELITE": {
@@ -1006,6 +1006,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-14&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-17&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -1023,15 +1034,6 @@
     "trad": 74
    },
    "submitted": [
-    {
-     "date": "2025-12-17",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 149,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-18",
      "event": "Chandler Fashion Center",
@@ -2064,6 +2066,188 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jeremy-katen"
   },
   {
+   "id": "sarah-krick",
+   "name": "Sarah Krick",
+   "aliases": [
+    "Sarah"
+   ],
+   "tier": "JV",
+   "formName": "Sarah Krick",
+   "missingCount": 4,
+   "owed": [
+    {
+     "date": "2026-12-11",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-11&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-13&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 1743
+    },
+    "allIn": {
+     "key": null,
+     "trad": 2615
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 12
+   },
+   "submitted": [
+    {
+     "date": "2025-12-19",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5940,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1378,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1525,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Arrowhead Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1574,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-23",
+     "event": "Arrowhead Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4618,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-24",
+     "event": "Chandler Fashion Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 752,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2025-12-28",
+     "event": "Mesa Marketplace B row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3281,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-08",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 406,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 768,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 910,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
+  },
+  {
    "id": "adam-conroy",
    "name": "Adam Conroy",
    "aliases": [
@@ -2481,179 +2665,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
-  },
-  {
-   "id": "sarah-krick",
-   "name": "Sarah Krick",
-   "aliases": [
-    "Sarah"
-   ],
-   "tier": "JV",
-   "formName": "Sarah Krick",
-   "missingCount": 3,
-   "owed": [
-    {
-     "date": "2026-12-11",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-11&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-12",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-13&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 1902
-    },
-    "allIn": {
-     "key": null,
-     "trad": 2615
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 11
-   },
-   "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5940,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2025-12-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1378,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1525,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-22",
-     "event": "Arrowhead Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1574,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-23",
-     "event": "Arrowhead Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4618,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-24",
-     "event": "Chandler Fashion Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 752,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2025-12-28",
-     "event": "Mesa Marketplace B row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3281,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-08",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 406,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 768,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 910,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
   },
   {
    "id": "cameron-couts",
@@ -3282,6 +3293,144 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-cameron-couts"
   },
   {
+   "id": "charity-campbell",
+   "name": "Charity Campbell",
+   "aliases": [
+    "Charity",
+    "Charity J"
+   ],
+   "tier": "VARSITY",
+   "formName": "Charity Campbell",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 2",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 475
+    },
+    "allIn": {
+     "key": null,
+     "trad": 518
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 12
+   },
+   "submitted": [
+    {
+     "date": "2025-12-19",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-20",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 23,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace A Row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1603,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace A Row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1105,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-12",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Scottsdale Arabian Horse Show w1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 724,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-19",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 280,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Scottsdale Arabian Horse Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1465,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 375,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Scottsdale Arabian Horse Show W2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 128,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
+  },
+  {
    "id": "craig-coker",
    "name": "Craig Coker",
    "aliases": [
@@ -3507,6 +3656,495 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
+  },
+  {
+   "id": "jason-jeffrey",
+   "name": "Jason Jeffrey",
+   "aliases": [
+    "Jason",
+    "Jason J"
+   ],
+   "tier": "ELITE",
+   "formName": "Jason Jeffrey",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-18",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Jason%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 4543,
+     "trad": 2563
+    },
+    "allIn": {
+     "key": 4543,
+     "trad": 2991
+    }
+   },
+   "shifts": {
+    "key": 42,
+    "trad": 7
+   },
+   "submitted": [
+    {
+     "date": "2025-12-22",
+     "event": "Chandler Fashion Square",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1008,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2025-12-23",
+     "event": "Chandler Fashion Square",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1083,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4819,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5650,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2570,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Quartzsite RV Show w 1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5257,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Quartzsite RV Show w 1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1135,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-19",
+     "event": "Quartzsite RV Show w 1",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5107,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-20",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3451,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-21",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3857,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2391,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3756,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Havasu Island Balloon festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6383,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Lake Havasu Service & Sales Event (Lake Havasu City)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8729,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2888,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8990,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Maricopa Booth #2 #501/503",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4766,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Maricopa Booth #2 #501/503",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5493,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Maricopa Booth #2 #501/503",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2350,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Havasu Spring Craft & Vendor Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 6322,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Havasu Spring Craft & Vendor Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-20",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2503,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-21",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1085,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-22",
+     "event": "NHRA Nationals",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6419,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-23",
+     "event": "NHRA Arizona Nationals (Chandler)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4960,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1104,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 7550,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Mesa Market Place Swapmeet - April (Mesa)",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2968,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-24",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5304,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-25",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 7830,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-26",
+     "event": "YCCA Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1495,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Prescott Bluegrass Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 781,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-18",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 9559,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-19",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 10665,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-04",
+     "event": "Coconino County Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5935,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Coconino County Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6973,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Coconino County Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3676,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Coconino County Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 948,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-02",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4157,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 8697,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Maricopa County Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 7259,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Southern Arizona Home Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3084,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Southern Arizona Home Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 714,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Southern Arizona Home Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 5123,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Litchfield Park Festival of Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4398,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Litchfield Park Festival of Arts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2535,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2428,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Fountain Hills Festival of Fine Arts & Crafts",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2865,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-12",
+     "event": "12/12 Queen Creek Family Market (Queen Creek)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3826,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jason-jeffrey"
   },
   {
    "id": "jerry-ramirez",
@@ -4993,134 +5631,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-alec-luyendyk"
   },
   {
-   "id": "charity-campbell",
-   "name": "Charity Campbell",
-   "aliases": [
-    "Charity",
-    "Charity J"
-   ],
-   "tier": "VARSITY",
-   "formName": "Charity Campbell",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 518
-    },
-    "allIn": {
-     "key": null,
-     "trad": 518
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 11
-   },
-   "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-20",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 23,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Mesa Marketplace A Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1603,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Mesa Marketplace A Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1105,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-12",
-     "event": "Scottsdale Arabian Horse Show w1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-13",
-     "event": "Scottsdale Arabian Horse Show w1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 724,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-19",
-     "event": "Scottsdale Arabian Horse Show W2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 280,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-20",
-     "event": "Scottsdale Arabian Horse Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1465,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Scottsdale Arabian Horse Show W2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 375,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Scottsdale Arabian Horse Show W2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 128,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
-  },
-  {
    "id": "david-roesch",
    "name": "David Roesch",
    "aliases": [],
@@ -5231,485 +5741,6 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-david-roesch"
   },
   {
-   "id": "jason-jeffrey",
-   "name": "Jason Jeffrey",
-   "aliases": [
-    "Jason",
-    "Jason J"
-   ],
-   "tier": "ELITE",
-   "formName": "Jason Jeffrey",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": 4543,
-     "trad": 2991
-    },
-    "allIn": {
-     "key": 4543,
-     "trad": 2991
-    }
-   },
-   "shifts": {
-    "key": 42,
-    "trad": 6
-   },
-   "submitted": [
-    {
-     "date": "2025-12-22",
-     "event": "Chandler Fashion Square",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1008,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2025-12-23",
-     "event": "Chandler Fashion Square",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1083,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4819,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5650,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Maricopa Booth #2 (Ag Building) (820/822) (8x20 Corner)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2570,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Quartzsite RV Show w 1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5257,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Quartzsite RV Show w 1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1135,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-19",
-     "event": "Quartzsite RV Show w 1",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5107,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-20",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3451,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-21",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3857,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-22",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2391,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3756,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Havasu Island Balloon festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6383,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-30",
-     "event": "Lake Havasu Service & Sales Event (Lake Havasu City)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8729,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2888,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8990,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-06",
-     "event": "Maricopa Booth #2 #501/503",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4766,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Maricopa Booth #2 #501/503",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5493,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Maricopa Booth #2 #501/503",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2350,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-14",
-     "event": "Havasu Spring Craft & Vendor Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 6322,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "event": "Havasu Spring Craft & Vendor Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-20",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2503,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-21",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1085,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-22",
-     "event": "NHRA Nationals",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6419,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-23",
-     "event": "NHRA Arizona Nationals (Chandler)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4960,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-17",
-     "event": "Mesa Market Place Swapmeet - April (Mesa)",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1104,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-18",
-     "event": "Mesa Market Place Swapmeet - April (Mesa)",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 7550,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-19",
-     "event": "Mesa Market Place Swapmeet - April (Mesa)",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2968,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-24",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5304,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-25",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 7830,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-26",
-     "event": "YCCA Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1495,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-20",
-     "event": "Prescott Bluegrass Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-17",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 781,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-18",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 9559,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-19",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 10665,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-04",
-     "event": "Coconino County Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5935,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Coconino County Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6973,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Coconino County Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3676,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-07",
-     "event": "Coconino County Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 948,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-02",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4157,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 8697,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Maricopa County Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 7259,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Southern Arizona Home Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3084,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Southern Arizona Home Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 714,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Southern Arizona Home Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 5123,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Litchfield Park Festival of Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4398,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Litchfield Park Festival of Arts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2535,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Fountain Hills Festival of Fine Arts & Crafts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2428,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-15",
-     "event": "Fountain Hills Festival of Fine Arts & Crafts",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2865,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-12",
-     "event": "12/12 Queen Creek Family Market (Queen Creek)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3826,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jason-jeffrey"
-  },
-  {
    "id": "joaquin-bybee",
    "name": "Joaquin Bybee",
    "aliases": [],
@@ -5766,16 +5797,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 585
+     "trad": 604
     },
     "allIn": {
      "key": null,
-     "trad": 585
+     "trad": 604
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 32
+    "trad": 31
    },
    "submitted": [
     {
@@ -6036,15 +6067,6 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 1522,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Anthem's Market In the Park",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
      "counts": true,
      "note": ""
     },
@@ -7286,15 +7308,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-17",
-     "event": "Arrowhead Towne Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 46,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-19",
      "event": "Arrowhead Towne Center",
