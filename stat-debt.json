@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-19T03:05:27.260Z",
- "feedPulledAt": "2026-12-19T03:04:25.519Z",
+ "generatedAt": "2026-12-19T14:58:49.893Z",
+ "feedPulledAt": "2026-12-19T14:58:04.115Z",
  "window": {
-  "from": "2025-12-18",
-  "to": "2026-12-18"
+  "from": "2025-12-19",
+  "to": "2026-12-19"
  },
  "tierLines": {
   "ELITE": {
@@ -1017,6 +1017,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-17&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -1034,15 +1045,6 @@
     "trad": 74
    },
    "submitted": [
-    {
-     "date": "2025-12-18",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 788,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-19",
      "event": "Chandler Fashion Center",
@@ -2073,7 +2075,7 @@
    ],
    "tier": "JV",
    "formName": "Sarah Krick",
-   "missingCount": 4,
+   "missingCount": 5,
    "owed": [
     {
      "date": "2026-12-11",
@@ -2110,12 +2112,21 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
     }
    ],
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 1743
+     "trad": 1609
     },
     "allIn": {
      "key": null,
@@ -2124,7 +2135,7 @@
    },
    "shifts": {
     "key": 0,
-    "trad": 12
+    "trad": 13
    },
    "submitted": [
     {
@@ -2786,6 +2797,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-15&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-18&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -3301,7 +3323,7 @@
    ],
    "tier": "VARSITY",
    "formName": "Charity Campbell",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2026-12-18",
@@ -3311,12 +3333,21 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
     }
    ],
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 475
+     "trad": 439
     },
     "allIn": {
      "key": null,
@@ -3325,7 +3356,7 @@
    },
    "shifts": {
     "key": 0,
-    "trad": 12
+    "trad": 13
    },
    "submitted": [
     {
@@ -4171,16 +4202,16 @@
    "averages": {
     "withMissing": {
      "key": 1894,
-     "trad": 1395
+     "trad": 1241
     },
     "allIn": {
      "key": 1894,
-     "trad": 1439
+     "trad": 1284
     }
    },
    "shifts": {
     "key": 12,
-    "trad": 33
+    "trad": 30
    },
    "submitted": [
     {
@@ -4441,33 +4472,6 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 795,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-11",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2288,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-12",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 970,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-13",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5539,
      "counts": true,
      "note": ""
     },
@@ -5797,16 +5801,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 604
+     "trad": 628
     },
     "allIn": {
      "key": null,
-     "trad": 604
+     "trad": 628
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 31
+    "trad": 28
    },
    "submitted": [
     {
@@ -5915,7 +5919,7 @@
      "shiftLabel": null,
      "cpo": 105,
      "counts": true,
-     "note": "submitted but not on the shift schedule"
+     "note": ""
     },
     {
      "date": "2026-10-04",
@@ -5924,7 +5928,7 @@
      "shiftLabel": null,
      "cpo": 191,
      "counts": true,
-     "note": "submitted but not on the shift schedule"
+     "note": ""
     },
     {
      "date": "2026-10-09",
@@ -5954,15 +5958,6 @@
      "note": ""
     },
     {
-     "date": "2026-10-16",
-     "event": "Mesa Market Place Swapmeet",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
      "date": "2026-10-17",
      "event": "Mesa Market Place Swapmeet A ROW",
      "eventType": "Traditional",
@@ -5972,26 +5967,8 @@
      "note": ""
     },
     {
-     "date": "2026-10-17",
-     "event": "Mesa Market Place Swapmeet",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 185,
-     "counts": true,
-     "note": ""
-    },
-    {
      "date": "2026-10-18",
      "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 941,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Mesa Market Place Swapmeet",
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 941,
@@ -6132,6 +6109,15 @@
      "cpo": 241,
      "counts": false,
      "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-gooch"
@@ -6373,7 +6359,19 @@
    "tier": "COORDINATOR",
    "formName": "Matt Foss",
    "missingCount": 0,
-   "owed": [],
+   "owed": [
+    {
+     "date": "2026-12-18",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
    "averages": {
     "withMissing": {
      "key": 4291,
