@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-19T17:01:11.434Z",
- "feedPulledAt": "2026-12-19T17:00:16.180Z",
+ "generatedAt": "2026-12-19T22:47:47.781Z",
+ "feedPulledAt": "2026-12-19T22:46:45.996Z",
  "window": {
   "from": "2025-12-19",
   "to": "2026-12-19"
@@ -2110,7 +2110,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
     },
     {
@@ -2119,7 +2119,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
     }
    ],
@@ -2694,7 +2694,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 2",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
     },
     {
@@ -2703,7 +2703,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
     }
    ],
@@ -3696,7 +3696,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Jason%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
     }
    ],
@@ -6243,7 +6243,7 @@
    },
    "shifts": {
     "key": 0,
-    "trad": 2
+    "trad": 3
    },
    "submitted": [
     {
@@ -6257,6 +6257,15 @@
     },
     {
      "date": "2026-10-11",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-19",
      "event": "Mesa Market Place Swapmeet",
      "eventType": "Traditional",
      "shiftLabel": null,
