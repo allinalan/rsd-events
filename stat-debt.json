@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-19T23:02:49.026Z",
- "feedPulledAt": "2026-12-19T23:01:46.308Z",
+ "generatedAt": "2026-12-19T23:24:24.437Z",
+ "feedPulledAt": "2026-12-19T23:23:20.687Z",
  "window": {
   "from": "2025-12-19",
   "to": "2026-12-19"
@@ -4688,7 +4688,7 @@
      "shiftLabel": null,
      "cpo": 1563,
      "counts": true,
-     "note": "$1,000 waiting on Vector (counts once VectorConnect shows it)"
+     "note": ""
     },
     {
      "date": "2026-11-15",
