@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-20T02:07:44.817Z",
- "feedPulledAt": "2026-12-20T02:06:41.658Z",
+ "generatedAt": "2026-12-20T02:22:58.148Z",
+ "feedPulledAt": "2026-12-20T02:21:41.722Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -3210,15 +3210,15 @@
    ],
    "averages": {
     "key": 1007,
-    "traditional": 865,
+    "traditional": 872,
     "keyBefore": 923,
-    "traditionalBefore": 783,
+    "traditionalBefore": 791,
     "keyShifts": 10.5,
-    "traditionalShifts": 38,
-    "shiftsForMinimum": 49,
+    "traditionalShifts": 39,
+    "shiftsForMinimum": 50,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 1931
+    "weighted": 1946
    },
    "sales": {
     "last12": 185130,
@@ -3229,13 +3229,22 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 52,
+   "targetShifts": 53,
    "shifts": [
     {
      "date": "2026-12-12",
      "event": "Litchfield Christmas in the Park",
      "type": "Traditional",
      "cpo": 4076,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-09",
+     "event": "Arrowhead",
+     "type": "Traditional",
+     "cpo": 1133,
      "submitted": true,
      "dropped": false,
      "split": false
@@ -4862,7 +4871,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2413
+    "weighted": 2412
    },
    "sales": {
     "last12": 165443,
