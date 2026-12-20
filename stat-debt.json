@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-20T02:23:00.009Z",
- "feedPulledAt": "2026-12-20T02:21:41.722Z",
+ "generatedAt": "2026-12-20T03:11:19.292Z",
+ "feedPulledAt": "2026-12-20T03:10:20.740Z",
  "window": {
   "from": "2025-12-19",
   "to": "2026-12-19"
@@ -4500,43 +4500,21 @@
      "counts": false,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=UTV%20Rally%20at%20Mormon%20Lake&entry.884907221=2026-05-02&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-15",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-15&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-18",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-18&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
     "withMissing": {
      "key": 923,
-     "trad": 791
+     "trad": 832
     },
     "allIn": {
      "key": 923,
-     "trad": 791
+     "trad": 832
     }
    },
    "shifts": {
     "key": 11.5,
-    "trad": 43
+    "trad": 45
    },
    "submitted": [
     {
@@ -5069,6 +5047,33 @@
      "cpo": 139,
      "counts": false,
      "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1405,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1435,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 600,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-cameron-couts"
