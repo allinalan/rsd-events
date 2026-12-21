@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-21T18:20:28.837Z",
- "feedPulledAt": "2026-12-21T18:19:12.666Z",
+ "generatedAt": "2026-12-21T20:28:09.586Z",
+ "feedPulledAt": "2026-12-21T20:26:54.353Z",
  "window": {
   "from": "2025-12-21",
   "to": "2026-12-21"
@@ -6340,41 +6340,7 @@
    "tier": "COORDINATOR",
    "formName": "Matt Foss",
    "missingCount": 0,
-   "owed": [
-    {
-     "date": "2026-12-18",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-19&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-20",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-20&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
+   "owed": [],
    "averages": {
     "withMissing": {
      "key": 4291,
