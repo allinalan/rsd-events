@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-20T03:11:19.292Z",
- "feedPulledAt": "2026-12-20T03:10:20.740Z",
+ "generatedAt": "2026-12-21T00:06:22.148Z",
+ "feedPulledAt": "2026-12-21T00:05:31.550Z",
  "window": {
-  "from": "2025-12-19",
-  "to": "2026-12-19"
+  "from": "2025-12-20",
+  "to": "2026-12-20"
  },
  "tierLines": {
   "ELITE": {
@@ -1028,32 +1028,34 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-19&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
     "withMissing": {
      "key": 1692,
-     "trad": 926
+     "trad": 911
     },
     "allIn": {
      "key": 1692,
-     "trad": 1008
+     "trad": 992
     }
    },
    "shifts": {
     "key": 13.5,
-    "trad": 74
+    "trad": 73
    },
    "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2044,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
     {
      "date": "2025-12-20",
      "event": "Chandler Fashion Center",
@@ -1841,6 +1843,197 @@
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
   },
   {
+   "id": "sarah-krick",
+   "name": "Sarah Krick",
+   "aliases": [
+    "Sarah"
+   ],
+   "tier": "JV",
+   "formName": "Sarah Krick",
+   "missingCount": 6,
+   "owed": [
+    {
+     "date": "2026-12-11",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-11&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-13&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-20&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 1109
+    },
+    "allIn": {
+     "key": null,
+     "trad": 1997
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 13.5
+   },
+   "submitted": [
+    {
+     "date": "2025-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1378,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2025-12-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1525,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Arrowhead Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1574,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-23",
+     "event": "Arrowhead Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4618,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-24",
+     "event": "Chandler Fashion Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 752,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2025-12-28",
+     "event": "Mesa Marketplace B row",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3281,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-08",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 406,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 768,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 910,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
+  },
+  {
    "id": "jeremy-katen",
    "name": "Jeremy Katen",
    "aliases": [
@@ -2066,197 +2259,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jeremy-katen"
-  },
-  {
-   "id": "sarah-krick",
-   "name": "Sarah Krick",
-   "aliases": [
-    "Sarah"
-   ],
-   "tier": "JV",
-   "formName": "Sarah Krick",
-   "missingCount": 5,
-   "owed": [
-    {
-     "date": "2026-12-11",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-11&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-12",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-13&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-18",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 1609
-    },
-    "allIn": {
-     "key": null,
-     "trad": 2615
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 13
-   },
-   "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5940,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2025-12-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1378,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1525,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2025-12-22",
-     "event": "Arrowhead Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1574,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-23",
-     "event": "Arrowhead Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4618,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-24",
-     "event": "Chandler Fashion Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 752,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2025-12-28",
-     "event": "Mesa Marketplace B row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3281,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-08",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 406,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 768,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 910,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
   },
   {
    "id": "adam-conroy",
@@ -2698,23 +2700,23 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
     },
     {
-     "date": "2026-12-19",
-     "event": "Mesa Market Place Swapmeet B ROW",
+     "date": "2026-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
      "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
+     "shiftLabel": "Shift 2",
      "counts": true,
      "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional"
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Charity%20Campbell&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-20&entry.321892841=Traditional"
     }
    ],
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 439
+     "trad": 517
     },
     "allIn": {
      "key": null,
-     "trad": 518
+     "trad": 611
     }
    },
    "shifts": {
@@ -2722,15 +2724,6 @@
     "trad": 13
    },
    "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2025-12-20",
      "event": "Mesa Market Place Swapmeet B ROW",
@@ -2820,236 +2813,18 @@
      "cpo": 128,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1020,
+     "counts": true,
+     "note": ""
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
-  },
-  {
-   "id": "craig-coker",
-   "name": "Craig Coker",
-   "aliases": [
-    "Craig"
-   ],
-   "tier": "JV",
-   "formName": "Craig Coker",
-   "missingCount": 1,
-   "owed": [
-    {
-     "date": "2026-12-06",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Craig%20Coker&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-06&entry.321892841=Traditional"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 439
-    },
-    "allIn": {
-     "key": null,
-     "trad": 460
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 22
-   },
-   "submitted": [
-    {
-     "date": "2026-01-09",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 45,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-16",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 197,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-18",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2335,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1980,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Mesa Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 115,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 95,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 975,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1455,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 440,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 629,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 595,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-22",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-04",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-05",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 278,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
   },
   {
    "id": "jason-jeffrey",
@@ -3060,7 +2835,7 @@
    ],
    "tier": "ELITE",
    "formName": "Jason Jeffrey",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2026-12-18",
@@ -3070,12 +2845,21 @@
      "counts": true,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Jason%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Jason%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-20&entry.321892841=Traditional"
     }
    ],
    "averages": {
     "withMissing": {
      "key": 4543,
-     "trad": 2563
+     "trad": 2243
     },
     "allIn": {
      "key": 4543,
@@ -3084,7 +2868,7 @@
    },
    "shifts": {
     "key": 42,
-    "trad": 7
+    "trad": 8
    },
    "submitted": [
     {
@@ -3539,6 +3323,233 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jason-jeffrey"
+  },
+  {
+   "id": "craig-coker",
+   "name": "Craig Coker",
+   "aliases": [
+    "Craig"
+   ],
+   "tier": "JV",
+   "formName": "Craig Coker",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-06",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Craig%20Coker&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-06&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 439
+    },
+    "allIn": {
+     "key": null,
+     "trad": 460
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 22
+   },
+   "submitted": [
+    {
+     "date": "2026-01-09",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 45,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-16",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 197,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-18",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2335,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1980,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Mesa Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 115,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 95,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 975,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1455,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 440,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 629,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 595,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 278,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-craig-coker"
   },
   {
    "id": "alan-hernandez",
@@ -6366,6 +6377,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matt%20Foss&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-19&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7285,6 +7307,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-16&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-19&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -7302,15 +7335,6 @@
     "trad": 45
    },
    "submitted": [
-    {
-     "date": "2025-12-19",
-     "event": "Arrowhead Towne Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 805,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-26",
      "event": "Mesa Marketplace A Row",
