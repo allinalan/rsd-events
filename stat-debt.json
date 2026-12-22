@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-21T20:43:11.207Z",
- "feedPulledAt": "2026-12-21T20:41:54.540Z",
+ "generatedAt": "2026-12-22T00:29:24.104Z",
+ "feedPulledAt": "2026-12-22T00:27:50.314Z",
  "window": {
   "from": "2025-12-21",
   "to": "2026-12-21"
@@ -1212,1046 +1212,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jeremy-katen"
-  },
-  {
-   "id": "johnathan-parker",
-   "name": "Johnathan Parker",
-   "aliases": [
-    "J. Parker",
-    "J Parker",
-    "JParker",
-    "J.Parker",
-    "JP",
-    "Jonathan Parker",
-    "Johnathon Parker"
-   ],
-   "tier": "VARSITY",
-   "formName": "Johnathan Parker",
-   "missingCount": 4,
-   "owed": [
-    {
-     "date": "2026-11-26",
-     "event": "Arizona International Auto Show",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Arizona%20International%20Auto%20Show&entry.884907221=2026-11-26&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-27",
-     "event": "Arizona International Auto Show",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Arizona%20International%20Auto%20Show&entry.884907221=2026-11-27&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Arizona International Auto Show",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Arizona%20International%20Auto%20Show&entry.884907221=2026-11-28&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Arizona International Auto Show",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Arizona%20International%20Auto%20Show&entry.884907221=2026-11-29&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-02-04",
-     "event": "Tyson Wells Arts and Craft Fair WK2",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": false,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-04&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-02-05",
-     "event": "Tyson Wells Arts and Craft Fair WK2",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": false,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-05&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-02-06",
-     "event": "Tyson Wells Arts and Craft Fair WK2",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": false,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-06&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-02-07",
-     "event": "Tyson Wells Arts and Craft Fair WK2",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": false,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-07&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-02-08",
-     "event": "Tyson Wells Arts and Craft Fair WK2",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": false,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-08&entry.321892841=Traditional"
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-30",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-30&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-10",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-10&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-11",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-11&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-12",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-12&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-13&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-14",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-14&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-17",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-17&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-18",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-19&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-12-20",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-20&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": 1692,
-     "trad": 930
-    },
-    "allIn": {
-     "key": 1692,
-     "trad": 984
-    }
-   },
-   "shifts": {
-    "key": 13.5,
-    "trad": 72
-   },
-   "submitted": [
-    {
-     "date": "2025-12-21",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3373,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-22",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4324,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2025-12-26",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 441,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2025-12-27",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 714,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2025-12-28",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 194,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-01-02",
-     "event": "Tyson Wells Rock & Gem Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-01-03",
-     "event": "Tyson Wells Rock & Gem Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 601,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-01-04",
-     "event": "Tyson Wells Rock & Gem Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-01-17",
-     "event": "Winter Care free Fine art & wine festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-22",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2601,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-23",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 225,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1144,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Quartzsite RV Show W 2",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1165,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-30",
-     "event": "Waterfront Fine art & wine festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 390,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Waterfront Fine art & wine festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 4327,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Waterfront Fine art & wine festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1728,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-13",
-     "event": "Mesa Marketplace Feb",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1234,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-14",
-     "event": "Mesa Marketplace Feb",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 277,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-15",
-     "event": "Mesa Marketplace Feb",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 638,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 597,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 426,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-02-27",
-     "event": "Lost Dutchman Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 870,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-28",
-     "event": "Lost Dutchman Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2000,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-01",
-     "event": "Lost Dutchman Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1636,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-05",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1810,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-03-06",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1450,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-03-07",
-     "event": "Litchfield Park Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6192,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "Litchfield Park Art & Wine Festival",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 48,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-13",
-     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 72,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-14",
-     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2672,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-15",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1142,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-03-16",
-     "event": "Cactus League Spring Training - Goodyear",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 830,
-     "counts": true,
-     "note": "submitted but not on the shift schedule"
-    },
-    {
-     "date": "2026-03-17",
-     "event": "Mecum Auto Auction",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-18",
-     "event": "Mecum Auto Auction",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 48,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-19",
-     "event": "Mecum Auto Auction",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 377,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-20",
-     "event": "Mecum Auto Auction",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3010,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-21",
-     "event": "Mecum Auto Auction",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 881,
-     "counts": true,
-     "note": "the stat form had it dated 2026-03-22"
-    },
-    {
-     "date": "2026-03-26",
-     "event": "Cave Creek Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 137,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-27",
-     "event": "Cave Creek Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5869,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-28",
-     "event": "Cave Creek Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1182,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-29",
-     "event": "Cave Creek Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 346,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-03",
-     "event": "Maricopa County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 172,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-04",
-     "event": "Maricopa County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-05",
-     "event": "Maricopa County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3311,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-16",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 270,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-17",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2681,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-18",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1051,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-19",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 6034,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-24",
-     "event": "Guns and Roses - PBR and Vendor Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-25",
-     "event": "Guns and Roses - PBR and Vendor Marketplace",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1008,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-07",
-     "event": "NRCHA Kimes Ranch Derby",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-08",
-     "event": "Mohave County Home & Garden Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-09",
-     "event": "Mohave County Home & Garden Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-10",
-     "event": "Mohave County Home & Garden Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-28",
-     "event": "Kimes Ranch Western Derby Wk1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-29",
-     "event": "Kimes Ranch Western Derby Wk1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-30",
-     "event": "Kimes Ranch Western Derby Wk1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-05-31",
-     "event": "Kimes Ranch Western Derby Wk1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-05",
-     "event": "NRCHA Kimes Ranch Derby",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 185,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-06",
-     "event": "NRCHA Kimes Ranch Derby",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 358,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-08",
-     "event": "NRCHA Kimes Ranch Derby",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-02",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-03",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3014,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2689,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-17",
-     "event": "Maricopa County Summer Home & Landscape Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 810,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-07-23",
-     "event": "Arizona Cattle Grower's Summer Convention",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-24",
-     "event": "Arizona Cattle Grower's Summer Convention",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-17",
-     "event": "Mohave County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 513,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-18",
-     "event": "Mohave County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 978,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-19",
-     "event": "Mohave County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1429,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-20",
-     "event": "Mohave County Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 880,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-10",
-     "event": "Patagonia Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1742,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-11",
-     "event": "Patagonia Fall Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 953,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Tucson Meet Yourself",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 483,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Tucson Meet Yourself",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 978,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Tucson Meet Yourself",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 811,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-30",
-     "event": "Bullhead City Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-31",
-     "event": "Bullhead City Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-01",
-     "event": "Bullhead City Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "Page-Lake Powell Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 662,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "Page-Lake Powell Balloon Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1291,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1976,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2100,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-15",
-     "event": "Hondo Rodeo Fest",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 139,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-20",
-     "event": "Gilbert Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-21",
-     "event": "Gilbert Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 116,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-22",
-     "event": "Gilbert Days Rodeo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 116,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
   },
   {
    "id": "adam-conroy",
@@ -5759,6 +4719,1010 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-joaquin-bybee"
+  },
+  {
+   "id": "johnathan-parker",
+   "name": "Johnathan Parker",
+   "aliases": [
+    "J. Parker",
+    "J Parker",
+    "JParker",
+    "J.Parker",
+    "JP",
+    "Jonathan Parker",
+    "Johnathon Parker"
+   ],
+   "tier": "VARSITY",
+   "formName": "Johnathan Parker",
+   "missingCount": 0,
+   "owed": [
+    {
+     "date": "2026-02-04",
+     "event": "Tyson Wells Arts and Craft Fair WK2",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": false,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-04&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-02-05",
+     "event": "Tyson Wells Arts and Craft Fair WK2",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": false,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-05&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-02-06",
+     "event": "Tyson Wells Arts and Craft Fair WK2",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": false,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-06&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-02-07",
+     "event": "Tyson Wells Arts and Craft Fair WK2",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": false,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-07&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-02-08",
+     "event": "Tyson Wells Arts and Craft Fair WK2",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": false,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-08&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-11-30",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-30&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-10",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-10&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-11&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-12&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-13&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-14&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-17&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-18&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-19&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-20&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 1692,
+     "trad": 984
+    },
+    "allIn": {
+     "key": 1692,
+     "trad": 984
+    }
+   },
+   "shifts": {
+    "key": 13.5,
+    "trad": 68
+   },
+   "submitted": [
+    {
+     "date": "2025-12-21",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3373,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-22",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 4324,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2025-12-26",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 441,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2025-12-27",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 714,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2025-12-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 194,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-01-02",
+     "event": "Tyson Wells Rock & Gem Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-01-03",
+     "event": "Tyson Wells Rock & Gem Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 601,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-01-04",
+     "event": "Tyson Wells Rock & Gem Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-01-17",
+     "event": "Winter Care free Fine art & wine festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-22",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2601,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-23",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 225,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1144,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Quartzsite RV Show W 2",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1165,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-30",
+     "event": "Waterfront Fine art & wine festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 390,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Waterfront Fine art & wine festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 4327,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Waterfront Fine art & wine festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1728,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-13",
+     "event": "Mesa Marketplace Feb",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1234,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-14",
+     "event": "Mesa Marketplace Feb",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 277,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-15",
+     "event": "Mesa Marketplace Feb",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 638,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 597,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 426,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-02-27",
+     "event": "Lost Dutchman Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 870,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-28",
+     "event": "Lost Dutchman Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2000,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-01",
+     "event": "Lost Dutchman Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1636,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-05",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1810,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-03-06",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1450,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-03-07",
+     "event": "Litchfield Park Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6192,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "Litchfield Park Art & Wine Festival",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 48,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-13",
+     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 72,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-14",
+     "event": "Goodguys Fitech Fuel Injection Spring Nationals",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2672,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-15",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1142,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-03-16",
+     "event": "Cactus League Spring Training - Goodyear",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 830,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-03-17",
+     "event": "Mecum Auto Auction",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-18",
+     "event": "Mecum Auto Auction",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 48,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-19",
+     "event": "Mecum Auto Auction",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 377,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-20",
+     "event": "Mecum Auto Auction",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3010,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-21",
+     "event": "Mecum Auto Auction",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 881,
+     "counts": true,
+     "note": "the stat form had it dated 2026-03-22"
+    },
+    {
+     "date": "2026-03-26",
+     "event": "Cave Creek Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 137,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-27",
+     "event": "Cave Creek Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5869,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-28",
+     "event": "Cave Creek Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1182,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-29",
+     "event": "Cave Creek Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 346,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-03",
+     "event": "Maricopa County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 172,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-04",
+     "event": "Maricopa County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-05",
+     "event": "Maricopa County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3311,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-16",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 270,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2681,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1051,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 6034,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-24",
+     "event": "Guns and Roses - PBR and Vendor Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-25",
+     "event": "Guns and Roses - PBR and Vendor Marketplace",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1008,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-07",
+     "event": "NRCHA Kimes Ranch Derby",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-08",
+     "event": "Mohave County Home & Garden Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-09",
+     "event": "Mohave County Home & Garden Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-10",
+     "event": "Mohave County Home & Garden Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-28",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-29",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-30",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-05-31",
+     "event": "Kimes Ranch Western Derby Wk1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-05",
+     "event": "NRCHA Kimes Ranch Derby",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 185,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-06",
+     "event": "NRCHA Kimes Ranch Derby",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 358,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-08",
+     "event": "NRCHA Kimes Ranch Derby",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-02",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-03",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3014,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2689,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-17",
+     "event": "Maricopa County Summer Home & Landscape Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 810,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-07-23",
+     "event": "Arizona Cattle Grower's Summer Convention",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-24",
+     "event": "Arizona Cattle Grower's Summer Convention",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-17",
+     "event": "Mohave County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 513,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-18",
+     "event": "Mohave County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 978,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-19",
+     "event": "Mohave County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1429,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-20",
+     "event": "Mohave County Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 880,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Patagonia Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1742,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Patagonia Fall Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 953,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Tucson Meet Yourself",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 483,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Tucson Meet Yourself",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 978,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Tucson Meet Yourself",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 811,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-30",
+     "event": "Bullhead City Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-31",
+     "event": "Bullhead City Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-01",
+     "event": "Bullhead City Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "Page-Lake Powell Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 662,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "Page-Lake Powell Balloon Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1291,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1976,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2100,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-15",
+     "event": "Hondo Rodeo Fest",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 139,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-20",
+     "event": "Gilbert Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Gilbert Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 116,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-22",
+     "event": "Gilbert Days Rodeo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 116,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
   },
   {
    "id": "kendall-gooch",

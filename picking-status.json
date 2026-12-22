@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-21T20:43:09.359Z",
- "feedPulledAt": "2026-12-21T20:41:54.540Z",
+ "generatedAt": "2026-12-22T00:29:22.205Z",
+ "feedPulledAt": "2026-12-22T00:27:50.314Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-21. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-22. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2750
+   "teamAverage": 2765
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -175,7 +175,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4786,
+     "value": 4788,
      "rank": 1,
      "points": 0.4
     },
@@ -198,7 +198,7 @@
     "shiftsForMinimum": 46,
     "dropsKey": 4,
     "dropsTraditional": 0,
-    "weighted": 4786
+    "weighted": 4788
    },
    "sales": {
     "last12": 570788,
@@ -691,7 +691,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4332,
+     "value": 4335,
      "rank": 2,
      "points": 0.8
     },
@@ -714,7 +714,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4332
+    "weighted": 4335
    },
    "sales": {
     "last12": 434925,
@@ -955,7 +955,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3860,
+     "value": 3861,
      "rank": 3,
      "points": 1.2
     },
@@ -978,7 +978,7 @@
     "shiftsForMinimum": 36,
     "dropsKey": 3,
     "dropsTraditional": 0,
-    "weighted": 3860
+    "weighted": 3861
    },
    "sales": {
     "last12": 360074,
@@ -1373,7 +1373,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3140,
+     "value": 3142,
      "rank": 1,
      "points": 0.4
     },
@@ -1396,7 +1396,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3140
+    "weighted": 3142
    },
    "sales": {
     "last12": 557625,
@@ -1675,7 +1675,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 2901,
+     "value": 2903,
      "rank": 2,
      "points": 0.8
     },
@@ -1698,7 +1698,7 @@
     "shiftsForMinimum": 38,
     "dropsKey": 1,
     "dropsTraditional": 3,
-    "weighted": 2901
+    "weighted": 2903
    },
    "sales": {
     "last12": 133297,
@@ -2140,15 +2140,15 @@
    ],
    "averages": {
     "key": 1828,
-    "traditional": 1030,
+    "traditional": 1079,
     "keyBefore": 1692,
-    "traditionalBefore": 930,
+    "traditionalBefore": 984,
     "keyShifts": 12.5,
-    "traditionalShifts": 65,
-    "shiftsForMinimum": 78,
+    "traditionalShifts": 62,
+    "shiftsForMinimum": 75,
     "dropsKey": 1,
-    "dropsTraditional": 7,
-    "weighted": 2391
+    "dropsTraditional": 6,
+    "weighted": 2482
    },
    "sales": {
     "last12": 308135,
@@ -2159,44 +2159,8 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 84,
+   "targetShifts": 80,
    "shifts": [
-    {
-     "date": "2026-11-29",
-     "event": "Arizona International Auto Show",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-28",
-     "event": "Arizona International Auto Show",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-27",
-     "event": "Arizona International Auto Show",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2026-11-26",
-     "event": "Arizona International Auto Show",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
-     "dropped": false,
-     "split": false
-    },
     {
      "date": "2026-11-22",
      "event": "Gilbert Days Rodeo",
@@ -2509,7 +2473,7 @@
      "type": "Traditional",
      "cpo": 0,
      "submitted": true,
-     "dropped": true,
+     "dropped": false,
      "split": false
     },
     {
@@ -2988,7 +2952,7 @@
     "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1288
+    "weighted": 1290
    },
    "sales": {
     "last12": 205222,
@@ -3335,7 +3299,7 @@
     "shiftsForMinimum": 53,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 2022
+    "weighted": 2023
    },
    "sales": {
     "last12": 185130,
@@ -3926,7 +3890,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1306
+    "weighted": 1308
    },
    "sales": {
     "last12": 146401,
@@ -4226,7 +4190,7 @@
     "shiftsForMinimum": 38,
     "dropsKey": 1,
     "dropsTraditional": 3,
-    "weighted": 2354
+    "weighted": 2356
    },
    "sales": {
     "last12": 107364,
@@ -4670,7 +4634,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2403
+    "weighted": 2412
    },
    "sales": {
     "last12": 165443,
@@ -4763,7 +4727,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3586
+    "weighted": 3598
    },
    "sales": {
     "last12": 242740,
@@ -4840,7 +4804,7 @@
     "shiftsForMinimum": 42,
     "dropsKey": 0,
     "dropsTraditional": 4,
-    "weighted": 2132
+    "weighted": 2134
    },
    "sales": {
     "last12": 107862,
@@ -5320,7 +5284,7 @@
     "shiftsForMinimum": 15,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2651
+    "weighted": 2655
    },
    "sales": {
     "last12": 198606,
@@ -5530,7 +5494,7 @@
     "shiftsForMinimum": 26,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1806
+    "weighted": 1808
    },
    "sales": {
     "last12": 68100,
@@ -5848,7 +5812,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1477
+    "weighted": 1480
    },
    "sales": {
     "last12": 10544,
@@ -6113,7 +6077,7 @@
     "shiftsForMinimum": 11,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1954
+    "weighted": 1959
    },
    "sales": {
     "last12": 100254,
@@ -6287,7 +6251,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1458
+    "weighted": 1465
    },
    "sales": {
     "last12": null,
