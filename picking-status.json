@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2026-12-22T03:02:34.880Z",
- "feedPulledAt": "2026-12-22T03:01:37.964Z",
+ "generatedAt": "2026-12-22T18:37:02.604Z",
+ "feedPulledAt": "2026-12-22T18:36:03.199Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-21",
-  "to": "2026-12-21"
+  "from": "2025-12-22",
+  "to": "2026-12-22"
  },
  "target": {
   "from": "2026-01-13",
@@ -175,7 +175,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4788,
+     "value": 4806,
      "rank": 1,
      "points": 0.4
     },
@@ -189,16 +189,16 @@
     }
    ],
    "averages": {
-    "key": 4929,
-    "traditional": 2243,
-    "keyBefore": 4543,
-    "traditionalBefore": 2243,
-    "keyShifts": 38,
+    "key": 4844,
+    "traditional": 2455,
+    "keyBefore": 4484,
+    "traditionalBefore": 2455,
+    "keyShifts": 40,
     "traditionalShifts": 8,
-    "shiftsForMinimum": 46,
+    "shiftsForMinimum": 48,
     "dropsKey": 4,
     "dropsTraditional": 0,
-    "weighted": 4788
+    "weighted": 4806
    },
    "sales": {
     "last12": 570788,
@@ -209,14 +209,23 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 47,
+   "targetShifts": 49,
    "shifts": [
     {
      "date": "2026-12-20",
      "event": "Mesa Market Place Swapmeet B ROW",
      "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 916,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-19",
+     "event": "12/19 Queen Creek Family Market (Queen Creek)",
+     "type": "Key",
+     "cpo": 2379,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -224,8 +233,8 @@
      "date": "2026-12-18",
      "event": "Mesa Market Place Swapmeet B ROW",
      "type": "Traditional",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 776,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -234,6 +243,15 @@
      "event": "12/12 Queen Creek Family Market (Queen Creek)",
      "type": "Key",
      "cpo": 3826,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
+    {
+     "date": "2026-12-12",
+     "event": "12/12 Queen Creek Family Market (Queen Creek)",
+     "type": "Key",
+     "cpo": 4086,
      "submitted": true,
      "dropped": false,
      "split": false
@@ -1675,7 +1693,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 2903,
+     "value": 2806,
      "rank": 2,
      "points": 0.8
     },
@@ -1690,15 +1708,15 @@
    ],
    "averages": {
     "key": 2041,
-    "traditional": 1366,
+    "traditional": 1303,
     "keyBefore": 1894,
-    "traditionalBefore": 1230,
+    "traditionalBefore": 1213,
     "keyShifts": 11,
     "traditionalShifts": 27,
     "shiftsForMinimum": 38,
     "dropsKey": 1,
-    "dropsTraditional": 3,
-    "weighted": 2903
+    "dropsTraditional": 2,
+    "weighted": 2806
    },
    "sales": {
     "last12": 133297,
@@ -1969,7 +1987,7 @@
      "type": "Traditional",
      "cpo": 0,
      "submitted": true,
-     "dropped": true,
+     "dropped": false,
      "split": false
     },
     {
@@ -2079,15 +2097,6 @@
      "submitted": true,
      "dropped": false,
      "split": false
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Cielo Vista Mall",
-     "type": "Traditional",
-     "cpo": 1723,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -2140,15 +2149,15 @@
    ],
    "averages": {
     "key": 1828,
-    "traditional": 1079,
+    "traditional": 1042,
     "keyBefore": 1692,
-    "traditionalBefore": 984,
+    "traditionalBefore": 949,
     "keyShifts": 12.5,
-    "traditionalShifts": 62,
-    "shiftsForMinimum": 75,
+    "traditionalShifts": 61,
+    "shiftsForMinimum": 74,
     "dropsKey": 1,
     "dropsTraditional": 6,
-    "weighted": 2482
+    "weighted": 2410
    },
    "sales": {
     "last12": 308135,
@@ -2886,15 +2895,6 @@
      "event": "Chandler Fashion Center",
      "type": "Traditional",
      "cpo": 4324,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Chandler Fashion Center",
-     "type": "Traditional",
-     "cpo": 3373,
      "submitted": true,
      "dropped": false,
      "split": false
@@ -4727,7 +4727,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3598
+    "weighted": 3599
    },
    "sales": {
     "last12": 242740,
@@ -5276,15 +5276,15 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 1088,
+    "traditional": 1050,
     "keyBefore": null,
-    "traditionalBefore": 1046,
+    "traditionalBefore": 1006,
     "keyShifts": 0,
-    "traditionalShifts": 12.5,
-    "shiftsForMinimum": 15,
+    "traditionalShifts": 11.5,
+    "shiftsForMinimum": 14,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2655
+    "weighted": 2594
    },
    "sales": {
     "last12": 198606,
@@ -5431,15 +5431,6 @@
      "submitted": true,
      "dropped": false,
      "split": true
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "type": "Traditional",
-     "cpo": 1525,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -6069,15 +6060,15 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 664,
+    "traditional": 730,
     "keyBefore": null,
-    "traditionalBefore": 608,
+    "traditionalBefore": 664,
     "keyShifts": 0,
-    "traditionalShifts": 11,
-    "shiftsForMinimum": 11,
+    "traditionalShifts": 10,
+    "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1959
+    "weighted": 2089
    },
    "sales": {
     "last12": 100254,
@@ -6168,7 +6159,7 @@
      "type": "Traditional",
      "cpo": 0,
      "submitted": true,
-     "dropped": false,
+     "dropped": true,
      "split": false
     },
     {
@@ -6187,15 +6178,6 @@
      "cpo": 1603,
      "submitted": true,
      "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-21",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "type": "Traditional",
-     "cpo": 0,
-     "submitted": true,
-     "dropped": true,
      "split": false
     }
    ]
