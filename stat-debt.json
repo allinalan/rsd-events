@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-23T03:17:58.711Z",
+ "generatedAt": "2026-12-23T14:51:57.971Z",
  "feedPulledAt": "2026-12-23T03:16:55.764Z",
  "window": {
-  "from": "2025-12-22",
-  "to": "2026-12-22"
+  "from": "2025-12-23",
+  "to": "2026-12-23"
  },
  "tierLines": {
   "ELITE": {
@@ -872,27 +872,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 1006
+     "trad": 913
     },
     "allIn": {
      "key": null,
-     "trad": 2013
+     "trad": 1909
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 12
+    "trad": 11.5
    },
    "submitted": [
-    {
-     "date": "2025-12-22",
-     "event": "Arrowhead Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1574,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
-    },
     {
      "date": "2025-12-23",
      "event": "Arrowhead Mall",
@@ -2821,6 +2812,17 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-21&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-22",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-22&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
@@ -3664,15 +3666,6 @@
    },
    "submitted": [
     {
-     "date": "2025-12-22",
-     "event": "Chandler Fashion Square",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1008,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
      "date": "2025-12-23",
      "event": "Chandler Fashion Square",
      "eventType": "Key",
@@ -4167,27 +4160,18 @@
    "averages": {
     "withMissing": {
      "key": 1894,
-     "trad": 1213
+     "trad": 1217
     },
     "allIn": {
      "key": 1894,
-     "trad": 1213
+     "trad": 1217
     }
    },
    "shifts": {
     "key": 12,
-    "trad": 29
+    "trad": 28
    },
    "submitted": [
-    {
-     "date": "2025-12-22",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1102,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
     {
      "date": "2026-01-30",
      "event": "Quilt, Craft & Sewing Festival- phx",
@@ -4960,32 +4944,34 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-21&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats"
+    },
+    {
+     "date": "2026-12-22",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-22&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats"
     }
    ],
    "averages": {
     "withMissing": {
      "key": 1692,
-     "trad": 949
+     "trad": 897
     },
     "allIn": {
      "key": 1692,
-     "trad": 949
+     "trad": 897
     }
    },
    "shifts": {
     "key": 13.5,
-    "trad": 67
+    "trad": 66
    },
    "submitted": [
-    {
-     "date": "2025-12-22",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 4324,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
     {
      "date": "2025-12-26",
      "event": "Chandler Fashion Center",
