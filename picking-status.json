@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-23T16:15:27.895Z",
- "feedPulledAt": "2026-12-23T16:14:25.076Z",
+ "generatedAt": "2026-12-23T16:30:20.579Z",
+ "feedPulledAt": "2026-12-23T16:29:25.486Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2741
+   "teamAverage": 2740
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -973,7 +973,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3859,
+     "value": 3858,
      "rank": 3,
      "points": 1.2
     },
@@ -996,7 +996,7 @@
     "shiftsForMinimum": 36,
     "dropsKey": 3,
     "dropsTraditional": 0,
-    "weighted": 3859
+    "weighted": 3858
    },
    "sales": {
     "last12": 360074,
@@ -3300,12 +3300,12 @@
    ],
    "averages": {
     "key": 1007,
-    "traditional": 922,
+    "traditional": 921,
     "keyBefore": 923,
     "traditionalBefore": 842,
     "keyShifts": 10.5,
-    "traditionalShifts": 42,
-    "shiftsForMinimum": 54,
+    "traditionalShifts": 43,
+    "shiftsForMinimum": 55,
     "dropsKey": 1,
     "dropsTraditional": 4,
     "weighted": 2039
@@ -3319,8 +3319,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 57,
+   "targetShifts": 58,
    "shifts": [
+    {
+     "date": "2026-12-22",
+     "event": "Arrowhead",
+     "type": "Traditional",
+     "cpo": 869,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-21",
      "event": "Arrowhead",
@@ -4652,7 +4661,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2398
+    "weighted": 2397
    },
    "sales": {
     "last12": 165443,
@@ -4745,7 +4754,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3579
+    "weighted": 3578
    },
    "sales": {
     "last12": 242740,
@@ -6077,7 +6086,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2082
+    "weighted": 2081
    },
    "sales": {
     "last12": 100254,
@@ -6242,7 +6251,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1454
+    "weighted": 1453
    },
    "sales": {
     "last12": null,
