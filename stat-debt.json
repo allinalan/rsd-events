@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-23T14:51:57.971Z",
- "feedPulledAt": "2026-12-23T03:16:55.764Z",
+ "generatedAt": "2026-12-23T16:04:43.701Z",
+ "feedPulledAt": "2026-12-23T16:00:04.434Z",
  "window": {
   "from": "2025-12-23",
   "to": "2026-12-23"
@@ -1458,6 +1458,586 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-adam-conroy"
+  },
+  {
+   "id": "jerry-ramirez",
+   "name": "Jerry Ramirez",
+   "aliases": [
+    "Jerry",
+    "Gerardo Ramirez",
+    "Gerardo"
+   ],
+   "tier": "VARSITY",
+   "formName": "Gerardo Ramirez",
+   "missingCount": 3,
+   "owed": [
+    {
+     "date": "2026-09-11",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Las%20Cruces%20Home%20Expo&entry.884907221=2026-09-11&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-09-12",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Las%20Cruces%20Home%20Expo&entry.884907221=2026-09-12&entry.321892841=Traditional"
+    },
+    {
+     "date": "2026-09-13",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Gerardo%20Ramirez&entry.984069513=Las%20Cruces%20Home%20Expo&entry.884907221=2026-09-13&entry.321892841=Traditional"
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": 1894,
+     "trad": 1099
+    },
+    "allIn": {
+     "key": 1894,
+     "trad": 1217
+    }
+   },
+   "shifts": {
+    "key": 12,
+    "trad": 31
+   },
+   "submitted": [
+    {
+     "date": "2026-01-30",
+     "event": "Quilt, Craft & Sewing Festival- phx",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 641,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-31",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2049,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-01",
+     "event": "Lake havasu Winter Fest (#5)",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3062,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-20",
+     "event": "Tucson Rodeo W 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2477,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-21",
+     "event": "Tucson Rodeo W 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2477,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-02-22",
+     "event": "Tucson Rodeo W 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-06",
+     "event": "El Paso Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 544,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-07",
+     "event": "El Paso Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 6325,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-03-08",
+     "event": "El Paso Home & Garden Show",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 3279,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-17",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-18",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2366,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-04-19",
+     "event": "Pima County Fair - WK 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-19",
+     "event": "Cherry Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 740,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Cherry Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2984,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-21",
+     "event": "Cherry Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2090,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-29",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 1",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-06-30",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-01",
+     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-04",
+     "event": "Heber Overgaard July 4th Event",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-07-05",
+     "event": "Heber Overgaard July 4th Event",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-09",
+     "event": "Art and Wine in the Cool Pines",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 688,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-21",
+     "event": "Great American Duck Race",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-08-23",
+     "event": "Great American Duck Race",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 787,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-05",
+     "event": "Las Cruces Harvest Wine Fest",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2404,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-06",
+     "event": "Las Cruces Harvest Wine Fest",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2289,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-09-07",
+     "event": "Las Cruces Harvest Wine Fest",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 795,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-03",
+     "event": "FallFest In the Park",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 481,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-04",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-05",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 159,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-06",
+     "event": "Eastern New Mexico State fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-07",
+     "event": "Eastern New Mexico State fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-08",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 204,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-09",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1756,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-10",
+     "event": "Eastern New Mexico State fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 306,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-12",
+     "event": "Eastern New Mexico State Fair",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "first-ever event, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-10-16",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2288,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-17",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 970,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-10-18",
+     "event": "Las Cruces Home Expo",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 5539,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-06",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 2102,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-07",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1913,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-08",
+     "event": "A Christmas Fair",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 1061,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-13",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1077,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-11-14",
+     "event": "Lake Havasu Sand & Water & RV Show",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 105,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-04",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 514,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-05",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 957,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Tempe Festival of the Arts - Booth #1 1126",
+     "eventType": "Key",
+     "shiftLabel": null,
+     "cpo": 283,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 500,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1753,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 157,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-14",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 367,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 392,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 264,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 727,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jerry-ramirez"
   },
   {
    "id": "luke-mills",
@@ -4144,558 +4724,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jason-jeffrey"
-  },
-  {
-   "id": "jerry-ramirez",
-   "name": "Jerry Ramirez",
-   "aliases": [
-    "Jerry",
-    "Gerardo Ramirez",
-    "Gerardo"
-   ],
-   "tier": "VARSITY",
-   "formName": "Gerardo Ramirez",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": 1894,
-     "trad": 1217
-    },
-    "allIn": {
-     "key": 1894,
-     "trad": 1217
-    }
-   },
-   "shifts": {
-    "key": 12,
-    "trad": 28
-   },
-   "submitted": [
-    {
-     "date": "2026-01-30",
-     "event": "Quilt, Craft & Sewing Festival- phx",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 641,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-31",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2049,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-01",
-     "event": "Lake havasu Winter Fest (#5)",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3062,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-20",
-     "event": "Tucson Rodeo W 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2477,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-21",
-     "event": "Tucson Rodeo W 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2477,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-02-22",
-     "event": "Tucson Rodeo W 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-06",
-     "event": "El Paso Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 544,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-07",
-     "event": "El Paso Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 6325,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-03-08",
-     "event": "El Paso Home & Garden Show",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 3279,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-17",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-18",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2366,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-04-19",
-     "event": "Pima County Fair - WK 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-19",
-     "event": "Cherry Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 740,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-20",
-     "event": "Cherry Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2984,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-21",
-     "event": "Cherry Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2090,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-29",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 1",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-06-30",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-01",
-     "event": "Prescott Frontier Days Rodeo (DTX) Week 2",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-04",
-     "event": "Heber Overgaard July 4th Event",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-07-05",
-     "event": "Heber Overgaard July 4th Event",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-09",
-     "event": "Art and Wine in the Cool Pines",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 688,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-21",
-     "event": "Great American Duck Race",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-08-23",
-     "event": "Great American Duck Race",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 787,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-05",
-     "event": "Las Cruces Harvest Wine Fest",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2404,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-06",
-     "event": "Las Cruces Harvest Wine Fest",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2289,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-09-07",
-     "event": "Las Cruces Harvest Wine Fest",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 795,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-03",
-     "event": "FallFest In the Park",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 481,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-04",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-05",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 159,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-06",
-     "event": "Eastern New Mexico State fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-07",
-     "event": "Eastern New Mexico State fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-08",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 204,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-09",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1756,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-10",
-     "event": "Eastern New Mexico State fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 306,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-11",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-12",
-     "event": "Eastern New Mexico State Fair",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "first-ever event, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-10-16",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 2288,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-17",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 970,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-10-18",
-     "event": "Las Cruces Home Expo",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 5539,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-06",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 2102,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-07",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1913,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-08",
-     "event": "A Christmas Fair",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 1061,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-13",
-     "event": "Lake Havasu Sand & Water & RV Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1077,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-11-14",
-     "event": "Lake Havasu Sand & Water & RV Show",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 105,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-04",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 514,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-05",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 957,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-06",
-     "event": "Tempe Festival of the Arts - Booth #1 1126",
-     "eventType": "Key",
-     "shiftLabel": null,
-     "cpo": 283,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-11",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 500,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-12",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 1753,
-     "counts": true,
-     "note": "mall shift, counted because it helps the average"
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 157,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-14",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 367,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-15",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-16",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 392,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-17",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-18",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 264,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-20",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
-    {
-     "date": "2026-12-21",
-     "event": "Cielo Vista Mall",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 727,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jerry-ramirez"
   },
   {
    "id": "joaquin-bybee",
