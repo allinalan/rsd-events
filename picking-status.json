@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-24T18:37:58.984Z",
- "feedPulledAt": "2026-12-24T18:36:44.424Z",
+ "generatedAt": "2026-12-24T19:09:14.550Z",
+ "feedPulledAt": "2026-12-24T19:08:03.382Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -2140,15 +2140,15 @@
    ],
    "averages": {
     "key": 1828,
-    "traditional": 987,
+    "traditional": 989,
     "keyBefore": 1692,
-    "traditionalBefore": 897,
+    "traditionalBefore": 900,
     "keyShifts": 12.5,
-    "traditionalShifts": 60,
-    "shiftsForMinimum": 73,
+    "traditionalShifts": 60.5,
+    "shiftsForMinimum": 74,
     "dropsKey": 1,
     "dropsTraditional": 6,
-    "weighted": 2306
+    "weighted": 2311
    },
    "sales": {
     "last12": 308135,
@@ -2159,8 +2159,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 80,
+   "targetShifts": 81,
    "shifts": [
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 623,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
     {
      "date": "2026-11-22",
      "event": "Gilbert Days Rodeo",
@@ -4709,7 +4718,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3584
+    "weighted": 3585
    },
    "sales": {
     "last12": 242740,

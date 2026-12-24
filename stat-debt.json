@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-24T18:38:00.744Z",
- "feedPulledAt": "2026-12-24T18:36:44.424Z",
+ "generatedAt": "2026-12-24T19:09:16.322Z",
+ "feedPulledAt": "2026-12-24T19:08:03.382Z",
  "window": {
   "from": "2025-12-24",
   "to": "2026-12-24"
@@ -4764,39 +4764,6 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Tyson%20Wells%20Arts%20and%20Craft%20Fair%20WK2&entry.884907221=2026-02-08&entry.321892841=Traditional"
     },
     {
-     "date": "2026-11-28",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-28&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-29",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-29&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
-     "date": "2026-11-30",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-11-30&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats"
-    },
-    {
      "date": "2026-12-10",
      "event": "Chandler Fashion Center",
      "eventType": "Traditional",
@@ -4932,16 +4899,16 @@
    "averages": {
     "withMissing": {
      "key": 1692,
-     "trad": 897
+     "trad": 900
     },
     "allIn": {
      "key": 1692,
-     "trad": 897
+     "trad": 900
     }
    },
    "shifts": {
     "key": 13.5,
-    "trad": 66
+    "trad": 66.5
    },
    "submitted": [
     {
@@ -5717,6 +5684,33 @@
      "cpo": 116,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-11-28",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 623,
+     "counts": true,
+     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-11-29",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-11-30",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 230,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-johnathan-parker"
