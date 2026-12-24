@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-24T20:16:40.688Z",
- "feedPulledAt": "2026-12-24T20:15:45.261Z",
+ "generatedAt": "2026-12-24T20:31:41.718Z",
+ "feedPulledAt": "2026-12-24T20:30:45.524Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2753
+   "teamAverage": 2755
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -709,7 +709,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4333,
+     "value": 4334,
      "rank": 2,
      "points": 0.8
     },
@@ -732,7 +732,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4333
+    "weighted": 4334
    },
    "sales": {
     "last12": 434925,
@@ -1391,7 +1391,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3140,
+     "value": 3141,
      "rank": 1,
      "points": 0.4
     },
@@ -1414,7 +1414,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3140
+    "weighted": 3141
    },
    "sales": {
     "last12": 557625,
@@ -2140,15 +2140,15 @@
    ],
    "averages": {
     "key": 1828,
-    "traditional": 1016,
+    "traditional": 1031,
     "keyBefore": 1692,
-    "traditionalBefore": 927,
+    "traditionalBefore": 941,
     "keyShifts": 12.5,
-    "traditionalShifts": 62,
-    "shiftsForMinimum": 76,
+    "traditionalShifts": 63,
+    "shiftsForMinimum": 78,
     "dropsKey": 1,
     "dropsTraditional": 6,
-    "weighted": 2363
+    "weighted": 2391
    },
    "sales": {
     "last12": 308135,
@@ -2159,8 +2159,26 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 83,
+   "targetShifts": 85,
    "shifts": [
+    {
+     "date": "2026-12-20",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 1378,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 528,
+     "submitted": true,
+     "dropped": false,
+     "split": true
+    },
     {
      "date": "2026-12-12",
      "event": "Chandler Fashion Center",
@@ -3308,7 +3326,7 @@
     "shiftsForMinimum": 55,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 2040
+    "weighted": 2041
    },
    "sales": {
     "last12": 185130,
@@ -3917,7 +3935,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1306
+    "weighted": 1307
    },
    "sales": {
     "last12": 146401,
@@ -4643,7 +4661,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2405
+    "weighted": 2406
    },
    "sales": {
     "last12": 165443,
@@ -4736,7 +4754,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3588
+    "weighted": 3590
    },
    "sales": {
     "last12": 242740,
@@ -4813,7 +4831,7 @@
     "shiftsForMinimum": 42,
     "dropsKey": 0,
     "dropsTraditional": 4,
-    "weighted": 2132
+    "weighted": 2133
    },
    "sales": {
     "last12": 107862,
@@ -5293,7 +5311,7 @@
     "shiftsForMinimum": 13,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1799
+    "weighted": 1800
    },
    "sales": {
     "last12": 198606,
@@ -5485,7 +5503,7 @@
     "shiftsForMinimum": 26,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1806
+    "weighted": 1807
    },
    "sales": {
     "last12": 68100,
@@ -5803,7 +5821,7 @@
     "shiftsForMinimum": 19,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1539
+    "weighted": 1540
    },
    "sales": {
     "last12": 10544,
@@ -6059,7 +6077,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2085
+    "weighted": 2086
    },
    "sales": {
     "last12": 100254,
@@ -6224,7 +6242,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1459
+    "weighted": 1460
    },
    "sales": {
     "last12": null,
