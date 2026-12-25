@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-24T20:31:41.718Z",
- "feedPulledAt": "2026-12-24T20:30:45.524Z",
+ "generatedAt": "2026-12-25T01:25:49.718Z",
+ "feedPulledAt": "2026-12-25T01:24:48.007Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-24. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-25. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
@@ -3281,7 +3281,7 @@
     "Cameron Cous",
     "Cam"
    ],
-   "officialTier": "VARSITY",
+   "officialTier": "JV",
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
@@ -3890,7 +3890,7 @@
     "Zach D",
     "Zachary Duran"
    ],
-   "officialTier": "VARSITY",
+   "officialTier": "JV",
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
@@ -4709,7 +4709,7 @@
    "aliases": [
     "Roman"
    ],
-   "officialTier": "VARSITY",
+   "officialTier": "JV",
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
@@ -5266,7 +5266,7 @@
    "aliases": [
     "Sarah"
    ],
-   "officialTier": "JV",
+   "officialTier": "VARSITY",
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
@@ -6032,7 +6032,7 @@
     "Charity",
     "Charity J"
    ],
-   "officialTier": "VARSITY",
+   "officialTier": "JV",
    "tier": "JV",
    "averageTier": "JV",
    "vectorTier": "JV",
