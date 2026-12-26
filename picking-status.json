@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2026-12-25T03:00:57.464Z",
- "feedPulledAt": "2026-12-25T03:00:05.998Z",
+ "generatedAt": "2026-12-26T03:01:22.287Z",
+ "feedPulledAt": "2026-12-26T03:00:10.017Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-24",
-  "to": "2026-12-24"
+  "from": "2025-12-25",
+  "to": "2026-12-25"
  },
  "target": {
   "from": "2026-01-13",
@@ -19,7 +19,7 @@
  "status": {
   "shiftAverage": {
    "tag": "LIVE",
-   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-25. Every stat turned in changes it."
+   "note": "Rebuilt from the schedule and stat tracker, last pulled 2026-12-26. Every stat turned in changes it."
   },
   "campaign": {
    "tag": "PARTIAL",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2755
+   "teamAverage": 2757
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -2979,7 +2979,7 @@
     "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1288
+    "weighted": 1289
    },
    "sales": {
     "last12": 205222,
@@ -4661,7 +4661,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2406
+    "weighted": 2407
    },
    "sales": {
     "last12": 165443,
@@ -4754,7 +4754,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3590
+    "weighted": 3592
    },
    "sales": {
     "last12": 242740,
@@ -5303,12 +5303,12 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 577,
+    "traditional": 560,
     "keyBefore": null,
-    "traditionalBefore": 553,
+    "traditionalBefore": 535,
     "keyShifts": 0,
-    "traditionalShifts": 11.5,
-    "shiftsForMinimum": 13,
+    "traditionalShifts": 10.5,
+    "shiftsForMinimum": 12,
     "dropsKey": 0,
     "dropsTraditional": 1,
     "weighted": 1800
@@ -5437,15 +5437,6 @@
      "event": "Mesa Marketplace B row",
      "type": "Traditional",
      "cpo": 3281,
-     "submitted": true,
-     "dropped": false,
-     "split": false
-    },
-    {
-     "date": "2025-12-24",
-     "event": "Chandler Fashion Mall",
-     "type": "Traditional",
-     "cpo": 752,
      "submitted": true,
      "dropped": false,
      "split": false
@@ -6077,7 +6068,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2086
+    "weighted": 2087
    },
    "sales": {
     "last12": 100254,
@@ -6242,7 +6233,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1460
+    "weighted": 1461
    },
    "sales": {
     "last12": null,
