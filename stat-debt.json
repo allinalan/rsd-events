@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-27T03:01:22.966Z",
- "feedPulledAt": "2026-12-27T03:00:12.349Z",
+ "generatedAt": "2026-12-27T23:44:46.433Z",
+ "feedPulledAt": "2026-12-27T23:43:52.626Z",
  "window": {
-  "from": "2025-12-26",
-  "to": "2026-12-26"
+  "from": "2025-12-27",
+  "to": "2026-12-27"
  },
  "askGate": {
   "v": 1,
@@ -219,7 +219,7 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional",
-     "ask": true
+     "ask": false
     },
     {
      "date": "2026-12-13",
@@ -861,7 +861,7 @@
      "counts": true,
      "unverified": true,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional",
-     "ask": true
+     "ask": false
     },
     {
      "date": "2026-12-13",
@@ -1641,6 +1641,54 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-luke-mills"
+  },
+  {
+   "id": "roman-earhart",
+   "name": "Roman Earhart",
+   "aliases": [
+    "Roman"
+   ],
+   "tier": "JV",
+   "formName": "Roman Earhart",
+   "missingCount": 1,
+   "owed": [
+    {
+     "date": "2026-12-27",
+     "event": "Anthem's Market In the Park",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Roman%20Earhart&entry.984069513=Anthem's%20Market%20In%20the%20Park&entry.884907221=2026-12-27&entry.321892841=Traditional",
+     "ask": false
+    }
+   ],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 1618
+    },
+    "allIn": {
+     "key": null,
+     "trad": 3236
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 2
+   },
+   "submitted": [
+    {
+     "date": "2026-01-03",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 3236,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-roman-earhart"
   },
   {
    "id": "alan-hernandez",
@@ -2630,6 +2678,18 @@
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
      "ask": true
+    },
+    {
+     "date": "2026-12-26",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-26&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats",
+     "ask": true
     }
    ],
    "averages": {
@@ -3353,6 +3413,50 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-charity-campbell"
+  },
+  {
+   "id": "chris-boadu",
+   "name": "Chris Boadu",
+   "aliases": [],
+   "tier": "FRESHMAN",
+   "formName": "Chris Boadu",
+   "missingCount": 0,
+   "owed": [],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 297
+    },
+    "allIn": {
+     "key": null,
+     "trad": 297
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 1
+   },
+   "submitted": [
+    {
+     "date": "2026-12-03",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-27",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 297,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-chris-boadu"
   },
   {
    "id": "craig-coker",
@@ -4876,6 +4980,18 @@
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
      "ask": true
+    },
+    {
+     "date": "2026-12-26",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Johnathan%20Parker&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-26&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats",
+     "ask": true
     }
    ],
    "averages": {
@@ -4893,15 +5009,6 @@
     "trad": 69
    },
    "submitted": [
-    {
-     "date": "2025-12-26",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 441,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2025-12-27",
      "event": "Chandler Fashion Center",
@@ -7318,27 +7425,18 @@
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 787
+     "trad": 805
     },
     "allIn": {
      "key": 1484,
-     "trad": 787
+     "trad": 805
     }
    },
    "shifts": {
     "key": 1,
-    "trad": 45
+    "trad": 44
    },
    "submitted": [
-    {
-     "date": "2025-12-26",
-     "event": "Mesa Marketplace A Row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-03",
      "event": "Cross Roads of the West Gun Show - Mesa",
@@ -8145,43 +8243,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-rob-lord"
-  },
-  {
-   "id": "roman-earhart",
-   "name": "Roman Earhart",
-   "aliases": [
-    "Roman"
-   ],
-   "tier": "JV",
-   "formName": "Roman Earhart",
-   "missingCount": 0,
-   "owed": [],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 3236
-    },
-    "allIn": {
-     "key": null,
-     "trad": 3236
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 1
-   },
-   "submitted": [
-    {
-     "date": "2026-01-03",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3236,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-roman-earhart"
   },
   {
    "id": "romeo-velasquez",
