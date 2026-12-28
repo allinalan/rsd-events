@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-28T23:11:32.155Z",
- "feedPulledAt": "2026-12-28T23:10:32.073Z",
+ "generatedAt": "2026-12-28T23:26:36.562Z",
+ "feedPulledAt": "2026-12-28T23:25:32.417Z",
  "window": {
   "from": "2025-12-28",
   "to": "2026-12-28"
@@ -6249,16 +6249,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 152
+     "trad": 138
     },
     "allIn": {
      "key": null,
-     "trad": 152
+     "trad": 138
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 10
+    "trad": 11
    },
    "submitted": [
     {
@@ -6350,6 +6350,15 @@
      "cpo": 156,
      "counts": true,
      "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-12-26",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-kendall-harrison"
@@ -6418,16 +6427,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 35
+     "trad": 64
     },
     "allIn": {
      "key": null,
-     "trad": 35
+     "trad": 64
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 5
+    "trad": 7
    },
    "submitted": [
     {
@@ -6474,6 +6483,24 @@
      "cpo": 175,
      "counts": true,
      "note": ""
+    },
+    {
+     "date": "2026-12-26",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 129,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
+    },
+    {
+     "date": "2026-12-27",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 144,
+     "counts": true,
+     "note": "submitted but not on the shift schedule"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-maddie-dallas"
