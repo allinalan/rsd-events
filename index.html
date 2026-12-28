@@ -7567,7 +7567,10 @@ section{display:flex;flex-direction:column}
 // navigation can race a single inline call — reps must never land on a
 // collapsed section.
 function openFromHash() {
-  var id = decodeURIComponent((location.hash || '').slice(1));
+  var raw = (location.hash || '').slice(1);
+  if (!raw) return;
+  var id;
+  try { id = decodeURIComponent(raw); } catch (e) { return; }
   if (!id) return;
   var el = document.getElementById(id);
   if (!el) return;
