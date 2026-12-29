@@ -704,7 +704,10 @@ h2 .count{font-family:var(--data);font-size:.68rem;letter-spacing:.08em;text-tra
 // scrolls to it. Several triggers, because the browser's own fragment
 // navigation can race a single inline call.
 function openFromHash() {
-  var id = decodeURIComponent((location.hash || '').slice(1));
+  var raw = (location.hash || '').slice(1);
+  if (!raw) return;
+  var id;
+  try { id = decodeURIComponent(raw); } catch (e) { return; }
   if (!id) return;
   var el = document.getElementById(id);
   if (!el) return;

@@ -157,10 +157,13 @@ const LS = 'rsd-meeting-' + DATA.window.from;
 // board must stay fully usable either way; persistence just degrades gracefully.
 let stored = '{}';
 try { stored = localStorage.getItem(LS) || '{}'; } catch (e) {}
-const state = JSON.parse(stored);
+let state = {};
+try { state = JSON.parse(stored); } catch (e) { state = {}; }
+if (!state || typeof state !== 'object' || Array.isArray(state)) state = {};
 state.tiers ??= {}; state.confirmed ??= {}; state.manual ??= {}; state.sales ??= {};
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(state)); } catch (e) {} };
 const money = n => (n == null || !isFinite(n)) ? '—' : '$' + Math.round(n).toLocaleString();
+const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const tierOf = r => state.tiers[r.id] || r.computedTier;
 // Effective value: the Wes-report upload overrides the baked-in figure.
 const eff = (r, k) => (state.sales[r.id] && state.sales[r.id][k] != null) ? state.sales[r.id][k] : r[k];
@@ -407,7 +410,7 @@ function renderWesPreview() {
   }).join('');
   const unm = wesUnmatched.length
     ? '<p class="unmatched"><strong>' + wesUnmatched.length + ' unmatched:</strong> ' +
-      wesUnmatched.slice(0, 6).map(l => l.slice(0, 40)).join(' · ') + (wesUnmatched.length > 6 ? ' · …' : '') + '</p>'
+      wesUnmatched.slice(0, 6).map(l => escapeHtml(l.slice(0, 40))).join(' · ') + (wesUnmatched.length > 6 ? ' · …' : '') + '</p>'
     : '';
   wesEl.preview.innerHTML =
     '<div class="colsel">' +
