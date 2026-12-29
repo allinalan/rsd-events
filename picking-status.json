@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-29T17:22:53.762Z",
- "feedPulledAt": "2026-12-29T17:21:55.712Z",
+ "generatedAt": "2026-12-29T18:19:53.990Z",
+ "feedPulledAt": "2026-12-29T18:18:35.902Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
@@ -2988,7 +2988,7 @@
     "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1285
+    "weighted": 1286
    },
    "sales": {
     "last12": 205222,
@@ -3327,15 +3327,15 @@
    ],
    "averages": {
     "key": 1007,
-    "traditional": 913,
+    "traditional": 922,
     "keyBefore": 923,
-    "traditionalBefore": 834,
+    "traditionalBefore": 843,
     "keyShifts": 10.5,
-    "traditionalShifts": 42,
-    "shiftsForMinimum": 54,
+    "traditionalShifts": 43,
+    "shiftsForMinimum": 55,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 2022
+    "weighted": 2041
    },
    "sales": {
     "last12": 185130,
@@ -3348,6 +3348,15 @@
    "levelNote": null,
    "targetShifts": 58,
    "shifts": [
+    {
+     "date": "2026-12-28",
+     "event": "Arrowhead",
+     "type": "Traditional",
+     "cpo": 1284,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-22",
      "event": "Arrowhead",
@@ -4661,7 +4670,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2393
+    "weighted": 2394
    },
    "sales": {
     "last12": 165443,
@@ -5803,7 +5812,7 @@
     "shiftsForMinimum": 19,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1535
+    "weighted": 1536
    },
    "sales": {
     "last12": 10544,
@@ -6059,7 +6068,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2079
+    "weighted": 2080
    },
    "sales": {
     "last12": 100254,
