@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-29T03:01:34.042Z",
- "feedPulledAt": "2026-12-29T03:00:17.372Z",
+ "generatedAt": "2026-12-29T17:22:59.671Z",
+ "feedPulledAt": "2026-12-29T17:21:55.712Z",
  "window": {
-  "from": "2025-12-28",
-  "to": "2026-12-28"
+  "from": "2025-12-29",
+  "to": "2026-12-29"
  },
  "askGate": {
   "v": 1,
@@ -907,27 +907,18 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 535
+     "trad": 260
     },
     "allIn": {
      "key": null,
-     "trad": 1177
+     "trad": 651
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 11
+    "trad": 10
    },
    "submitted": [
-    {
-     "date": "2025-12-28",
-     "event": "Mesa Marketplace B row",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 3281,
-     "counts": true,
-     "note": ""
-    },
     {
      "date": "2026-01-08",
      "event": "Ultimate RV Show - Mesa",
@@ -2702,6 +2693,18 @@
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
      "ask": true
+    },
+    {
+     "date": "2026-12-28",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "counts": false,
+     "unverified": false,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Cameron%20Couts&entry.984069513=Arrowhead&entry.884907221=2026-12-28&entry.321892841=Traditional",
+     "kiosk": true,
+     "note": "kiosk day: never counted against the average, still needs its stats",
+     "ask": true
     }
    ],
    "averages": {
@@ -4301,16 +4304,16 @@
    "averages": {
     "withMissing": {
      "key": 1894,
-     "trad": 1217
+     "trad": 1225
     },
     "allIn": {
      "key": 1894,
-     "trad": 1217
+     "trad": 1225
     }
    },
    "shifts": {
     "key": 12,
-    "trad": 28
+    "trad": 29
    },
    "submitted": [
     {
@@ -4834,6 +4837,24 @@
      "cpo": 727,
      "counts": false,
      "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-22",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-23",
+     "event": "Cielo Vista Mall",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1469,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-jerry-ramirez"
@@ -5024,15 +5045,6 @@
     "trad": 69
    },
    "submitted": [
-    {
-     "date": "2025-12-28",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 194,
-     "counts": false,
-     "note": "mall shift, not counted (only counts when it helps the average)"
-    },
     {
      "date": "2026-01-02",
      "event": "Tyson Wells Rock & Gem Show",
@@ -7413,7 +7425,7 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-14&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": true
+     "ask": false
     },
     {
      "date": "2026-12-15",

@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2026-12-29T03:01:28.108Z",
- "feedPulledAt": "2026-12-29T03:00:17.372Z",
+ "generatedAt": "2026-12-29T17:22:53.762Z",
+ "feedPulledAt": "2026-12-29T17:21:55.712Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-28",
-  "to": "2026-12-28"
+  "from": "2025-12-29",
+  "to": "2026-12-29"
  },
  "target": {
   "from": "2026-01-13",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2740
+   "teamAverage": 2735
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -709,7 +709,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4331,
+     "value": 4329,
      "rank": 2,
      "points": 0.8
     },
@@ -732,7 +732,7 @@
     "shiftsForMinimum": 20,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4331
+    "weighted": 4329
    },
    "sales": {
     "last12": 434925,
@@ -1391,7 +1391,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3138,
+     "value": 3137,
      "rank": 1,
      "points": 0.4
     },
@@ -1414,7 +1414,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 1,
     "dropsTraditional": 0,
-    "weighted": 3138
+    "weighted": 3137
    },
    "sales": {
     "last12": 557625,
@@ -1693,7 +1693,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 2807,
+     "value": 2823,
      "rank": 2,
      "points": 0.8
     },
@@ -1708,15 +1708,15 @@
    ],
    "averages": {
     "key": 2041,
-    "traditional": 1310,
+    "traditional": 1316,
     "keyBefore": 1894,
-    "traditionalBefore": 1217,
+    "traditionalBefore": 1225,
     "keyShifts": 11,
-    "traditionalShifts": 26,
-    "shiftsForMinimum": 37,
+    "traditionalShifts": 27,
+    "shiftsForMinimum": 38,
     "dropsKey": 1,
     "dropsTraditional": 2,
-    "weighted": 2807
+    "weighted": 2823
    },
    "sales": {
     "last12": 133297,
@@ -1727,8 +1727,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 40,
+   "targetShifts": 41,
    "shifts": [
+    {
+     "date": "2026-12-23",
+     "event": "Cielo Vista Mall",
+     "type": "Traditional",
+     "cpo": 1469,
+     "submitted": true,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-12",
      "event": "Cielo Vista Mall",
@@ -2148,7 +2157,7 @@
     "shiftsForMinimum": 78,
     "dropsKey": 1,
     "dropsTraditional": 6,
-    "weighted": 2390
+    "weighted": 2389
    },
    "sales": {
     "last12": 308135,
@@ -2979,7 +2988,7 @@
     "shiftsForMinimum": 29,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1286
+    "weighted": 1285
    },
    "sales": {
     "last12": 205222,
@@ -3326,7 +3335,7 @@
     "shiftsForMinimum": 54,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 2023
+    "weighted": 2022
    },
    "sales": {
     "last12": 185130,
@@ -3926,7 +3935,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1304
+    "weighted": 1303
    },
    "sales": {
     "last12": 146401,
@@ -4226,7 +4235,7 @@
     "shiftsForMinimum": 37,
     "dropsKey": 1,
     "dropsTraditional": 2,
-    "weighted": 2455
+    "weighted": 2454
    },
    "sales": {
     "last12": 107364,
@@ -4652,7 +4661,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2397
+    "weighted": 2393
    },
    "sales": {
     "last12": 165443,
@@ -4745,7 +4754,7 @@
     "shiftsForMinimum": 2,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3067
+    "weighted": 3063
    },
    "sales": {
     "last12": 242740,
@@ -5294,15 +5303,15 @@
    ],
    "averages": {
     "key": null,
-    "traditional": 560,
+    "traditional": 274,
     "keyBefore": null,
-    "traditionalBefore": 535,
+    "traditionalBefore": 260,
     "keyShifts": 0,
-    "traditionalShifts": 10.5,
-    "shiftsForMinimum": 12,
+    "traditionalShifts": 9.5,
+    "shiftsForMinimum": 11,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1795
+    "weighted": 1374
    },
    "sales": {
     "last12": 198606,
@@ -5422,15 +5431,6 @@
      "submitted": true,
      "dropped": true,
      "split": true
-    },
-    {
-     "date": "2025-12-28",
-     "event": "Mesa Marketplace B row",
-     "type": "Traditional",
-     "cpo": 3281,
-     "submitted": true,
-     "dropped": false,
-     "split": false
     }
    ]
   },
@@ -5485,7 +5485,7 @@
     "shiftsForMinimum": 26,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1804
+    "weighted": 1803
    },
    "sales": {
     "last12": 68100,
@@ -5803,7 +5803,7 @@
     "shiftsForMinimum": 19,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1537
+    "weighted": 1535
    },
    "sales": {
     "last12": 10544,
@@ -6059,7 +6059,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2081
+    "weighted": 2079
    },
    "sales": {
     "last12": 100254,
@@ -6224,7 +6224,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1453
+    "weighted": 1451
    },
    "sales": {
     "last12": null,
