@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2026-12-31T03:01:34.422Z",
+ "generatedAt": "2026-12-31T07:10:57.053Z",
  "feedPulledAt": "2026-12-31T03:00:22.664Z",
  "window": {
-  "from": "2025-12-30",
-  "to": "2026-12-30"
+  "from": "2025-12-31",
+  "to": "2026-12-31"
  },
  "askGate": {
   "v": 1,
@@ -3684,7 +3684,7 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=__other_option__&entry.37139300.other_option_response=David%20Roesch&entry.984069513=Arrowhead&entry.884907221=2026-12-16&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": true
+     "ask": false
     }
    ],
    "averages": {
@@ -7434,7 +7434,7 @@
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-16&entry.321892841=Traditional",
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": true
+     "ask": false
     },
     {
      "date": "2026-12-19",

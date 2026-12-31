@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generatedAt": "2026-12-31T03:01:28.089Z",
+ "generatedAt": "2026-12-31T07:10:50.412Z",
  "feedPulledAt": "2026-12-31T03:00:22.664Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
@@ -8,8 +8,8 @@
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-30",
-  "to": "2026-12-30"
+  "from": "2025-12-31",
+  "to": "2026-12-31"
  },
  "target": {
   "from": "2026-01-13",
