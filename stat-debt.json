@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2026-12-31T20:57:15.661Z",
- "feedPulledAt": "2026-12-31T20:56:14.158Z",
+ "generatedAt": "2026-12-31T21:12:24.070Z",
+ "feedPulledAt": "2026-12-31T21:11:14.572Z",
  "window": {
   "from": "2025-12-31",
   "to": "2026-12-31"
@@ -7313,18 +7313,6 @@
      "ask": false
     },
     {
-     "date": "2026-12-15",
-     "event": "Chandler Fashion Center",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Chandler%20Fashion%20Center&entry.884907221=2026-12-15&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": false
-    },
-    {
      "date": "2026-12-16",
      "event": "Chandler Fashion Center",
      "eventType": "Traditional",
@@ -7335,45 +7323,21 @@
      "kiosk": true,
      "note": "kiosk day: never counted against the average, still needs its stats",
      "ask": false
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-19&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": true
-    },
-    {
-     "date": "2026-12-20",
-     "event": "Arrowhead",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "counts": false,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Arrowhead&entry.884907221=2026-12-20&entry.321892841=Traditional",
-     "kiosk": true,
-     "note": "kiosk day: never counted against the average, still needs its stats",
-     "ask": true
     }
    ],
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 846
+     "trad": 868
     },
     "allIn": {
      "key": 1484,
-     "trad": 846
+     "trad": 868
     }
    },
    "shifts": {
     "key": 1,
-    "trad": 45
+    "trad": 46
    },
    "submitted": [
     {
@@ -7931,6 +7895,33 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 2679,
+     "counts": true,
+     "note": "mall shift, counted because it helps the average"
+    },
+    {
+     "date": "2026-12-15",
+     "event": "Chandler Fashion Center",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 370,
+     "counts": false,
+     "note": "mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 77,
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Arrowhead",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1828,
      "counts": true,
      "note": "mall shift, counted because it helps the average"
     }
