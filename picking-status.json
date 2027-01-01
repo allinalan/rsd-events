@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generatedAt": "2027-01-01T03:03:29.195Z",
- "feedPulledAt": "2027-01-01T03:02:33.399Z",
+ "generatedAt": "2027-01-01T22:19:15.132Z",
+ "feedPulledAt": "2027-01-01T22:18:20.843Z",
  "pageUrl": "https://allinalan.github.io/rsd-events/picking.html",
  "meeting": {
   "label": "Spring 2027",
   "date": "2027-01-13"
  },
  "window": {
-  "from": "2025-12-31",
-  "to": "2026-12-31"
+  "from": "2026-01-01",
+  "to": "2027-01-01"
  },
  "target": {
   "from": "2026-01-13",
@@ -23,7 +23,7 @@
   },
   "campaign": {
    "tag": "PARTIAL",
-   "note": "From VectorConnect Team Sales pulled 2026-12-08: each rep's sales at Rising Sun events, 2026-09-01 to 2026-12-08. The campaign closes 2026-12-31, so expect this leg to move."
+   "note": "From VectorConnect Team Sales pulled 2026-12-08: each rep's sales at Rising Sun events, 2026-09-01 to 2026-12-08. The campaign closed 2026-12-31 and this pull stops short of it, so expect this leg to move."
   },
   "sales": {
    "tag": "CARRIED OVER",
@@ -137,7 +137,7 @@
   "blend": {
    "traditionalFactor": 2.4,
    "credibilityK": 5,
-   "teamAverage": 2785
+   "teamAverage": 2780
   },
   "tierRule": "Your level is the highest one whose Key OR Traditional line your average clears (after drops, over the last 12 months, shifts with no stats counting $0, with at least the minimum number of shifts), capped by the sales gate: a 12-month or career figure under a level's bar keeps you below it. A missing sales figure never caps.",
   "drops": "Every 10 Key shifts earns one Key drop and every 10 Traditional shifts one Traditional drop; each drop removes that type's lowest submitted shift.",
@@ -709,7 +709,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 4717,
+     "value": 4716,
      "rank": 2,
      "points": 0.8
     },
@@ -732,7 +732,7 @@
     "shiftsForMinimum": 18,
     "dropsKey": 2,
     "dropsTraditional": 0,
-    "weighted": 4717
+    "weighted": 4716
    },
    "sales": {
     "last12": 434925,
@@ -955,7 +955,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3864,
+     "value": 3863,
      "rank": 3,
      "points": 1.2
     },
@@ -978,7 +978,7 @@
     "shiftsForMinimum": 36,
     "dropsKey": 3,
     "dropsTraditional": 0,
-    "weighted": 3864
+    "weighted": 3863
    },
    "sales": {
     "last12": 360074,
@@ -1373,7 +1373,7 @@
      "key": "shiftAverage",
      "label": "Weighted Shift Average",
      "weight": 0.4,
-     "value": 3145,
+     "value": 3232,
      "rank": 1,
      "points": 0.4
     },
@@ -1387,16 +1387,16 @@
     }
    ],
    "averages": {
-    "key": 2762,
+    "key": 2925,
     "traditional": 1678,
-    "keyBefore": 2601,
-    "traditionalBefore": 1678,
+    "keyBefore": 2755,
+    "traditionalBefore": 1510,
     "keyShifts": 16,
     "traditionalShifts": 9,
     "shiftsForMinimum": 25,
     "dropsKey": 1,
-    "dropsTraditional": 0,
-    "weighted": 3145
+    "dropsTraditional": 1,
+    "weighted": 3232
    },
    "sales": {
     "last12": 557625,
@@ -1407,14 +1407,23 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 23,
+   "targetShifts": 24,
    "shifts": [
+    {
+     "date": "2027-01-01",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-06",
      "event": "Dirt Expo",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 1233,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -1422,8 +1431,8 @@
      "date": "2026-12-05",
      "event": "Dirt Expo",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 805,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -1431,8 +1440,8 @@
      "date": "2026-12-04",
      "event": "Dirt Expo",
      "type": "Key",
-     "cpo": 0,
-     "submitted": false,
+     "cpo": 567,
+     "submitted": true,
      "dropped": false,
      "split": false
     },
@@ -1478,7 +1487,7 @@
      "type": "Traditional",
      "cpo": 0,
      "submitted": true,
-     "dropped": false,
+     "dropped": true,
      "split": false
     },
     {
@@ -2131,15 +2140,15 @@
    ],
    "averages": {
     "key": 1828,
-    "traditional": 1170,
+    "traditional": 1169,
     "keyBefore": 1692,
     "traditionalBefore": 1055,
     "keyShifts": 12.5,
-    "traditionalShifts": 64.5,
-    "shiftsForMinimum": 79,
+    "traditionalShifts": 65,
+    "shiftsForMinimum": 80,
     "dropsKey": 1,
     "dropsTraditional": 7,
-    "weighted": 2657
+    "weighted": 2655
    },
    "sales": {
     "last12": 308135,
@@ -2205,6 +2214,15 @@
      "submitted": true,
      "dropped": false,
      "split": false
+    },
+    {
+     "date": "2026-12-10",
+     "event": "Chandler Fashion Center",
+     "type": "Traditional",
+     "cpo": 502,
+     "submitted": true,
+     "dropped": false,
+     "split": true
     },
     {
      "date": "2026-11-28",
@@ -2988,7 +3006,7 @@
     "shiftsForMinimum": 27,
     "dropsKey": 1,
     "dropsTraditional": 1,
-    "weighted": 1374
+    "weighted": 1373
    },
    "sales": {
     "last12": 205222,
@@ -3317,7 +3335,7 @@
     "shiftsForMinimum": 55,
     "dropsKey": 1,
     "dropsTraditional": 4,
-    "weighted": 2045
+    "weighted": 2044
    },
    "sales": {
     "last12": 185130,
@@ -3926,7 +3944,7 @@
     "shiftsForMinimum": 25,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1312
+    "weighted": 1311
    },
    "sales": {
     "last12": 146401,
@@ -4652,7 +4670,7 @@
     "shiftsForMinimum": 3,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 2425
+    "weighted": 2422
    },
    "sales": {
     "last12": 165443,
@@ -4745,7 +4763,7 @@
     "shiftsForMinimum": 1,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 3615
+    "weighted": 3611
    },
    "sales": {
     "last12": 242740,
@@ -4814,15 +4832,15 @@
    ],
    "averages": {
     "key": 1484,
-    "traditional": 950,
+    "traditional": 928,
     "keyBefore": 1484,
-    "traditionalBefore": 868,
+    "traditionalBefore": 849,
     "keyShifts": 1,
-    "traditionalShifts": 42,
-    "shiftsForMinimum": 43,
+    "traditionalShifts": 43,
+    "shiftsForMinimum": 44,
     "dropsKey": 0,
     "dropsTraditional": 4,
-    "weighted": 2317
+    "weighted": 2269
    },
    "sales": {
     "last12": 107862,
@@ -4833,8 +4851,17 @@
    "ror": [],
    "salesCarried": false,
    "levelNote": null,
-   "targetShifts": 45,
+   "targetShifts": 46,
    "shifts": [
+    {
+     "date": "2027-01-01",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "type": "Traditional",
+     "cpo": 0,
+     "submitted": false,
+     "dropped": false,
+     "split": false
+    },
     {
      "date": "2026-12-20",
      "event": "Arrowhead",
@@ -5311,7 +5338,7 @@
     "shiftsForMinimum": 11,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 1391
+    "weighted": 1389
    },
    "sales": {
     "last12": 198606,
@@ -5803,7 +5830,7 @@
     "shiftsForMinimum": 19,
     "dropsKey": 0,
     "dropsTraditional": 2,
-    "weighted": 1546
+    "weighted": 1545
    },
    "sales": {
     "last12": 10544,
@@ -6059,7 +6086,7 @@
     "shiftsForMinimum": 10,
     "dropsKey": 0,
     "dropsTraditional": 1,
-    "weighted": 2096
+    "weighted": 2095
    },
    "sales": {
     "last12": 100254,
@@ -6224,7 +6251,7 @@
     "shiftsForMinimum": 8,
     "dropsKey": 0,
     "dropsTraditional": 0,
-    "weighted": 1474
+    "weighted": 1472
    },
    "sales": {
     "last12": null,
