@@ -1,7 +1,7 @@
 {
  "v": 1,
- "generatedAt": "2027-01-02T20:22:45.356Z",
- "feedPulledAt": "2027-01-02T20:21:59.886Z",
+ "generatedAt": "2027-01-02T20:37:56.576Z",
+ "feedPulledAt": "2027-01-02T20:37:00.186Z",
  "window": {
   "from": "2026-01-02",
   "to": "2027-01-02"
@@ -217,7 +217,7 @@
      "eventType": "Traditional",
      "shiftLabel": "Shift 1",
      "counts": true,
-     "unverified": true,
+     "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Jeffrey&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional",
      "ask": false
     },
@@ -812,158 +812,6 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-eli-camacho"
-  },
-  {
-   "id": "sarah-krick",
-   "name": "Sarah Krick",
-   "aliases": [
-    "Sarah"
-   ],
-   "tier": "VARSITY",
-   "formName": "Sarah Krick",
-   "missingCount": 6,
-   "owed": [
-    {
-     "date": "2026-12-11",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-11&entry.321892841=Traditional",
-     "ask": false
-    },
-    {
-     "date": "2026-12-12",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": true,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-12&entry.321892841=Traditional",
-     "ask": false
-    },
-    {
-     "date": "2026-12-13",
-     "event": "Mesa Market Place Swapmeet B ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2026-12-13&entry.321892841=Traditional",
-     "ask": false
-    },
-    {
-     "date": "2026-12-18",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional",
-     "ask": false
-    },
-    {
-     "date": "2026-12-19",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-19&entry.321892841=Traditional",
-     "ask": false
-    },
-    {
-     "date": "2026-12-20",
-     "event": "Mesa Market Place Swapmeet A ROW",
-     "eventType": "Traditional",
-     "shiftLabel": "Shift 1",
-     "counts": true,
-     "unverified": false,
-     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-20&entry.321892841=Traditional",
-     "ask": true
-    }
-   ],
-   "averages": {
-    "withMissing": {
-     "key": null,
-     "trad": 247
-    },
-    "allIn": {
-     "key": null,
-     "trad": 543
-    }
-   },
-   "shifts": {
-    "key": 0,
-    "trad": 11
-   },
-   "submitted": [
-    {
-     "date": "2026-01-08",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-09",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 406,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-10",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 0,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-11",
-     "event": "Ultimate RV Show - Mesa",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 518,
-     "counts": true,
-     "note": "split shift, counts as half a shift"
-    },
-    {
-     "date": "2026-01-24",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 768,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-01-25",
-     "event": "Heritage Square Wine Festival",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 910,
-     "counts": true,
-     "note": ""
-    },
-    {
-     "date": "2026-12-06",
-     "event": "Mesa Market Place Swapmeet",
-     "eventType": "Traditional",
-     "shiftLabel": null,
-     "cpo": 111,
-     "counts": true,
-     "note": ""
-    }
-   ],
-   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
   },
   {
    "id": "jeremy-katen",
@@ -5563,7 +5411,7 @@
    },
    "shifts": {
     "key": 13.5,
-    "trad": 72
+    "trad": 71.5
    },
    "submitted": [
     {
@@ -6346,8 +6194,8 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 502,
-     "counts": true,
-     "note": "split shift, counts as half a shift; mall shift, counted because it helps the average"
+     "counts": false,
+     "note": "split shift, counts as half a shift; mall shift, not counted (only counts when it helps the average)"
     },
     {
      "date": "2026-12-11",
@@ -8339,6 +8187,151 @@
     }
    ],
    "pageUrl": "https://allinalan.github.io/rsd-events/#rep-romeo-velasquez"
+  },
+  {
+   "id": "sarah-krick",
+   "name": "Sarah Krick",
+   "aliases": [
+    "Sarah"
+   ],
+   "tier": "VARSITY",
+   "formName": "Sarah Krick",
+   "missingCount": 0,
+   "owed": [],
+   "averages": {
+    "withMissing": {
+     "key": null,
+     "trad": 715
+    },
+    "allIn": {
+     "key": null,
+     "trad": 715
+    }
+   },
+   "shifts": {
+    "key": 0,
+    "trad": 11
+   },
+   "submitted": [
+    {
+     "date": "2026-01-08",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-09",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 406,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-10",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-11",
+     "event": "Ultimate RV Show - Mesa",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 518,
+     "counts": true,
+     "note": "split shift, counts as half a shift"
+    },
+    {
+     "date": "2026-01-24",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 768,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-01-25",
+     "event": "Heritage Square Wine Festival",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 910,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 111,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-11",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-12",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 831,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-13",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 2051,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-18",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 1512,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-19",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 763,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-20",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 0,
+     "counts": true,
+     "note": ""
+    }
+   ],
+   "pageUrl": "https://allinalan.github.io/rsd-events/#rep-sarah-krick"
   },
   {
    "id": "sean-potter",
