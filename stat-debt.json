@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generatedAt": "2027-01-02T03:03:33.096Z",
- "feedPulledAt": "2027-01-02T03:02:35.375Z",
+ "generatedAt": "2027-01-02T20:22:45.356Z",
+ "feedPulledAt": "2027-01-02T20:21:59.886Z",
  "window": {
-  "from": "2026-01-01",
-  "to": "2027-01-01"
+  "from": "2026-01-02",
+  "to": "2027-01-02"
  },
  "askGate": {
   "v": 1,
@@ -861,7 +861,7 @@
      "counts": true,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Sarah%20Krick&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2026-12-18&entry.321892841=Traditional",
-     "ask": true
+     "ask": false
     },
     {
      "date": "2026-12-19",
@@ -887,16 +887,16 @@
    "averages": {
     "withMissing": {
      "key": null,
-     "trad": 260
+     "trad": 247
     },
     "allIn": {
      "key": null,
-     "trad": 651
+     "trad": 543
     }
    },
    "shifts": {
     "key": 0,
-    "trad": 10
+    "trad": 11
    },
    "submitted": [
     {
@@ -950,6 +950,15 @@
      "eventType": "Traditional",
      "shiftLabel": null,
      "cpo": 910,
+     "counts": true,
+     "note": ""
+    },
+    {
+     "date": "2026-12-06",
+     "event": "Mesa Market Place Swapmeet",
+     "eventType": "Traditional",
+     "shiftLabel": null,
+     "cpo": 111,
      "counts": true,
      "note": ""
     }
@@ -1335,7 +1344,7 @@
    ],
    "tier": "ELITE",
    "formName": "Adam Conroy",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2027-01-01",
@@ -1346,12 +1355,22 @@
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2027-01-01&entry.321892841=Traditional",
      "ask": true
+    },
+    {
+     "date": "2027-01-02",
+     "event": "Mesa Market Place Swapmeet A ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Adam%20Conroy&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20A%20ROW&entry.884907221=2027-01-02&entry.321892841=Traditional",
+     "ask": true
     }
    ],
    "averages": {
     "withMissing": {
      "key": 2755,
-     "trad": 1510
+     "trad": 1373
     },
     "allIn": {
      "key": 2755,
@@ -1360,7 +1379,7 @@
    },
    "shifts": {
     "key": 17,
-    "trad": 10
+    "trad": 11
    },
    "submitted": [
     {
@@ -1610,7 +1629,7 @@
    ],
    "tier": "JV",
    "formName": "Matthew Aragon",
-   "missingCount": 1,
+   "missingCount": 2,
    "owed": [
     {
      "date": "2027-01-01",
@@ -1620,6 +1639,16 @@
      "counts": true,
      "unverified": false,
      "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2027-01-01&entry.321892841=Traditional",
+     "ask": true
+    },
+    {
+     "date": "2027-01-02",
+     "event": "Mesa Market Place Swapmeet B ROW",
+     "eventType": "Traditional",
+     "shiftLabel": "Shift 1",
+     "counts": true,
+     "unverified": true,
+     "formUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdSS9TZv1UfqpA8cfAs_FWOBN24wP-fX_O_sRiPPjrsA1E5bw/viewform?usp=pp_url&entry.37139300=Matthew%20Aragon&entry.984069513=Mesa%20Market%20Place%20Swapmeet%20B%20ROW&entry.884907221=2027-01-02&entry.321892841=Traditional",
      "ask": true
     },
     {
@@ -1648,7 +1677,7 @@
    "averages": {
     "withMissing": {
      "key": 1484,
-     "trad": 849
+     "trad": 832
     },
     "allIn": {
      "key": 1484,
@@ -1657,7 +1686,7 @@
    },
    "shifts": {
     "key": 1,
-    "trad": 47
+    "trad": 48
    },
    "submitted": [
     {
